@@ -287,6 +287,15 @@ SITES = [
         "relevant": "반도체|설계|모집|신청|참가|참여|교육|실습|캠프",
     },
     {
+        # 성균관대 반도체특성화대학지원사업단 (차세대반도체공학연계전공). 대부분 성균관대 반도체 트랙 재학생 대상
+        "name": "성균관대 반도체특성화대학 공지",
+        "category": "공정실습",
+        "url": "https://ase.skku.edu/ase/notice.do",
+        "item": 'dt.board-list-content-title a[href*="mode=view"]',
+        "relevant": "모집|교육|실습|캠프|인턴십|프로그램|과정",
+        "exclude": "장학|논문|학술대회|복수전공|수요\\s*조사|중단|이수요건|설명회",
+    },
+    {
         "name": "링커리어 교육(AI·반도체)",
         "category": "auto",
         "url": "https://linkareer.com/list/education",
