@@ -65,6 +65,7 @@ def save_state(state: dict) -> None:
 
 ARCHIVE_FILE = BASE / "docs" / "announcements.json"
 MAX_ARCHIVE = 400
+CARD_CLOSED_RE = re.compile(r"모집\s*마감|접수\s*마감|모집\s*종료|신청\s*마감|\bClosed\b")
 CLOSED_RE = re.compile(r"마감|모집\s*완료|접수\s*완료|모집\s*종료|종료")
 
 
@@ -240,7 +241,9 @@ LIST_JS = """([itemSel, titleSel, linkAttr]) => {
     let row = el.tagName === 'TR' ? '' : (el.innerText || '');
     if (el.tagName === 'TR') {
       const table = el.closest('table');
-      const heads = table ? [...table.querySelectorAll('thead th')].map(t => t.innerText.trim()) : [];
+      let hs = table ? [...table.querySelectorAll('thead th')] : [];
+      if (!hs.length && table) { const r0 = table.querySelector('tr'); hs = r0 ? [...r0.querySelectorAll('th')] : []; }
+      const heads = hs.map(t => t.innerText.replace(/\\s+/g, ' ').trim());
       const cells = [...el.querySelectorAll('td')].map(t => t.innerText.replace(/\\s+/g, ' ').trim());
       const off = heads.length - cells.length;
       row = cells.map((c, i) => (heads[i + off] ? heads[i + off] + ': ' : '') + c).join('\\n');
@@ -309,11 +312,29 @@ async def get_detail(ctx, list_page: Page, site: dict, item: dict) -> tuple[str,
     return await page_main_text(list_page), list_page.url
 
 
+AUTO_RULES = [   # category 가 'auto' 인 모음 사이트(링커리어 등)는 제목으로 분류
+    ("온라인", r"온라인|VOD|MOOC|이러닝|e-?러닝|웨비나|비대면"),
+    ("공정실습", r"공정|실습|클린룸|팹|fab|장비|소자\s*제작|패키징|웨이퍼"),
+    ("부트캠프", r"부트캠프|아카데미|양성\s*과정|K-?디지털|KDT|취업\s*연계|캠퍼스|트랙|스쿨|기수|\d+\s*기"),
+    ("AI교육", r"AI|인공지능|데이터|머신\s*러닝|딥\s*러닝|LLM"),
+]
+
+
+def category_of(site: dict, title: str) -> str:
+    cat = site.get("category", "공정실습")
+    if cat != "auto":
+        return cat
+    for c, rx in AUTO_RULES:
+        if re.search(rx, title, re.I):
+            return c
+    return "부트캠프"
+
+
 CAT_ICON = {"공정실습": "🔬", "부트캠프": "🏕", "AI교육": "🤖", "온라인": "💻"}
 
 
 def format_msg(site: dict, title: str, info: list[str]) -> str:
-    cat = site.get("category", "공정실습")
+    cat = category_of(site, title)
     lines = [f"{CAT_ICON.get(cat, '🔔')} [{cat}] {site['name']} · 새 공고", f"📌 {title}"]
     if info:
         lines.append("")
@@ -361,7 +382,7 @@ async def run(args) -> None:
                                 "category": site.get("category", "공정실습")})
             # 제목에 [마감] 등이 붙으면 앱에서 마감으로 표시
             for it in items:
-                if CLOSED_RE.search(it["title"]):
+                if CLOSED_RE.search(it["title"]) or (site.get("row_detail") and CARD_CLOSED_RE.search(it.get("row") or "")):
                     for a in arc["items"]:
                         if a["site"] == name and a["key"] == key_of(it["title"]):
                             a["closed"] = True
@@ -375,24 +396,39 @@ async def run(args) -> None:
 
             notify = not first_time or args.notify_existing
             # 알림 대상(새 글) + 앱에 아직 없는 관련 글(첫 실행 때 기존 글 채우기)
+            # 새 관련 글 + (사이트 첫 실행이면) 앱에 아직 없는 기존 관련 글
             todo = [it for it in items if is_relevant(site, it["title"]) and (
-                it in relevant or (name, key_of(it["title"])) not in arc_keys)]
+                it in relevant or (first_time and (name, key_of(it["title"])) not in arc_keys))]
             for it in todo:
                 try:
                     text, link = await get_detail(ctx, page, site, it)
                     info = extract_info(text)
                 except Exception as e:
                     print("   상세페이지 읽기 실패:", it["title"], "-", str(e).splitlines()[0][:100])
-                    info, link = [], it["link"] or site["url"]
+                    text, info, link = "", [], it["link"] or site["url"]
                 k = key_of(it["title"])
+                baseline_only = first_time and not args.notify_existing
                 if (name, k) not in arc_keys:
                     now = datetime.now(KST)
+                    dl = guess_deadline(it["title"], info, now)
+                    if site.get("deadline_regex"):
+                        m = re.search(site["deadline_regex"], text or "")
+                        got = parse_dates(m.group(1), now) if m else []
+                        dl = max(got).strftime("%Y-%m-%d") if got else dl
+                    last = guess_last_date(info, now)
+                    today = now.strftime("%Y-%m-%d")
+                    # 처음 등록하는 사이트의 기존 글은 아직 모집 중이거나 앞으로 일정이 있는 것만 앱에 넣는다
+                    if baseline_only and not ((dl and dl >= today) or (last and last >= today)):
+                        arc_keys.add((name, k))
+                        continue
                     arc["items"].append({
-                        "site": name, "category": site.get("category", "공정실습"),
+                        "site": name, "category": category_of(site, it["title"]),
                         "key": k, "title": it["title"], "link": link, "info": info,
                         "found": now.strftime("%Y-%m-%d %H:%M"),
-                        "deadline": guess_deadline(it["title"], info, now),
-                        "last_date": guess_last_date(info, now), "closed": False,
+                        "deadline": dl,
+                        "last_date": last,
+                        # 카드/표 형태 목록에 '모집마감'·'Closed' 배지가 붙어 있으면 마감으로
+                        "closed": bool(site.get("row_detail") and CARD_CLOSED_RE.search(text or "")),
                     })
                     arc_keys.add((name, k))
                 if it in relevant and notify:

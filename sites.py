@@ -10,6 +10,7 @@
 - row_detail: True 면 상세페이지 대신 목록의 그 줄(표의 행) 내용을 그대로 상세정보로 사용
 - relevant  : 이 정규식에 맞는 제목만 알림 (없으면 DEFAULT_RELEVANT 사용)
 - wait_for  : 페이지가 자바스크립트로 그려질 때 기다릴 선택자
+- deadline_regex: 모집 마감일을 자동으로 못 찾는 사이트용. 첫 번째 괄호 그룹이 마감 날짜
 
 새 사이트를 추가하려면 아래 리스트에 dict 하나만 더 넣으면 됩니다.
 """
@@ -23,18 +24,18 @@ DEFAULT_RELEVANT = (
 
 # 이런 제목은 모집공고가 아니므로 무시
 DEFAULT_EXCLUDE = (
-    r"수료증|선발\s*결과|합격자|결과\s*(안내|발표|공지)|입찰|채용|기숙사|서약서|설문|"
+    r"수료증|선발\s*결과|합격자|결과\s*(안내|발표|공지)|입찰|채용(?!\s*연계)|기숙사|서약서|설문|"
     r"고장|수리|정상화|shut\s*down|정전|공사|출입\s*금지|사용\s*불가|뉴스레터|보도자료|"
     r"수요\s*(및|조사)|활용도\s*조사|약관|개인정보|faq|q&a|로그인|회원가입|"
     r"현금영수증|강사|기고|칼럼|인터뷰|보류|입주|참가기업|기업\s*모집|과제|경진대회|공모전|"
     r"진행중인 교육이 없습니다|게시물이 없습니다|"
-    r"마감|모집\s*완료|접수\s*완료|종료"
+    r"마감(?!\s*임박)|모집\s*완료|접수\s*완료|종료"
 )
 
 # 제목 앞뒤에 붙었다 떨어졌다 하는 상태표시. 같은 글인지 비교할 때는 지우고 비교한다
 # (예: '[마감]2026년 12월 장비교육' 과 '2026년 12월 장비교육' 은 같은 글)
 STATUS_MARKS = (
-    r"[\[\(【<]\s*(마감|모집\s*완료|모집\s*마감|접수\s*마감|모집중|접수중|진행중|종료|new|hot|공지|수정)\s*[\]\)】>]|^\s*(new|hot)\b|[■□●◆★☆📣🔥]"
+    r"[\[\(【<]\s*(마감|모집\s*완료|모집\s*마감|접수\s*마감|모집중|접수중|진행중|종료|new|hot|공지|수정|마감\s*임박|추천|광고|hot|best)\s*[\]\)】>]|^\s*(new|hot)\b|[■□●◆★☆📣🔥]"
 )
 
 # 교육 전문 기관은 거의 모든 글이 관련 있으므로 조건을 넓게
@@ -127,5 +128,246 @@ SITES = [
         "url": "https://css.kanc.re.kr/cgnb02/snb05.do",
         "item": "a[href*='mode=view']",
         "relevant": TRAINING_RELEVANT,
+    },
+    # ---------------- 공정실습 (추가 조사) ----------------
+    {
+        "name": "KSIA 반도체아카데미 오프라인 강의",
+        "category": "공정실습",
+        "url": "https://academy.ksia.or.kr/lecture/offline",
+        "item": "ul.lecture-list > li",
+        "title": "h4",
+        "row_detail": True,
+        "wait_for": "ul.lecture-list > li h4",
+        "relevant": '공정|실습|장비|클린룸|팹|fab|후공정|패키징|소자|8대',
+        "deadline_regex": '신청기간\\s*:\\s*[\\d.]+\\s*~\\s*(\\d{4}\\.\\d{1,2}\\.\\d{1,2})',
+    },
+    {
+        "name": "POSTECH 환동해 글로컬 연합 아카데미(나노융합기술원 실습) 교육신청",
+        "category": "공정실습",
+        "url": "https://popens.postech.ac.kr/contents/03_apply/sub01.html",
+        "item": ".training-app-list .item",
+        "title": "h2",
+        "row_detail": True,
+        "relevant": '반도체',
+    },
+    {
+        "name": "차세대융합기술연구원(융기원) 공지사항",
+        "category": "공정실습",
+        "url": "https://aict.snu.ac.kr/bbs/BBSMSTR_000000000001/list.do",
+        "item": "button.board__link",
+        "title": ".board__subject-text",
+        "relevant": '반도체.*(교육|실습|과정|양성|교육생)|G-?SPEC|공정|클린룸|팹',
+    },
+    {
+        "name": "용인시산업진흥원 사업공지",
+        "category": "공정실습",
+        "url": "https://ypa.or.kr/information/businessnotice/",
+        "item": "a[href*='mod=document']",
+        "relevant": '반도체.*(교육|실습|과정|양성|교육생)|공정.*실습|클린룸',
+    },
+    {
+        "name": "평택산업진흥원 공지사항(미래기술학교)",
+        "category": "공정실습",
+        "url": "https://www.pipabiz.or.kr/web/contents/notice.do",
+        "item": "li.tr",
+        "title": ".board_tit",
+        "row_detail": True,
+        "static": True,
+        "relevant": '반도체.*(교육|실습|과정|양성|교육생)|미래기술학교|클린룸',
+    },
+    {
+        "name": "충북테크노파크 사업공고",
+        "category": "공정실습",
+        "url": "https://www.cbtp.or.kr/bbs/list.do?key=2608180019",
+        "item": "a[href*='bbs/view.do']",
+        "relevant": '반도체.*(교육|실습|양성|과정|교육생)|후공정|패키징|클린룸|(공정|장비).*교육|실무교육',
+    },
+    {
+        "name": "한경국립대 산학협력단 공지",
+        "category": "공정실습",
+        "url": "https://www.hknu.ac.kr/bbs/sanhak/350/artclList.do",
+        "item": "a[href*='artclView']",
+        "relevant": '반도체.*(교육|실습|모집|과정)|미래기술학교|클린룸',
+    },
+    {
+        "name": "한경국립대 취업·외부프로그램 공지",
+        "category": "공정실습",
+        "url": "https://www.hknu.ac.kr/bbs/kor/597/artclList.do",
+        "item": "a[href*='artclView']",
+        "relevant": '반도체.*(공정|장비|실습|클린룸)|클린룸|미래기술학교',
+    },
+    {
+        "name": "링커리어 검색(반도체 공정)",
+        "category": "auto",
+        "url": "https://linkareer.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%B5%EC%A0%95&tab=activity",
+        "item": "a[href^='/activity/']",
+        "relevant": '(반도체|공정).*(실습|양성\\s*과정|교육생|아카데미|교육\\s*과정|부트캠프)|클린룸',
+    },
+    # ---------------- 부트캠프 · AI교육 (aggregator 는 category=auto: 제목으로 자동 분류) ----------------
+    {
+        "name": "IDEC 반도체설계교육센터 공지",
+        "category": "부트캠프",
+        "url": "https://www.idec.or.kr/edu/notice/list",
+        "item": "td.left a[href*='notice/view']",
+        "relevant": '교육생|수강생|훈련생|양성|부트캠프|아카데미|강좌|교육\\s*(과정|신청|모집|안내|일정)|과정.*모집|모집.*과정',
+    },
+    {
+        "name": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+        "category": "부트캠프",
+        "url": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+        "item": "tr:has(td.title)",
+        "title": "td.title",
+        "row_detail": True,
+        "relevant": '.{6,}',
+    },
+    {
+        "name": "대한상의 경기인력개발원 취업연계과정",
+        "category": "부트캠프",
+        "url": "https://kg.korchamhrd.net/education/professionalSkillEduList.do?rootMenuId=3416&menuId=3422&mojip_cd=111001",
+        "item": "tr:has(td.title)",
+        "title": "td.title",
+        "row_detail": True,
+        "relevant": '반도체|팹리스|AI|인공지능|SW|소프트웨어|임베디드|데이터|설계',
+    },
+    {
+        "name": "한경국립대 반도체 부트캠프 공지",
+        "category": "부트캠프",
+        "url": "https://www.hknu.ac.kr/bbs/bootcamp/721/artclList.do",
+        "item": "td.td-subject a",
+        "relevant": '부트캠프|교육생|참여\\s*학생|교육\\s*(과정|신청|모집)|과정.*모집|실습',
+    },
+    {
+        "name": "SSAFY 삼성청년SW·AI아카데미 공지",
+        "category": "부트캠프",
+        "url": "https://www.ssafy.com/ksp/servlet/swp.main.controller.SwpIntroServlet",
+        "item": "a[href*='fnGoNotice']",
+        "relevant": '모집|선발|교육생|기수|설명회|지원',
+    },
+    {
+        "name": "KT 에이블스쿨 공지",
+        "category": "부트캠프",
+        "url": "https://aivle.kt.co.kr/home/brd/bbs/listAtclMain?mcd=HM00803000&bbsCd=NOTICE",
+        "item": "div.td.subject a",
+        "relevant": '모집|선발|교육생|설명회|지원',
+    },
+    {
+        "name": "LG Aimers 공지",
+        "category": "AI교육",
+        "url": "https://lgaimers.ai/",
+        "item": "li.swiper-slide:not(.swiper-slide-duplicate) a.notice_detail_btn",
+        "row_detail": True,
+        "relevant": '모집|선발|기\\s|교육|수강|Learning|일정',
+    },
+    {
+        "name": "SK하이닉스 뉴스룸 '모집' 검색(교육·Hy-Five)",
+        "category": "AI교육",
+        "url": "https://news.skhynix.co.kr/?s=%EB%AA%A8%EC%A7%91",
+        "item": "article.item a.item-link",
+        "title": ".title",
+        "relevant": '교육생|수강생|커리큘럼|Hy-?Five|하이파이브|Hy-?Po|하이포|아카데미|부트캠프|교육\\s*(과정|프로그램)',
+    },
+    {
+        "name": "링커리어 교육(AI·반도체)",
+        "category": "auto",
+        "url": "https://linkareer.com/list/education",
+        "item": "a.education-link",
+        "title": ".education-name",
+        "wait_for": "a.education-link",
+        "relevant": '(반도체|팹리스|RTL|SoC|FPGA|AI|인공지능|머신러닝|딥러닝|LLM|데이터|SW|소프트웨어).*(교육|부트캠프|아카데미|캠프|캠퍼스|과정|교육생|양성|스쿨|트랙)|(부트캠프|아카데미|캠퍼스).*(반도체|AI|인공지능|SW)',
+    },
+    {
+        "name": "캠퍼스픽 교육(AI·반도체)",
+        "category": "auto",
+        "url": "https://www.campuspick.com/education",
+        "item": "a.top[href*='/education/view']",
+        "title": "h2",
+        "wait_for": "a.top[href*='/education/view']",
+        "relevant": '(반도체|팹리스|RTL|SoC|FPGA|AI|인공지능|머신러닝|딥러닝|LLM|데이터|SW|소프트웨어).*(교육|부트캠프|아카데미|캠프|캠퍼스|과정|교육생|양성|스쿨|트랙)|(부트캠프|아카데미|캠퍼스).*(반도체|AI|인공지능|SW)',
+    },
+    {
+        "name": "씽유 대외활동(AI·반도체 교육)",
+        "category": "auto",
+        "url": "https://thinkyou.co.kr/extAct/",
+        "item": "div.title a[href*='/extAct/']",
+        "title": "h3",
+        "relevant": '(반도체|팹리스|RTL|SoC|FPGA|AI|인공지능|머신러닝|딥러닝|LLM|데이터|SW|소프트웨어).*(교육|부트캠프|아카데미|캠프|캠퍼스|과정|교육생|양성|스쿨|트랙)|(부트캠프|아카데미|캠퍼스).*(반도체|AI|인공지능|SW)',
+    },
+    {
+        "name": "올콘 교육(AI·반도체)",
+        "category": "auto",
+        "url": "https://www.all-con.co.kr/list/contest/6",
+        "item": "tr:has(td.title)",
+        "title": "td.title a",
+        "row_detail": True,
+        "relevant": '(반도체|팹리스|RTL|SoC|FPGA|AI|인공지능|머신러닝|딥러닝|LLM|데이터|SW|소프트웨어).*(교육|부트캠프|아카데미|캠프|캠퍼스|과정|교육생|양성|스쿨|트랙)|(부트캠프|아카데미|캠퍼스).*(반도체|AI|인공지능|SW)',
+    },
+    # ---------------- 온라인 교육 ----------------
+    {
+        "name": "KSIA 반도체아카데미 온라인 강의",
+        "category": "온라인",
+        "url": "https://academy.ksia.or.kr/lecture/online",
+        "item": "ul.lecture-list > li",
+        "title": "h4",
+        "row_detail": True,
+        "wait_for": "ul.lecture-list > li h4",
+        "relevant": '.{4,}',
+        "deadline_regex": '신청기간\\s*:\\s*[\\d.]+\\s*~\\s*(\\d{4}\\.\\d{1,2}\\.\\d{1,2})',
+    },
+    {
+        "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+        "category": "온라인",
+        "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+        "item": "table.tbl2 tbody tr.hand",
+        "title": "td.left b",
+        "row_detail": True,
+        "relevant": '.{4,}',
+        "deadline_regex": '신청기간\\s*:\\s*\\S+\\s*~\\s*\\S+\\s+\\S+\\s*~\\s*(\\d{4}-\\d{2}-\\d{2})',
+    },
+    {
+        "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+        "category": "온라인",
+        "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+        "item": "table.tbl2 tbody tr.hand",
+        "title": "td.left b",
+        "row_detail": True,
+        "relevant": '.{4,}',
+        "deadline_regex": '신청기간\\s*:\\s*\\S+\\s*~\\s*\\S+\\s+\\S+\\s*~\\s*(\\d{4}-\\d{2}-\\d{2})',
+    },
+    {
+        "name": "IDEC 동영상강좌(VOD)",
+        "category": "온라인",
+        "url": "https://www.idec.or.kr/vod/apply/list/",
+        "item": "table.tbl2 tbody tr.hand",
+        "title": "td.left b",
+        "row_detail": True,
+        "relevant": '.{4,}',
+    },
+    {
+        "name": "K-MOOC 신규강좌(반도체·AI)",
+        "category": "온라인",
+        "url": "https://www.kmooc.kr/view/course",
+        "item": "ul.card_list[data-role=program] > li.card_item",
+        "title": "strong.title",
+        "row_detail": True,
+        "wait_for": "ul.card_list[data-role=program] > li.card_item strong.title",
+        "relevant": '반도체|소자|회로|집적|웨이퍼|공정기술|전자공학|임베디드|AI|인공지능|머신\\s*러닝|딥\\s*러닝|데이터|파이썬|Python',
+    },
+    {
+        "name": "K-MOOC 반도체 강좌 검색",
+        "category": "온라인",
+        "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
+        "item": "ul.list_wrap.card_list > li.card_item:has(a[href*='/view/course/detail/'])",
+        "title": "strong.title",
+        "row_detail": True,
+        "wait_for": "li.card_item strong.title",
+        "relevant": '반도체|소자|회로|웨이퍼|공정|패키징|칩',
+    },
+    {
+        "name": "부스트코스 무료강의(AI·데이터)",
+        "category": "온라인",
+        "url": "https://www.boostcourse.org/opencourse",
+        "item": "li > a:has(div.info_wrap div.title)",
+        "title": "div.title strong",
+        "relevant": '^(?!.*(기획서|제안서|마케팅|영상|엑셀|글쓰기|보고서|디자인)).*(AI|인공지능|머신\\s*러닝|딥\\s*러닝|데이터|파이썬|Python|PyTorch|자연어|컴퓨터\\s*비전|CNN|LLM)',
     },
 ]
