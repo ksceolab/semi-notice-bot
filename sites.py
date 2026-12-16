@@ -66,11 +66,14 @@ SITES = [
         "relevant": TRAINING_RELEVANT,
     },
     {
-        "name": "SEMI 트레이닝(공정실습)",
-        "url": "https://www.semi.org/ko/taxonomy/term/46466",
-        "item": "article.event--teaser",
-        "title": "h1",
-        "link_attr": "about",
+        # semi.org 는 해외 서버(GitHub)에서 봇 확인 화면으로 막혀서,
+        # SEMI Korea 의 교육 등록 사이트를 대신 본다 (차수별 사전등록기간이 바로 나옴)
+        "name": "SEMI 코리아 교육(공정실습 등)",
+        "url": "https://semikrprogram.com/",
+        "item": "li.height_li",
+        "title": ".pr_big_title",
+        "row_detail": True,
+        "relevant": r"교육|실습|tutorial|hands",
     },
     {
         "name": "SPTA 반도체공정기술교육원",

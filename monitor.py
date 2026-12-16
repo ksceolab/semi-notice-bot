@@ -172,7 +172,7 @@ def send(text: str, url: str | None = None, dry: bool = False) -> None:
 
 # ---------------------------------------------------------------- 상세정보 추출
 FIELD_PATTERNS = [
-    ("📝 모집", r"(모집|접수|신청|원서)\s*(기간|일정|마감|기한)|모집\s*일정|신청\s*방법"),
+    ("📝 모집", r"(모집|접수|신청|원서|등록)\s*(기간|일정|마감|기한)|모집\s*일정|신청\s*방법"),
     ("📅 교육", r"(교육|실습|훈련|과정|강의)\s*(기간|일정|일시|날짜)|일\s*시|개강"),
     ("👥 대상", r"(교육|모집|지원|신청)?\s*대상|지원\s*자격|자격\s*요건"),
     ("📍 장소", r"(교육)?\s*장\s*소|교육장"),
@@ -237,7 +237,7 @@ LIST_JS = """([itemSel, titleSel, linkAttr]) => {
     }
     if (/^(#|javascript)/i.test(link)) link = '';
     // 표의 한 줄이면 머리글과 짝지어 '모집기간: ...' 형태로
-    let row = '';
+    let row = el.tagName === 'TR' ? '' : (el.innerText || '');
     if (el.tagName === 'TR') {
       const table = el.closest('table');
       const heads = table ? [...table.querySelectorAll('thead th')].map(t => t.innerText.trim()) : [];
