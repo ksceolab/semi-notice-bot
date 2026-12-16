@@ -260,14 +260,6 @@ SITES = [
         "relevant": '모집|선발|기\\s|교육|수강|Learning|일정',
     },
     {
-        "name": "SK하이닉스 뉴스룸 '모집' 검색(교육·Hy-Five)",
-        "category": "AI교육",
-        "url": "https://news.skhynix.co.kr/?s=%EB%AA%A8%EC%A7%91",
-        "item": "article.item a.item-link",
-        "title": ".title",
-        "relevant": '교육생|수강생|커리큘럼|Hy-?Five|하이파이브|Hy-?Po|하이포|아카데미|부트캠프|교육\\s*(과정|프로그램)',
-    },
-    {
         "name": "링커리어 교육(AI·반도체)",
         "category": "auto",
         "url": "https://linkareer.com/list/education",
