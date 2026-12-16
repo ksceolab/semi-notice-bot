@@ -1,9 +1,15 @@
 {
-  "name": "반도체·AI 교육 공고",
-  "short_name": "교육공고",
+  "name": "교육 공고 모음집",
+  "short_name": "공고 모음집",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f4f5f7",
   "theme_color": "#0f172a",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
 }

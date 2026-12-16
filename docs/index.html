@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>반도체·AI 교육 공고</title>
+<title>교육 공고 모음집</title>
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="교육공고">
+<meta name="apple-mobile-web-app-title" content="공고 모음집">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
@@ -140,14 +140,13 @@
 </head>
 <body>
 <nav class="nav"><div class="nav-in">
-  <div class="brand"><img src="icon.svg" alt="">교육 공고</div>
+  <div class="brand"><img src="icon.svg" alt="">교육 공고 모음집</div>
   <div class="updated" id="updated"></div>
 </div></nav>
 
 <div class="wrap">
   <section class="hero">
-    <h1>반도체·AI 교육,<br><span class="dim">한눈에.</span></h1>
-    <p id="lead">불러오는 중…</p>
+    <h1>교육 공고 모음집</h1>
   </section>
 
   <label class="search">
@@ -246,7 +245,6 @@ function render() {
     </article>`;
   }).join("") : `<div class="empty">${tab === "open" ? "지금 모집 중으로 확인된 공고가 없어요." : "조건에 맞는 공고가 없어요."}</div>`;
 
-  $("lead").innerHTML = `지금 <b>모집 중 ${data.items.filter((it) => group({ st: status(it) }) === "open").length}개</b>. ${(data.sites || []).length}개 기관 게시판을 3시간마다 확인해요.`;
   updateSlider();
   const on = $("chips").querySelector(".chip.on");
   if (on && site) glideTo(on.offsetLeft - (track.clientWidth - on.offsetWidth) / 2);
@@ -315,7 +313,7 @@ fetch("announcements.json?t=" + Date.now()).then((r) => r.json()).then((d) => {
   $("sites").innerHTML = (d.sites || []).map((s) =>
     `<div><span class="dot" style="background:${s.ok ? "var(--green)" : "#ff3b30"}"></span><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok ? "" : " (확인 실패)"}</div>`).join("");
   render();
-}).catch(() => { $("lead").textContent = "데이터를 불러오지 못했어요."; });
+}).catch(() => { $("list").innerHTML = `<div class="empty">데이터를 불러오지 못했어요.</div>`; });
 </script>
 </body>
 </html>

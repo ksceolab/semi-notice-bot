@@ -270,6 +270,23 @@ SITES = [
         "relevant": "모집|신청|참가|참여|교육|실습|캠프",
     },
     {
+        # 명지대 공학교육혁신센터: 컨소시엄 패키징교육 담당. 반도체 융합캠프 등 컨소시엄 모집이 여기 올라옴
+        "name": "명지대 공학교육혁신센터 공지(반도체 컨소시엄)",
+        "category": "공정실습",
+        "url": "https://www.mju.ac.kr/bbs/eng/1736/artclList.do",
+        "item": "td._artclTdTitle a[href*=artclView]",
+        "relevant": "반도체|컨소시엄|공정|패키징|실습",
+    },
+    {
+        # 공주대: 컨소시엄 설계교육 담당. 컨소시엄 사이트의 공주대 게시판
+        "name": "공주대 공학교육혁신센터 공지(반도체 컨소시엄)",
+        "category": "공정실습",
+        "url": "https://ngscc.kr/sub/sub04_01.php?category=%EA%B3%B5%EC%A3%BC%EB%8C%80%20%EA%B3%B5%ED%95%99%EA%B5%90%EC%9C%A1%ED%98%81%EC%8B%A0%EC%84%BC%ED%84%B0",
+        "item": "a[href*='mode=view']",
+        "static": True,
+        "relevant": "반도체|설계|모집|신청|참가|참여|교육|실습|캠프",
+    },
+    {
         "name": "링커리어 교육(AI·반도체)",
         "category": "auto",
         "url": "https://linkareer.com/list/education",
