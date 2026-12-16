@@ -287,7 +287,11 @@ async def open_list(page: Page, site: dict) -> list[dict]:
 
 def is_relevant(site: dict, title: str) -> bool:
     inc = site.get("relevant", DEFAULT_RELEVANT)
-    return bool(re.search(inc, title, re.I)) and not re.search(DEFAULT_EXCLUDE, title, re.I)
+    if re.search(DEFAULT_EXCLUDE, title, re.I):
+        return False
+    if site.get("exclude") and re.search(site["exclude"], title, re.I):   # 사이트별 추가 제외
+        return False
+    return bool(re.search(inc, title, re.I))
 
 
 async def get_detail(ctx, list_page: Page, site: dict, item: dict) -> tuple[str, str]:

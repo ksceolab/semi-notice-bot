@@ -29,6 +29,7 @@ DEFAULT_EXCLUDE = (
     r"수요\s*(및|조사)|활용도\s*조사|약관|개인정보|faq|q&a|로그인|회원가입|"
     r"현금영수증|강사|기고|칼럼|인터뷰|보류|입주|참가기업|기업\s*모집|과제|경진대회|공모전|"
     r"진행중인 교육이 없습니다|게시물이 없습니다|"
+    r"선발\s*(학생|결과|자|팀)|합격자|최종\s*결과|결과\s*(안내|발표)|수상|"
     r"마케팅|콘텐츠\s*제작|무역|물류|회계|세무|영상\s*편집|쇼핑몰|뷰티|요리|부동산|"
     r"마감(?!\s*임박)|모집\s*완료|접수\s*완료|종료"
 )
@@ -258,6 +259,15 @@ SITES = [
         "item": "li.swiper-slide:not(.swiper-slide-duplicate) a.notice_detail_btn",
         "row_detail": True,
         "relevant": '모집|선발|기\\s|교육|수강|Learning|일정',
+    },
+    {
+        # 인하대·명지대·공주대 차세대반도체 컨소시엄 (인하대 주관, 공정교육 담당). 세 대학 재학생 대상
+        "name": "차세대반도체 컨소시엄(인하대 주관) 공지",
+        "category": "공정실습",
+        "url": "https://ngscc.kr/sub/sub04_01.php?category=%EC%B0%A8%EC%84%B8%EB%8C%80%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%BB%A8%EC%86%8C%EC%8B%9C%EC%97%84(%EA%B3%B5%ED%86%B5)",
+        "item": "a[href*='mode=view']",
+        "static": True,
+        "relevant": "모집|신청|참가|참여|교육|실습|캠프",
     },
     {
         "name": "링커리어 교육(AI·반도체)",
