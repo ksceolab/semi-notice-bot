@@ -692,7 +692,7 @@
    "last_date": "2025-09-23"
   }
  ],
- "updated": "2026-12-16 14:11",
+ "updated": "2026-12-16 14:20",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -717,7 +717,7 @@
   {
    "name": "SEMI 트레이닝(공정실습)",
    "url": "https://www.semi.org/ko/taxonomy/term/46466",
-   "ok": true
+   "ok": false
   },
   {
    "name": "SPTA 반도체공정기술교육원",
