@@ -263,7 +263,9 @@ async def open_list(page: Page, site: dict) -> list[dict]:
         r = requests.get(site["url"], headers={"User-Agent": UA}, timeout=30)
         r.raise_for_status()
         r.encoding = r.apparent_encoding if r.encoding in (None, "ISO-8859-1") else r.encoding
-        await page.set_content(r.text, wait_until="domcontentloaded")
+        # 목록 HTML만 필요하니 외부 스크립트·스타일은 빼고 넣는다 (해외 서버에서 스크립트 로딩이 멈추는 경우 방지)
+        html = re.sub(r"<script\b[^>]*>.*?</script>|<link\b[^>]*>", "", r.text, flags=re.S | re.I)
+        await page.set_content(html, wait_until="domcontentloaded")
     else:
         await page.goto(site["url"], wait_until="domcontentloaded", timeout=45000)
         try:
