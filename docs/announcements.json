@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[mbc아카데미컴퓨터교육센터]생성형ai를활용한영상웹퍼블리셔&프론트엔드개발자양성",
+   "title": "[MBC아카데미 컴퓨터교육센터] 생성형 AI를 활용한 영상 웹퍼블리셔&프론트엔드 개발자 양성",
+   "link": "https://linkareer.com/activity/371777",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.16 ~ 2026.12.21",
+    "🔢 인원 | 모집인원 24명"
+   ],
+   "found": "2026-12-17 03:38",
+   "deadline": "2026-12-21",
+   "last_date": "2026-12-21",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "성균관대학교판교캠퍼스ai교육,모델개발·경량화·기기적용부터취업연계까지",
+   "title": "성균관대학교 판교캠퍼스 AI 교육, 모델 개발·경량화·기기 적용부터 취업연계까지",
+   "link": "https://linkareer.com/activity/371687",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.16 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-17 03:38",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "임베디드&온디바이스ai취업전액국비부트캠프",
+   "title": "임베디드&온디바이스 AI취업 전액국비 부트캠프",
+   "link": "https://linkareer.com/activity/371686",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.16 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-17 03:38",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "[대한상공회의소]인텔aiforx실무프로젝트과정",
+   "title": "[대한상공회의소] 인텔 AI for X 실무 프로젝트 과정",
+   "link": "https://linkareer.com/activity/371778",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.16 ~ 2026.12.18",
+    "🔢 인원 | 모집인원 30명"
+   ],
+   "found": "2026-12-17 03:37",
+   "deadline": "2026-12-18",
+   "last_date": "2026-12-18",
+   "closed": false
+  },
+  {
    "site": "링커리어 검색(반도체 공정)",
    "category": "공정실습",
    "key": "반도체장비및공정실무엔지니어양성과정8기",
@@ -739,7 +799,7 @@
    "found": "2026-12-16 14:55",
    "deadline": "2026-12-18",
    "last_date": "2026-12-18",
-   "closed": false
+   "closed": true
   },
   {
    "site": "링커리어 교육(AI·반도체)",
@@ -1990,12 +2050,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-16 16:02",
+ "updated": "2026-12-17 03:39",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2007,7 +2067,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2155,6 +2215,30 @@
    "category": "AI교육"
   },
   {
+   "name": "차세대반도체 컨소시엄(인하대 주관) 공지",
+   "url": "https://ngscc.kr/sub/sub04_01.php?category=%EC%B0%A8%EC%84%B8%EB%8C%80%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%BB%A8%EC%86%8C%EC%8B%9C%EC%97%84(%EA%B3%B5%ED%86%B5)",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "명지대 공학교육혁신센터 공지(반도체 컨소시엄)",
+   "url": "https://www.mju.ac.kr/bbs/eng/1736/artclList.do",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "공주대 공학교육혁신센터 공지(반도체 컨소시엄)",
+   "url": "https://ngscc.kr/sub/sub04_01.php?category=%EA%B3%B5%EC%A3%BC%EB%8C%80%20%EA%B3%B5%ED%95%99%EA%B5%90%EC%9C%A1%ED%98%81%EC%8B%A0%EC%84%BC%ED%84%B0",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "성균관대 반도체특성화대학 공지",
+   "url": "https://ase.skku.edu/ase/notice.do",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
    "name": "링커리어 교육(AI·반도체)",
    "url": "https://linkareer.com/list/education",
    "ok": true,
@@ -2169,7 +2253,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": false,
+   "ok": true,
    "category": "auto"
   },
   {
