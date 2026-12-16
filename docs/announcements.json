@@ -1,6 +1,96 @@
 {
  "items": [
   {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "❗선착순10명｜취업률94.4%｜삼성·sk·현대차취업직무기술서발급｜카티아반도체·자동차·로봇설계·해석취업캠프",
+   "title": "❗선착순 10명｜취업률 94.4%｜삼성·SK·현대차 취업 직무기술서 발급｜카티아 반도체·자동차·로봇 설계·해석 취업캠프",
+   "link": "https://linkareer.com/activity/321836",
+   "info": [
+    "📝 모집 | 접수기간 2026.10.14 ~ 2026.12.21",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-16 15:06",
+   "deadline": "2026-12-21",
+   "last_date": "2026-12-21",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[rtl설계·uvm검증반도체엔지니어과정]ai시스템반도체설계(3기)(전액국비취업연계교육/월최대100만원수당/kdtai캠퍼스)",
+   "title": "[RTL 설계·UVM 검증 반도체 엔지니어 과정] AI 시스템반도체 설계 (3기) (전액국비 취업연계 교육/월 최대 100만원 수당/KDT AI캠퍼스)",
+   "link": "https://linkareer.com/activity/334036",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.16 ~ 2027.01.04",
+    "🔢 인원 | 모집인원 40명"
+   ],
+   "found": "2026-12-16 15:06",
+   "deadline": "2027-01-04",
+   "last_date": "2027-01-04",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[전액무료]올해마지막전액무료ai!ai캠퍼스2기최종모집",
+   "title": "[전액무료] 올해 마지막 전액무료 AI ! AI캠퍼스 2기 최종 모집",
+   "link": "https://linkareer.com/activity/367322",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.27 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 150명"
+   ],
+   "found": "2026-12-16 15:06",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[전액무료]피지컬ai&ai엔지니어&자율주행부트캠프(겨울방학반12/28동시개강)",
+   "title": "[전액무료] 피지컬 AI & AI엔지니어 & 자율주행 부트캠프 (겨울방학반 12/28 동시개강★)",
+   "link": "https://linkareer.com/activity/369355",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.07 ~ 2026.12.23",
+    "🔢 인원 | 모집인원 80명"
+   ],
+   "found": "2026-12-16 15:06",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "physicalai로봇엔지니어(2기)[ros2·ai비전·자율주행](취업률90%/전액국비취업연계교육/월최대100만원수당/kdtai캠퍼",
+   "title": "[마감임박] Physical AI 로봇 엔지니어(2기) [ROS2·AI비전·자율주행] (취업률90%/전액국비 취업연계 교육/월 최대 100만원 수당 /KDT AI캠퍼",
+   "link": "https://linkareer.com/activity/334015",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.02 ~ 2026.12.18",
+    "🔢 인원 | 모집인원 25명"
+   ],
+   "found": "2026-12-16 15:05",
+   "deadline": "2026-12-18",
+   "last_date": "2026-12-18",
+   "closed": false
+  },
+  {
+   "site": "링커리어 검색(반도체 공정)",
+   "category": "공정실습",
+   "key": "반도체장비및공정실무엔지니어양성과정8기",
+   "title": "반도체 장비 및 공정 실무 엔지니어 양성과정 8기",
+   "link": "https://linkareer.com/activity/366209",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.23 ~ 2026.12.23",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-16 15:04",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
    "site": "캠퍼스픽 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "[전액무료]피지컬i·온디바이스ai부트캠프12월개강(서울/대전/울산)",
@@ -1975,12 +2065,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-16 14:58",
+ "updated": "2026-12-16 15:08",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -1992,7 +2082,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -2142,7 +2232,7 @@
   {
    "name": "SK하이닉스 뉴스룸 '모집' 검색(교육·Hy-Five)",
    "url": "https://news.skhynix.co.kr/?s=%EB%AA%A8%EC%A7%91",
-   "ok": true,
+   "ok": false,
    "category": "AI교육"
   },
   {
@@ -2160,7 +2250,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": true,
+   "ok": false,
    "category": "auto"
   },
   {
