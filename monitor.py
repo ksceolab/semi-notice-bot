@@ -84,47 +84,47 @@ DATE_PARTS = re.compile(
     r"(?:(20\d{2})\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})(?!\d)")
 
 
-def parse_dates(text: str, found: datetime) -> list[datetime]:
+def parse_dates(text: str, found: datetime, ref_year: int | None = None) -> list[datetime]:
+    """글 속 날짜들을 datetime 으로. 연도가 없으면 앞에 나온 연도 → 글에 적힌 연도 → 수집한 해 순으로 가정.
+    수집한 해로 가정했는데 6개월 넘게 과거면(12월에 본 '1월 5일' 등) 다음 해로 본다."""
     out, year = [], None
     for y, mo, d in DATE_PARTS.findall(text):
         if y:
             year = int(y)
+        base = year or ref_year
         try:
-            dt = datetime(year or found.year, int(mo), int(d), tzinfo=KST)
+            dt = datetime(base or found.year, int(mo), int(d), tzinfo=KST)
         except ValueError:
             continue
-        if not year and dt < found - timedelta(days=90):
+        if not base and dt < found - timedelta(days=180):
             dt = dt.replace(year=dt.year + 1)
         out.append(dt)
     return out
 
 
+def _ref_year(texts: list[str], found: datetime) -> int | None:
+    years = [int(y) for t in texts for y in re.findall(r"(20\d{2})\s*[.\-/년]", t)
+             if found.year - 1 <= int(y) <= found.year + 1]
+    return max(years) if years else None
+
+
 def guess_last_date(info: list[str], found: datetime) -> str | None:
     """본문에 나온 날짜 중 가장 늦은 날짜. 마감일을 못 찾은 글이 지났는지 판단하는 용도."""
-    dates = [d for l in info for d in parse_dates(l.split("|", 1)[-1], found)
+    ref = _ref_year(info, found)
+    dates = [d for l in info for d in parse_dates(l.split("|", 1)[-1], found, ref)
              if 2000 < d.year < found.year + 3]
     return max(dates).strftime("%Y-%m-%d") if dates else None
 
 
 def guess_deadline(title: str, info: list[str], found: datetime) -> str | None:
     """모집(신청)기간 줄이나 제목의 '(~12/18)'에서 마감일을 추정. 못 찾으면 None."""
-    cands = [l for l in info if l.startswith("📝")]
+    ref = _ref_year(info + [title], found)
+    cands = [l.split("|", 1)[-1] for l in info if l.startswith("📝")]
     m = re.search(r"~\s*([\d./월일\s]+)\)", title)
     if m:
         cands.append(m.group(1))
     for text in cands:
-        text = text.split("|", 1)[-1]
-        dates = []
-        year = None
-        for y, mo, d in DATE_PARTS.findall(text):
-            year = int(y) if y else year
-            try:
-                dt = datetime(year or found.year, int(mo), int(d), tzinfo=KST)
-            except ValueError:
-                continue
-            if not y and not year and dt < found - timedelta(days=90):
-                dt = dt.replace(year=dt.year + 1)
-            dates.append(dt)
+        dates = parse_dates(text, found, ref)
         if dates:
             return max(dates).strftime("%Y-%m-%d")
     return None
@@ -309,8 +309,12 @@ async def get_detail(ctx, list_page: Page, site: dict, item: dict) -> tuple[str,
     return await page_main_text(list_page), list_page.url
 
 
+CAT_ICON = {"공정실습": "🔬", "부트캠프": "🏕", "AI교육": "🤖", "온라인": "💻"}
+
+
 def format_msg(site: dict, title: str, info: list[str]) -> str:
-    lines = [f"🔔 [{site['name']}] 새 공고", f"📌 {title}"]
+    cat = site.get("category", "공정실습")
+    lines = [f"{CAT_ICON.get(cat, '🔔')} [{cat}] {site['name']} · 새 공고", f"📌 {title}"]
     if info:
         lines.append("")
         lines += info
@@ -323,6 +327,9 @@ def format_msg(site: dict, title: str, info: list[str]) -> str:
 async def run(args) -> None:
     state = load_state()
     arc = load_archive()
+    cat_of = {x["name"]: x.get("category", "공정실습") for x in SITES}
+    for x in arc["items"]:
+        x.setdefault("category", cat_of.get(x["site"], "공정실습"))
     arc_keys = {(x["site"], x["key"]) for x in arc["items"]}
     site_status = []
     sites = [s for s in SITES if not args.only or args.only.lower() in s["name"].lower()]
@@ -343,13 +350,15 @@ async def run(args) -> None:
                 n = state["fail"].get(name, 0) + 1
                 state["fail"][name] = n
                 print(f"✗ {name}: 실패 {n}회 - {str(e).splitlines()[0][:150]}")
-                site_status.append({"name": name, "url": site["url"], "ok": False})
+                site_status.append({"name": name, "url": site["url"], "ok": False,
+                                    "category": site.get("category", "공정실습")})
                 if n == FAIL_ALERT_AFTER:
                     send(f"⚠ [{name}] {n}회 연속 확인 실패\n사이트 주소/구조가 바뀌었을 수 있어요.\n{e}"[:500],
                          site["url"], args.dry_run)
                 continue
             state["fail"][name] = 0
-            site_status.append({"name": name, "url": site["url"], "ok": True})
+            site_status.append({"name": name, "url": site["url"], "ok": True,
+                                "category": site.get("category", "공정실습")})
             # 제목에 [마감] 등이 붙으면 앱에서 마감으로 표시
             for it in items:
                 if CLOSED_RE.search(it["title"]):
@@ -379,7 +388,8 @@ async def run(args) -> None:
                 if (name, k) not in arc_keys:
                     now = datetime.now(KST)
                     arc["items"].append({
-                        "site": name, "key": k, "title": it["title"], "link": link, "info": info,
+                        "site": name, "category": site.get("category", "공정실습"),
+                        "key": k, "title": it["title"], "link": link, "info": info,
                         "found": now.strftime("%Y-%m-%d %H:%M"),
                         "deadline": guess_deadline(it["title"], info, now),
                         "last_date": guess_last_date(info, now), "closed": False,

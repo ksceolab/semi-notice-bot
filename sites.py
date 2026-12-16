@@ -2,6 +2,7 @@
 
 각 항목 설명
 - name      : 알림에 표시될 기관 이름
+- category  : 분류 (공정실습 / AI교육 / 부트캠프 / 온라인). 앱의 분류 탭과 알림 머리말에 쓰임
 - url       : 공지/모집 목록 페이지 주소
 - item      : 목록에서 '글 하나'를 가리키는 CSS 선택자 (기본값 "a")
 - title     : item 안에서 제목만 뽑을 선택자 (없으면 item 전체 글자)
@@ -39,20 +40,25 @@ STATUS_MARKS = (
 # 교육 전문 기관은 거의 모든 글이 관련 있으므로 조건을 넓게
 TRAINING_RELEVANT = r".{6,}"
 
+CATEGORIES = ["공정실습", "부트캠프", "AI교육", "온라인"]
+
 SITES = [
     # ---------------- 사용자가 지정한 곳 ----------------
     {
         "name": "렛유인 공지",
+        "category": "공정실습",
         "url": "https://www.letuin.com/support/Notice/list",
         "item": "a[href*='Notice/view']",
     },
     {
         "name": "렛유인 국비교육(내일도)",
+        "category": "공정실습",
         "url": "https://naeildo-letuinedu.com/",
         "item": "a[href*='NtcView']",
     },
     {
         "name": "서울대 반도체공동연구소 공지",
+        "category": "공정실습",
         "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
         "item": ".request_list a.text_ellipsis",
         "wait_for": ".request_list a.text_ellipsis",
@@ -61,6 +67,7 @@ SITES = [
     },
     {
         "name": "KSTI 한국반도체교육원",
+        "category": "공정실습",
         "url": "https://ksti.co.kr/notice",
         "item": "a[href*='/notice/']",
         "relevant": TRAINING_RELEVANT,
@@ -69,6 +76,7 @@ SITES = [
         # semi.org 는 해외 서버(GitHub)에서 봇 확인 화면으로 막혀서,
         # SEMI Korea 의 교육 등록 사이트를 대신 본다 (차수별 사전등록기간이 바로 나옴)
         "name": "SEMI 코리아 교육(공정실습 등)",
+        "category": "공정실습",
         "url": "https://semikrprogram.com/",
         "item": "li.height_li",
         "title": ".pr_big_title",
@@ -77,6 +85,7 @@ SITES = [
     },
     {
         "name": "SPTA 반도체공정기술교육원",
+        "category": "공정실습",
         "url": "https://www.sptakorea.com/",
         "item": "a[href*='/post/']",
         "static": True,   # 브라우저로 열면 글 목록이 늦게 그려져서, 원본 HTML 을 읽는다
@@ -84,6 +93,7 @@ SITES = [
     },
     {
         "name": "나노종합기술원(나종기) 교육일정",
+        "category": "공정실습",
         "url": "https://www.nnfc.re.kr/prog/edu/kor/sub01_03_04_02/list_year.do",
         "item": "table tbody tr",
         "title": "td",
@@ -92,17 +102,20 @@ SITES = [
     },
     {
         "name": "KSIA 한국반도체산업협회 공지",
+        "category": "공정실습",
         "url": "https://www.ksia.or.kr/bbs/board.php?bo_table=notice",
         "item": "a[href*='wr_id']",
         "relevant": r"교육|실습|아카데미|과정|부트캠프|양성",
     },
     {
         "name": "KSIA 반도체아카데미 공지",
+        "category": "공정실습",
         "url": "https://academy.ksia.or.kr/insights/notice",
         "item": "a[href*='/insights/notice/']",
     },
     {
         "name": "수원대 취업공지(반도체공정교육)",
+        "category": "공정실습",
         "url": "https://www.suwon.ac.kr/index.html?menuno=677",
         "item": ".subject a",
         "relevant": r"반도체|공정|클린룸|팹|fab",
@@ -110,6 +123,7 @@ SITES = [
     # ---------------- 추가로 찾은 곳 ----------------
     {
         "name": "한국나노기술원(KANC) 교육",
+        "category": "공정실습",
         "url": "https://css.kanc.re.kr/cgnb02/snb05.do",
         "item": "a[href*='mode=view']",
         "relevant": TRAINING_RELEVANT,
