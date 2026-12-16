@@ -1,6 +1,292 @@
 {
  "items": [
   {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi반도체공정기술교육2026기초과정(상반기)",
+   "title": "SEMI 반도체공정기술교육 2026 기초과정 (상반기)",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 4월 20일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-04-20",
+   "last_date": "2026-04-20",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi반도체공정기술교육2026중급과정",
+   "title": "SEMI 반도체공정기술교육 2026 중급과정",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 4월 21일-4월 23일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-04-23",
+   "last_date": "2026-04-23",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20261차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 1차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 3월 10일-3월 13일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-03-13",
+   "last_date": "2026-03-13",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20262차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 2차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 4월 7일-4월 13일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-04-13",
+   "last_date": "2026-04-13",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi안전표준교육2026(상반기)기초과정",
+   "title": "SEMI 안전표준교육 2026 (상반기) 기초과정",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 6월 10일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-06-10",
+   "last_date": "2026-06-10",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi안전표준교육2026(상반기)심화과정",
+   "title": "SEMI 안전표준교육 2026 (상반기) 심화과정",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 6월 11일-6월 12일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-06-12",
+   "last_date": "2026-06-12",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20263차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 3차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 4월 28일-5월 6일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-05-06",
+   "last_date": "2026-05-06",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi반도체패키징기술교육2026",
+   "title": "SEMI 반도체패키징기술교육 2026",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 6월 17일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-06-17",
+   "last_date": "2026-06-17",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20264차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 4차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 7월 7일-7월 13일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-07-13",
+   "last_date": "2026-07-13",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi반도체테스트기술교육2026",
+   "title": "SEMI 반도체테스트기술교육 2026",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 9월 9일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-09-09",
+   "last_date": "2026-09-09",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20265차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 5차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 8월 11일-8월 17일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-08-17",
+   "last_date": "2026-08-17",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi안전표준교육2026(하반기)기초과정",
+   "title": "SEMI 안전표준교육 2026 (하반기) 기초과정",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 10월 21일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-21",
+   "last_date": "2026-10-21",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi안전표준교육2026(하반기)심화과정",
+   "title": "SEMI 안전표준교육 2026 (하반기) 심화과정",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 10월 22일-10월 23일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-23",
+   "last_date": "2026-10-23",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi소프트웨어표준교육2026",
+   "title": "SEMI 소프트웨어표준교육 2026",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 10월 23일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-23",
+   "last_date": "2026-10-23",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi반도체공정기술교육2026기초과정(하반기)",
+   "title": "SEMI 반도체공정기술교육 2026 기초과정 (하반기)",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 10월 12일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-12",
+   "last_date": "2026-10-12",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi반도체공정기술교육2026심화과정",
+   "title": "SEMI 반도체공정기술교육 2026 심화과정",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 10월 13일-10월 14일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-14",
+   "last_date": "2026-10-14",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "semi반도체계측검사기술교육2026",
+   "title": "SEMI 반도체계측검사기술교육 2026",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 현장등록기간 2026년 10월 22일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-22",
+   "last_date": "2026-10-22",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20266차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 6차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 9월 1일-9월 7일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-09-07",
+   "last_date": "2026-09-07",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20267차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 7차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 9월 29일-10월 6일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-06",
+   "last_date": "2026-10-06",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체공정실습교육20268차",
+   "title": "대학생을 위한 반도체공정실습교육 2026 8차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 10월 13일-10월 19일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-10-19",
+   "last_date": "2026-10-19",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체패키징실습교육20261차",
+   "title": "대학생을 위한 반도체패키징실습교육 2026 1차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 11월 3일-11월 13일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-11-13",
+   "last_date": "2026-11-13",
+   "closed": false
+  },
+  {
+   "site": "SEMI 코리아 교육(공정실습 등)",
+   "key": "대학생을위한반도체패키징실습교육20262차",
+   "title": "대학생을 위한 반도체패키징실습교육 2026 2차",
+   "link": "https://semikrprogram.com/",
+   "info": [
+    "📝 모집 | 사전등록기간 2026년 11월 10일-11월 16일"
+   ],
+   "found": "2026-12-16 14:23",
+   "deadline": "2026-11-16",
+   "last_date": "2026-11-16",
+   "closed": false
+  },
+  {
    "site": "KSIA 반도체아카데미 공지",
    "key": "[교육모집]ai반도체장비데이터이상탐지교육과정교육생을모집합니다.(~11/30)",
    "title": "[교육모집] AI 반도체 장비 데이터 이상탐지 교육과정 교육생을 모집합니다. (~11/30)",
@@ -692,7 +978,7 @@
    "last_date": "2025-09-23"
   }
  ],
- "updated": "2026-12-16 14:21",
+ "updated": "2026-12-16 14:24",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -715,9 +1001,9 @@
    "ok": true
   },
   {
-   "name": "SEMI 트레이닝(공정실습)",
-   "url": "https://www.semi.org/ko/taxonomy/term/46466",
-   "ok": false
+   "name": "SEMI 코리아 교육(공정실습 등)",
+   "url": "https://semikrprogram.com/",
+   "ok": true
   },
   {
    "name": "SPTA 반도체공정기술교육원",
