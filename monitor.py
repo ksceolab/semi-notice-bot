@@ -124,8 +124,12 @@ def guess_deadline(title: str, info: list[str], found: datetime) -> str | None:
     m = re.search(r"~\s*([\d./월일\s]+)\)", title)
     if m:
         cands.append(m.group(1))
-    for text in cands:
-        dates = parse_dates(text, found, ref)
+    for i, text in enumerate(cands):
+        # 제목의 '(~11/14)' 는 본문 연도(교육 연도)보다 수집한 해 기준이 맞다
+        is_title = m is not None and i == len(cands) - 1
+        dates = parse_dates(text, found, None if is_title else ref)
+        # 모집기간이 270일 넘게 남았다면 연도를 잘못 읽은 것으로 보고 버림
+        dates = [d for d in dates if d <= found + timedelta(days=270)]
         if dates:
             return max(dates).strftime("%Y-%m-%d")
     return None
@@ -271,7 +275,8 @@ async def open_list(page: Page, site: dict) -> list[dict]:
     items = await page.evaluate(LIST_JS, [site.get("item", "a"), site.get("title"), site.get("link_attr")])
     res, keys = [], set()
     for it in items:
-        t = it["title"]
+        # 모음 사이트의 광고 머리말 제거 (예: '추천[마감임박] …')
+        t = it["title"] = re.sub(r"^\s*(추천|AD|광고|HOT|NEW)(?:\s+|(?=[\[\(【❗!]))", "", it["title"]).strip()
         if not (5 <= len(t) <= 200) or t in keys:
             continue
         keys.add(t)

@@ -1,6 +1,935 @@
 {
  "items": [
   {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[전액무료]피지컬i·온디바이스ai부트캠프12월개강(서울/대전/울산)",
+   "title": "[전액무료]피지컬I·온디바이스 AI 부트캠프 12월개강(서울/대전/울산)",
+   "link": "https://www.campuspick.com/education/view?id=37385",
+   "info": [
+    "📅 교육 | ✔ 개강일 : 2026.12.21(월) 예정",
+    "👥 대상 | ✔ 지원 대상 : IT / AI 분야 취업 및 이직을 희망하는 누구나 (전공 무관)",
+    "📍 장소 | ✔ 교육 장소 : 대전캠퍼스 (대전광역시 중구 중앙로 137번길 36, NC백화점 인근)",
+    "💰 비용 | ✔ 수강료 전액 무료 (정부 지원 100%, 개인 부담금 0원)"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2026-12-21",
+   "closed": false
+  },
+  {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "자소설닷컴:ai프로덕트디자이너취업캠프",
+   "title": "자소설닷컴: AI 프로덕트 디자이너 취업캠프",
+   "link": "https://www.campuspick.com/education/view?id=37315",
+   "info": [
+    "📝 모집 | [모집일정] - 모집정원 : 20명",
+    "📅 교육 | [과정 일정] - 교육일정 : 2026.12.29(화) ~ 2027.02.13(토), 7주",
+    "👥 대상 | [지원자격] - 취업을 준비하는 만 19~34세 청년 (군필 남성은 만 36세까지)",
+    "📍 장소 | - 교육장소 : 대진대학교 노원 공자아카데미",
+    "💰 비용 | - 수강료 0원 (전액 무료)",
+    "🔢 인원 | - 모집마감 : 모집 정원 충족 시 조기 마감"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2027-02-13",
+   "closed": false
+  },
+  {
+   "site": "씽유 대외활동(AI·반도체 교육)",
+   "category": "부트캠프",
+   "key": "엘리스트랙ai캠퍼스ai비즈니스에이전트트랙8,9,10기모집",
+   "title": "엘리스트랙 AI 캠퍼스 AI 비즈니스 에이전트 트랙 8,9,10기 모집",
+   "link": "https://thinkyou.co.kr/extAct/68601/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+   "info": [
+    "📝 모집 | 접수기간 2026-12-14 ~ 2026-12-27",
+    "📅 교육 | 개강일: 2026.12.30(수)",
+    "👥 대상 | 지원자격 국민내일배움카드 발급 가능자, 만 20~74세, 전공·경력 무관 (최근 5년 내 KDT 이력자·해외 거주자 제외)",
+    "💰 비용 | 교육비 0원 (전액 국비 지원, 훈련비 11,743,050원)"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-27",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "씽유 대외활동(AI·반도체 교육)",
+   "category": "부트캠프",
+   "key": "[2027반도체취업대비신규과정]ai-driven첨단반도체아카데미s-pass1기교육생모집",
+   "title": "[2027 반도체 취업 대비 신규과정] AI-Driven 첨단 반도체 아카데미 S-PASS 1기 교육생 모집",
+   "link": "https://thinkyou.co.kr/extAct/68591/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+   "info": [
+    "📝 모집 | 접수기간 2026-12-15 ~ 2027-01-05",
+    "📅 교육 | ● 진행 일시 2027. 1. 6(수) ~ 3. 8(월), 총 420시간 (100% 대면)",
+    "📍 장소 | ● 진행 장소 ORD AX CAMPUS (서울 종로구 인사동길 12, 15층)",
+    "💰 비용 | - 교육비 0원 (국민내일배움카드 필요)"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-05",
+   "last_date": "2027-03-08",
+   "closed": false
+  },
+  {
+   "site": "씽유 대외활동(AI·반도체 교육)",
+   "category": "부트캠프",
+   "key": "[kdt디지털선도기업과정]생성형ai코딩기반엔터테인먼트플랫폼엔지니어양성과정",
+   "title": "[KDT디지털 선도기업과정] 생성형 AI코딩 기반 엔터테인먼트 플랫폼 엔지니어 양성과정",
+   "link": "https://thinkyou.co.kr/extAct/68524/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+   "info": [
+    "📝 모집 | 접수기간 2026-12-09 ~ 2026-12-29",
+    "📅 교육 | - 교육 기간 : 2026.12.29~2027.07.07 (6개월 교육과정)",
+    "👥 대상 | - 교육 대상 : 취업준비생 (고졸이상/전공무관/전직.이직자 모두 가능)내일배움카드 발급 가능자",
+    "📍 장소 | - 교육장소 : 한국소프트웨어인재개발원 본원 (서울 금천구 가산동)",
+    "💰 비용 | - 교육비 : 국비지원 최대100% (훈련생의 지원 유형에따라 자비부담금 변동)"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-29",
+   "last_date": "2027-07-07",
+   "closed": false
+  },
+  {
+   "site": "KSIA 반도체아카데미 온라인 강의",
+   "category": "온라인",
+   "key": "반도체산업동향의이해",
+   "title": "반도체 산업동향의 이해",
+   "link": "https://academy.ksia.or.kr/lecture/online",
+   "info": [
+    "📝 모집 | 신청기간 : 2026.01.07 ~ 2026.12.24교육기간 2026.01.07 ~ 2026.12.24총 6강"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-24",
+   "last_date": "2026-12-24",
+   "closed": false
+  },
+  {
+   "site": "KSIA 반도체아카데미 온라인 강의",
+   "category": "온라인",
+   "key": "반도체공통요소기술의이해",
+   "title": "반도체 공통요소기술의 이해",
+   "link": "https://academy.ksia.or.kr/lecture/online",
+   "info": [
+    "📝 모집 | 신청기간 : 2026.01.07 ~ 2026.12.24교육기간 2026.01.07 ~ 2026.12.24총 6강"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-24",
+   "last_date": "2026-12-24",
+   "closed": false
+  },
+  {
+   "site": "KSIA 반도체아카데미 온라인 강의",
+   "category": "온라인",
+   "key": "반도체공정소재산업및기술의이해",
+   "title": "반도체 공정 소재 산업 및 기술의 이해",
+   "link": "https://academy.ksia.or.kr/lecture/online",
+   "info": [
+    "📝 모집 | 신청기간 : 2026.01.07 ~ 2026.12.24교육기간 2026.01.07 ~ 2026.12.24총 6강"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-24",
+   "last_date": "2026-12-24",
+   "closed": false
+  },
+  {
+   "site": "KSIA 반도체아카데미 온라인 강의",
+   "category": "온라인",
+   "key": "반도체설계산업및기술의이해",
+   "title": "반도체 설계 산업 및 기술의 이해",
+   "link": "https://academy.ksia.or.kr/lecture/online",
+   "info": [
+    "📝 모집 | 신청기간 : 2026.01.07 ~ 2026.12.24교육기간 2026.01.07 ~ 2026.12.24총 6강"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-24",
+   "last_date": "2026-12-24",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "실시간임베디드시스템설계",
+   "title": "실시간 임베디드 시스템 설계",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-02-15 ~ 2027-02-17 2027-01-06 ~ 2027-02-10"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-02-10",
+   "last_date": "2027-02-17",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "반도체패키징및신뢰성",
+   "title": "반도체 패키징 및 신뢰성",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-02-01 ~ 2027-02-03 2026-12-21 ~ 2027-01-27"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-27",
+   "last_date": "2027-02-03",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "systemverilog를이용한검증방법론",
+   "title": "SystemVerilog를 이용한 검증 방법론",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-25 ~ 2027-01-27 2026-12-21 ~ 2027-01-22"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-22",
+   "last_date": "2027-01-27",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "cadenceapd를활용한pacakage설계",
+   "title": "Cadence APD를 활용한 Pacakage 설계",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-26 ~ 2027-01-27 2026-12-25 ~ 2027-01-21"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-21",
+   "last_date": "2027-01-27",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "저전력집적회로설계기초및hspice활용",
+   "title": "저전력 집적회로 설계 기초 및 Hspice 활용",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-20 ~ 2027-01-22 2026-12-21 ~ 2027-01-18"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-18",
+   "last_date": "2027-01-22",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "근사컴퓨팅과low-bit소수점을이용한저전력인공지능모델추론및학습구현",
+   "title": "근사컴퓨팅과 low-bit 소수점을 이용한 저전력 인공지능 모델 추론 및 학습 구현",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-18 ~ 2027-01-19 2026-12-21 ~ 2027-01-15"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-15",
+   "last_date": "2027-01-19",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "verilog를이용한디지털시스템설계의기초",
+   "title": "Verilog를 이용한 디지털 시스템 설계의 기초",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-19 ~ 2027-01-21 2026-12-18 ~ 2027-01-14"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-14",
+   "last_date": "2027-01-21",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "인공지능하드웨어연구를위한딥러닝기초및경량화기술",
+   "title": "인공지능 하드웨어 연구를 위한 딥러닝 기초 및 경량화 기술",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-14 ~ 2027-01-15 2026-12-14 ~ 2027-01-12"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-12",
+   "last_date": "2027-01-15",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "risc프로세서구조및설계실습",
+   "title": "RISC 프로세서 구조 및 설계 실습",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-13 ~ 2027-01-15 2026-12-11 ~ 2027-01-10"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-10",
+   "last_date": "2027-01-15",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "fullcustomic설계기초",
+   "title": "Full custom IC 설계 기초",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-13 ~ 2027-01-19 2026-12-04 ~ 2027-01-08"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-08",
+   "last_date": "2027-01-19",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "gpu구조의이해및시뮬레이터기반설계기초",
+   "title": "GPU 구조의 이해 및 시뮬레이터 기반 설계 기초",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-12 ~ 2027-01-13 2026-12-14 ~ 2027-01-08"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-08",
+   "last_date": "2027-01-13",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "armcortex-m프로세서기반의freertos포팅및활용",
+   "title": "ARM Cortex-M 프로세서 기반의 FreeRTOS 포팅 및 활용",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-12 ~ 2027-01-14 2026-12-11 ~ 2027-01-07"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-07",
+   "last_date": "2027-01-14",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "최신npu구조설계및기술동향",
+   "title": "최신 NPU 구조 설계 및 기술 동향",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-13 ~ 2027-01-14 2026-12-10 ~ 2027-01-05"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-05",
+   "last_date": "2027-01-14",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "high-speedseriallinkandcdrdesigns",
+   "title": "High-Speed Serial Link and CDR Designs",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-11 ~ 2027-01-12 2026-12-07 ~ 2027-01-05"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-05",
+   "last_date": "2027-01-12",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "nandflash메모리반도체기초",
+   "title": "NAND Flash메모리 반도체 기초",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-06 ~ 2027-01-08 2026-12-03 ~ 2027-01-02",
+    "🔢 인원 | 상태: 정원초과"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2027-01-02",
+   "last_date": "2027-01-08",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "차세대무선통신및레이더를위한위상배열시스템및rfic의이해",
+   "title": "차세대 무선통신 및 레이더를 위한 위상배열 시스템 및 RFIC의 이해",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-06 ~ 2027-01-08 2026-12-07 ~ 2026-12-31"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-31",
+   "last_date": "2027-01-08",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "반도체테스트기술및고속신호이슈",
+   "title": "반도체 테스트 기술 및 고속 신호 이슈",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-04 ~ 2027-01-05 2026-12-07 ~ 2026-12-31"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-31",
+   "last_date": "2027-01-05",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "standardcellbaseddesign(rtl-to-gdsii)",
+   "title": "Standard Cell Based Design (RTL-to-GDSII)",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-04 ~ 2027-01-05 2026-12-13 ~ 2026-12-31"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-31",
+   "last_date": "2027-01-05",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "신호처리디지털회로설계",
+   "title": "신호처리 디지털 회로설계",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-04 ~ 2027-01-06 2026-12-07 ~ 2026-12-29"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-29",
+   "last_date": "2027-01-06",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "pll설계",
+   "title": "PLL 설계",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-04 ~ 2027-01-05 2026-12-03 ~ 2026-12-27"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-27",
+   "last_date": "2027-01-05",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "집적회로기초실무교육(fullcustomic설계_layout)",
+   "title": "집적회로 기초 실무교육(full custom IC 설계_Layout)",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-04 ~ 2027-01-06 2026-12-02 ~ 2026-12-30"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-30",
+   "last_date": "2027-01-06",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "noise및emi/emc를고려한회로및pcb설계기술",
+   "title": "Noise 및 EMI/EMC를 고려한 회로 및 PCB 설계 기술",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2026-12-28 ~ 2026-12-30 2026-12-01 ~ 2026-12-21",
+    "🔢 인원 | 상태: 정원초과"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-21",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "에너지하베스팅용저전력아날로그및전력관리집적회로기술",
+   "title": "에너지 하베스팅용 저전력 아날로그 및 전력관리 집적회로 기술",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2026-12-28 ~ 2026-12-30 2026-12-01 ~ 2026-12-18"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-18",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "다층신경망기반비선형전력증폭기선형화설계및실습",
+   "title": "다층신경망 기반 비선형전력증폭기 선형화 설계 및 실습",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2026-12-21 ~ 2026-12-23 2026-11-30 ~ 2026-12-15"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-15",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "우주반도체설계및영향평가",
+   "title": "우주 반도체 설계 및 영향 평가",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2026-12-17 ~ 2026-12-18 2026-10-20 ~ 2026-12-13"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-13",
+   "last_date": "2026-12-18",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "digitalldoregulator:reactivetopredictive",
+   "title": "Digital LDO Regulator: Reactive to Predictive",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2026-12-16 ~ 2026-12-17 2026-11-11 ~ 2026-12-11"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-11",
+   "last_date": "2026-12-17",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "무선통신및레이다센싱용rf시스템설계",
+   "title": "무선 통신 및 레이다 센싱용 RF 시스템 설계",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2026-12-14 ~ 2026-12-17 2026-11-12 ~ 2026-12-10"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-10",
+   "last_date": "2026-12-17",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 신규강좌(반도체·AI)",
+   "category": "온라인",
+   "key": "과학적데이터시각화",
+   "title": "과학적 데이터 시각화",
+   "link": "https://www.kmooc.kr/view/course/detail/21660",
+   "info": [
+    "📅 D-6 2026.12.22 ~ 2027.02.01"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2027-02-01",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 신규강좌(반도체·AI)",
+   "category": "온라인",
+   "key": "그래픽데이터시각화",
+   "title": "그래픽 데이터 시각화",
+   "link": "https://www.kmooc.kr/view/course/detail/21658",
+   "info": [
+    "📅 D-6 2026.12.22 ~ 2027.02.01"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2027-02-01",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 신규강좌(반도체·AI)",
+   "category": "온라인",
+   "key": "비즈니스데이터시각화",
+   "title": "비즈니스 데이터 시각화",
+   "link": "https://www.kmooc.kr/view/course/detail/21659",
+   "info": [
+    "📅 D-6 2026.12.22 ~ 2027.02.01"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2027-02-01",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 반도체 강좌 검색",
+   "category": "온라인",
+   "key": "xr로배우는반도체장비",
+   "title": "XR로 배우는 반도체 장비",
+   "link": "https://www.kmooc.kr/view/course/detail/21299",
+   "info": [
+    "📅 2026.09.28 ~ 2027.01.10"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2027-01-10",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 반도체 강좌 검색",
+   "category": "온라인",
+   "key": "시스템반도체설계(하드웨어시스템즈)",
+   "title": "시스템 반도체 설계(하드웨어 시스템즈)",
+   "link": "https://www.kmooc.kr/view/course/detail/19885",
+   "info": [
+    "📅 2026.04.27 ~ 2027.01.15"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2027-01-15",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 반도체 강좌 검색",
+   "category": "온라인",
+   "key": "전력반도체",
+   "title": "전력반도체",
+   "link": "https://www.kmooc.kr/view/course/detail/20686",
+   "info": [
+    "📅 2026.09.01 ~ 2026.12.18"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2026-12-18",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 반도체 강좌 검색",
+   "category": "온라인",
+   "key": "전력반도체chip제작을위한웨이퍼공정기술",
+   "title": "전력반도체 Chip 제작을 위한 웨이퍼 공정기술",
+   "link": "https://www.kmooc.kr/view/course/detail/20730",
+   "info": [
+    "📅 2026.12.01 ~ 2027.01.12"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2027-01-12",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 반도체 강좌 검색",
+   "category": "온라인",
+   "key": "미래를여는반도체소자",
+   "title": "미래를 여는 반도체소자",
+   "link": "https://www.kmooc.kr/view/course/detail/20900",
+   "info": [
+    "📅 2026.09.14 ~ 2026.12.25"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2026-12-25",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "추천[rtl설계·uvm검증반도체엔지니어과정]ai시스템반도체설계(3기)(전액국비취업연계교육/월최대100만원수당/kdtai캠퍼스)",
+   "title": "[RTL 설계·UVM 검증 반도체 엔지니어 과정] AI 시스템반도체 설계 (3기) (전액국비 취업연계 교육/월 최대 100만원 수당/KDT AI캠퍼스)",
+   "link": "https://linkareer.com/activity/334036",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.16 ~ 2027.01.04",
+    "🔢 인원 | 모집인원 40명"
+   ],
+   "found": "2026-12-16 14:56",
+   "deadline": "2027-01-04",
+   "last_date": "2027-01-04",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "추천[전액무료]올해마지막전액무료ai!ai캠퍼스2기최종모집",
+   "title": "[전액무료] 올해 마지막 전액무료 AI ! AI캠퍼스 2기 최종 모집",
+   "link": "https://linkareer.com/activity/367322",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.27 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 150명"
+   ],
+   "found": "2026-12-16 14:56",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "추천[전액무료]피지컬ai&ai엔지니어&자율주행부트캠프(겨울방학반12/28동시개강)",
+   "title": "[전액무료] 피지컬 AI & AI엔지니어 & 자율주행 부트캠프 (겨울방학반 12/28 동시개강★)",
+   "link": "https://linkareer.com/activity/369355",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.07 ~ 2026.12.23",
+    "🔢 인원 | 모집인원 80명"
+   ],
+   "found": "2026-12-16 14:56",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[국비무료/중식제공/비전공자도ok]데이터분석및ai서비스개발with스마트디바이스sw개발부트캠프모집중(~12/21)",
+   "title": "[국비무료/중식제공/비전공자도 OK] 데이터분석 및 AI 서비스개발 with 스마트디바이스 SW개발 부트캠프 모집중 (~12/21)",
+   "link": "https://linkareer.com/activity/371605",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.01 ~ 2026.12.21",
+    "🔢 인원 | 모집인원 25명"
+   ],
+   "found": "2026-12-16 14:56",
+   "deadline": "2026-12-21",
+   "last_date": "2026-12-21",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "성균관대학교ai취업교육,로봇·스마트기기개발을배우는피지컬ai국비지원과정",
+   "title": "성균관대학교 AI 취업교육, 로봇·스마트기기 개발을 배우는 피지컬 AI 국비지원 과정",
+   "link": "https://linkareer.com/activity/371566",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.16 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-16 14:56",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "추천physicalai로봇엔지니어(2기)[ros2·ai비전·자율주행](취업률90%/전액국비취업연계교육/월최대100만원수당/kdtai캠퍼",
+   "title": "[마감임박] Physical AI 로봇 엔지니어(2기) [ROS2·AI비전·자율주행] (취업률90%/전액국비 취업연계 교육/월 최대 100만원 수당 /KDT AI캠퍼",
+   "link": "https://linkareer.com/activity/334015",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.02 ~ 2026.12.18",
+    "🔢 인원 | 모집인원 25명"
+   ],
+   "found": "2026-12-16 14:55",
+   "deadline": "2026-12-18",
+   "last_date": "2026-12-18",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "추천❗선착순10명｜취업률94.4%｜삼성·sk·현대차취업직무기술서발급｜카티아반도체·자동차·로봇설계·해석취업캠프",
+   "title": "❗선착순 10명｜취업률 94.4%｜삼성·SK·현대차 취업 직무기술서 발급｜카티아 반도체·자동차·로봇 설계·해석 취업캠프",
+   "link": "https://linkareer.com/activity/321836",
+   "info": [
+    "📝 모집 | 접수기간 2026.10.14 ~ 2026.12.21",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-16 14:55",
+   "deadline": "2026-12-21",
+   "last_date": "2026-12-21",
+   "closed": false
+  },
+  {
+   "site": "링커리어 검색(반도체 공정)",
+   "category": "온라인",
+   "key": "반도체핵심공정온라인실습입문:소자부터증착까지",
+   "title": "반도체 핵심공정 온라인 실습 입문: 소자부터 증착까지",
+   "link": "https://linkareer.com/activity/371217",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.15 ~ 2026.12.22",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": "2026-12-22",
+   "last_date": "2026-12-22",
+   "closed": false
+  },
+  {
+   "site": "링커리어 검색(반도체 공정)",
+   "category": "공정실습",
+   "key": "2026반도체공정장비및소자제작전문인력양성과정",
+   "title": "2026 반도체 공정장비 및 소자제작 전문인력 양성과정",
+   "link": "https://linkareer.com/activity/368805",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.03 ~ 2026.12.17",
+    "🔢 인원 | 모집인원 25명"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": "2026-12-17",
+   "last_date": "2026-12-17",
+   "closed": false
+  },
+  {
+   "site": "링커리어 검색(반도체 공정)",
+   "category": "공정실습",
+   "key": "반도체제조공정실무엔지니어양성과정17기",
+   "title": "반도체 제조공정 실무 엔지니어 양성과정 17기",
+   "link": "https://linkareer.com/activity/366212",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.23 ~ 2026.12.23",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계교육센터 공지",
+   "category": "부트캠프",
+   "key": "[idec]제14기시스템반도체설계실무인력양성교육생모집(신청기간:11.02~11.14)",
+   "title": "[IDEC] 제14기 시스템반도체설계실무인력양성 교육생 모집 (신청 기간 : 11.02~11.14)",
+   "link": "https://www.idec.or.kr/edu/notice/view/?&no=59406",
+   "info": [
+    "📝 모집 | 7. 교육 신청 방법: 온라인 신청",
+    "📅 교육 | 1. 교육 기간: 2027. 1. 4.(월) ~ 4. 23.(금), 총 4개월 과정",
+    "👥 대상 | 4. 교육 대상 - 아래 조건을 모두 충족하는 경우 교육 대상에 포함",
+    "📍 장소 | 3. 교육 장소: KAIST IDEC 동탄교육장 (롯데백화점 동탄점 내)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": "2026-11-14",
+   "last_date": "2027-04-23",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[팹리스산업협회][ai캠퍼스]ai시스템반도체설계(3기)(판교/평균취업률86.9%,지인추천최다과정)",
+   "title": "[팹리스산업협회] [AI캠퍼스] AI 시스템반도체 설계(3기) (판교/평균취업률 86.9%, 지인추천 최다과정)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2027.01.05~2027.08.02(7개월, 980시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-08-02",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[로보티즈,클로봇][ai캠퍼스]physicalai로봇sw개발(2기)(최근취업률90%,대기업및중견기업취업사례)",
+   "title": "[로보티즈, 클로봇][AI캠퍼스] Physical AI 로봇 SW개발(2기) (최근 취업률 90%, 대기업 및 중견기업 취업 사례)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.12.22~2027.07.21(7개월, 980시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-07-21",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[임베디드/펌웨어]온디바이스aisw개발(2기)(sw최근수료과정96.6%취업)",
+   "title": "[임베디드/펌웨어] 온디바이스 AI SW개발(2기) (SW 최근 수료 과정 96.6% 취업)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.11.03~2027.06.03(7개월, 980시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-06-03",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[로보티즈,클로봇]physicalai로봇sw개발(최근취업률90%,대기업및중견기업취업사례)",
+   "title": "[로보티즈, 클로봇] Physical AI 로봇 SW개발 (최근 취업률 90%, 대기업 및 중견기업 취업 사례)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.09.01~2027.03.31(7개월, 980시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-03-31",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[팹리스산업협회/텔레칩스]ai시스템반도체설계(2기)(평균취업률85%,지인추천최다과정)",
+   "title": "[팹리스산업협회/텔레칩스] AI 시스템반도체 설계(2기) (평균취업률 85%, 지인추천 최다과정)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.09.01~2027.03.31(7개월, 980시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-03-31",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[telechips,넥스트칩,에이텍]온디바이스aisw개발(sw최근수료과정90%취업,선착순1명충원선발)",
+   "title": "[Telechips, 넥스트칩, 에이텍] 온디바이스 AI SW개발 (SW 최근 수료 과정 90% 취업, 선착순 1명 충원 선발)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.07.15~2027.02.15(7개월, 980시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-02-15",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[telechips,넥스트칩]ai시스템반도체설계(기존하만과정동일,팹리스협회회원사채용연계)",
+   "title": "[Telechips, 넥스트칩] AI 시스템반도체 설계 (기존 하만 과정 동일, 팹리스협회회원사 채용연계)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.07.07~2027.02.03(7개월, 980시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-02-03",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[telechips,넥스트칩,자율주행]ai시스템반도체sw개발자(2기)",
+   "title": "[Telechips, 넥스트칩, 자율주행] AI 시스템반도체 SW개발자(2기)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.05.27~2026.12.16(7개월, 950시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2026-12-16",
+   "closed": false
+  },
+  {
+   "site": "대한상의 경기인력개발원 취업연계과정",
+   "category": "부트캠프",
+   "key": "k-digitaltraining온디바이스ai반도체설계[반도체/임베디드]",
+   "title": "K-Digital Training 온디바이스AI반도체설계 [반도체/임베디드]",
+   "link": "https://kg.korchamhrd.net/education/professionalSkillEduList.do?rootMenuId=3416&menuId=3422&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2026.12.09~2027.06.29(7개월, 940시간)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": null,
+   "last_date": "2027-06-29",
+   "closed": false
+  },
+  {
    "site": "SEMI 코리아 교육(공정실습 등)",
    "key": "semi반도체공정기술교육2026기초과정(상반기)",
    "title": "SEMI 반도체공정기술교육 2026 기초과정 (상반기)",
@@ -11,7 +940,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-04-20",
    "last_date": "2026-04-20",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -24,7 +954,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-04-23",
    "last_date": "2026-04-23",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -37,7 +968,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-03-13",
    "last_date": "2026-03-13",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -50,7 +982,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-04-13",
    "last_date": "2026-04-13",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -63,7 +996,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-06-10",
    "last_date": "2026-06-10",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -76,7 +1010,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-06-12",
    "last_date": "2026-06-12",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -89,7 +1024,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-05-06",
    "last_date": "2026-05-06",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -102,7 +1038,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-06-17",
    "last_date": "2026-06-17",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -115,7 +1052,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-07-13",
    "last_date": "2026-07-13",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -128,7 +1066,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-09-09",
    "last_date": "2026-09-09",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -141,7 +1080,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-08-17",
    "last_date": "2026-08-17",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -154,7 +1094,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-21",
    "last_date": "2026-10-21",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -167,7 +1108,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-23",
    "last_date": "2026-10-23",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -180,7 +1122,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-23",
    "last_date": "2026-10-23",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -193,7 +1136,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-12",
    "last_date": "2026-10-12",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -206,7 +1150,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-14",
    "last_date": "2026-10-14",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -219,7 +1164,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-22",
    "last_date": "2026-10-22",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -232,7 +1178,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-09-07",
    "last_date": "2026-09-07",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -245,7 +1192,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-06",
    "last_date": "2026-10-06",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -258,7 +1206,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-10-19",
    "last_date": "2026-10-19",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -271,7 +1220,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-11-13",
    "last_date": "2026-11-13",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "SEMI 코리아 교육(공정실습 등)",
@@ -284,7 +1234,8 @@
    "found": "2026-12-16 14:23",
    "deadline": "2026-11-16",
    "last_date": "2026-11-16",
-   "closed": false
+   "closed": true,
+   "category": "공정실습"
   },
   {
    "site": "KSIA 반도체아카데미 공지",
@@ -295,7 +1246,8 @@
    "found": "2026-12-16 14:11",
    "deadline": "2026-11-30",
    "closed": false,
-   "last_date": null
+   "last_date": null,
+   "category": "공정실습"
   },
   {
    "site": "KSIA 반도체아카데미 공지",
@@ -306,7 +1258,8 @@
    "found": "2026-12-16 14:11",
    "deadline": "2026-11-18",
    "closed": false,
-   "last_date": null
+   "last_date": null,
+   "category": "공정실습"
   },
   {
    "site": "수원대 취업공지(반도체공정교육)",
@@ -323,7 +1276,8 @@
    "found": "2026-12-16 14:11",
    "deadline": "2026-11-13",
    "closed": false,
-   "last_date": "2026-11-13"
+   "last_date": "2026-11-13",
+   "category": "공정실습"
   },
   {
    "site": "한국나노기술원(KANC) 교육",
@@ -337,7 +1291,8 @@
    "found": "2026-12-16 14:11",
    "deadline": null,
    "closed": false,
-   "last_date": "2025-12-02"
+   "last_date": "2025-12-02",
+   "category": "공정실습"
   },
   {
    "site": "한국나노기술원(KANC) 교육",
@@ -351,7 +1306,8 @@
    "found": "2026-12-16 14:11",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-12-14"
+   "last_date": "2026-12-14",
+   "category": "공정실습"
   },
   {
    "site": "한국나노기술원(KANC) 교육",
@@ -370,7 +1326,8 @@
    "found": "2026-12-16 14:11",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-11-25"
+   "last_date": "2026-11-25",
+   "category": "공정실습"
   },
   {
    "site": "한국나노기술원(KANC) 교육",
@@ -384,7 +1341,8 @@
    "found": "2026-12-16 14:11",
    "deadline": "2026-12-04",
    "closed": false,
-   "last_date": "2026-12-04"
+   "last_date": "2026-12-04",
+   "category": "공정실습"
   },
   {
    "site": "한국나노기술원(KANC) 교육",
@@ -403,7 +1361,8 @@
    "found": "2026-12-16 14:11",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-10-13"
+   "last_date": "2026-10-13",
+   "category": "공정실습"
   },
   {
    "site": "한국나노기술원(KANC) 교육",
@@ -419,7 +1378,8 @@
    "found": "2026-12-16 14:11",
    "deadline": "2026-10-01",
    "closed": false,
-   "last_date": "2026-10-01"
+   "last_date": "2026-10-01",
+   "category": "공정실습"
   },
   {
    "site": "SPTA 반도체공정기술교육원",
@@ -432,7 +1392,8 @@
    "found": "2026-12-16 14:10",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-24",
+   "category": "공정실습"
   },
   {
    "site": "SPTA 반도체공정기술교육원",
@@ -448,7 +1409,8 @@
    "found": "2026-12-16 14:10",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-12-16"
+   "last_date": "2026-12-16",
+   "category": "공정실습"
   },
   {
    "site": "SPTA 반도체공정기술교육원",
@@ -463,7 +1425,8 @@
    "found": "2026-12-16 14:10",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-12-03"
+   "last_date": "2026-12-03",
+   "category": "공정실습"
   },
   {
    "site": "SPTA 반도체공정기술교육원",
@@ -477,7 +1440,8 @@
    "found": "2026-12-16 14:10",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-12-02"
+   "last_date": "2026-12-02",
+   "category": "공정실습"
   },
   {
    "site": "SPTA 반도체공정기술교육원",
@@ -493,7 +1457,8 @@
    "found": "2026-12-16 14:10",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-12-20"
+   "last_date": "2026-12-20",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -507,8 +1472,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-01-01",
-   "closed": false,
-   "last_date": "2026-04-24"
+   "closed": true,
+   "last_date": "2026-04-24",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -522,8 +1488,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-02-09",
-   "closed": false,
-   "last_date": "2026-06-19"
+   "closed": true,
+   "last_date": "2026-06-19",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -537,8 +1504,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-04-03",
-   "closed": false,
-   "last_date": "2026-04-21"
+   "closed": true,
+   "last_date": "2026-04-21",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -552,8 +1520,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-03-14",
-   "closed": false,
-   "last_date": "2026-07-16"
+   "closed": true,
+   "last_date": "2026-07-16",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -567,8 +1536,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-05-15",
-   "closed": false,
-   "last_date": "2026-08-07"
+   "closed": true,
+   "last_date": "2026-08-07",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -582,8 +1552,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-07-03",
-   "closed": false,
-   "last_date": "2026-07-16"
+   "closed": true,
+   "last_date": "2026-07-16",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -597,8 +1568,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-06-15",
-   "closed": false,
-   "last_date": "2026-10-23"
+   "closed": true,
+   "last_date": "2026-10-23",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -612,8 +1584,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-07-18",
-   "closed": false,
-   "last_date": "2026-11-27"
+   "closed": true,
+   "last_date": "2026-11-27",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -627,8 +1600,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-10-07",
-   "closed": false,
-   "last_date": "2026-10-14"
+   "closed": true,
+   "last_date": "2026-10-14",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -642,8 +1616,9 @@
    ],
    "found": "2026-12-16 14:10",
    "deadline": "2026-09-22",
-   "closed": false,
-   "last_date": "2027-01-29"
+   "closed": true,
+   "last_date": "2027-01-29",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -658,7 +1633,8 @@
    "found": "2026-12-16 14:10",
    "deadline": "2027-01-08",
    "closed": false,
-   "last_date": "2027-01-19"
+   "last_date": "2027-01-19",
+   "category": "공정실습"
   },
   {
    "site": "나노종합기술원(나종기) 교육일정",
@@ -673,7 +1649,8 @@
    "found": "2026-12-16 14:10",
    "deadline": "2026-12-17",
    "closed": false,
-   "last_date": "2027-04-30"
+   "last_date": "2027-04-30",
+   "category": "공정실습"
   },
   {
    "site": "KSIA 한국반도체산업협회 공지",
@@ -688,7 +1665,8 @@
    "found": "2026-12-16 14:10",
    "deadline": "2026-12-18",
    "closed": false,
-   "last_date": "2027-01-08"
+   "last_date": "2027-01-08",
+   "category": "공정실습"
   },
   {
    "site": "KSIA 반도체아카데미 공지",
@@ -702,7 +1680,8 @@
    "found": "2026-12-16 14:10",
    "deadline": null,
    "closed": false,
-   "last_date": null
+   "last_date": null,
+   "category": "공정실습"
   },
   {
    "site": "KSIA 반도체아카데미 공지",
@@ -713,7 +1692,8 @@
    "found": "2026-12-16 14:10",
    "deadline": null,
    "closed": false,
-   "last_date": null
+   "last_date": null,
+   "category": "공정실습"
   },
   {
    "site": "KSIA 반도체아카데미 공지",
@@ -724,7 +1704,8 @@
    "found": "2026-12-16 14:10",
    "deadline": "2026-12-02",
    "closed": false,
-   "last_date": null
+   "last_date": null,
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -738,7 +1719,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-11-30"
+   "last_date": "2026-11-30",
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -751,7 +1733,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-06-19"
+   "last_date": "2026-06-19",
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -766,7 +1749,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-04-30"
+   "last_date": "2026-04-30",
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -782,7 +1766,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2025-09-22"
+   "last_date": "2025-09-22",
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -798,7 +1783,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2025-08-05"
+   "last_date": "2025-08-05",
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -814,7 +1800,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2025-07-15"
+   "last_date": "2025-07-15",
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -830,7 +1817,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2025-06-09"
+   "last_date": "2025-06-09",
+   "category": "공정실습"
   },
   {
    "site": "SEMI 트레이닝(공정실습)",
@@ -847,7 +1835,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-11-26"
+   "last_date": "2026-11-26",
+   "category": "공정실습"
   },
   {
    "site": "SEMI 트레이닝(공정실습)",
@@ -864,7 +1853,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-10-14"
+   "last_date": "2026-10-14",
+   "category": "공정실습"
   },
   {
    "site": "SEMI 트레이닝(공정실습)",
@@ -880,7 +1870,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-10-22"
+   "last_date": "2026-10-22",
+   "category": "공정실습"
   },
   {
    "site": "SEMI 트레이닝(공정실습)",
@@ -896,7 +1887,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-09-09"
+   "last_date": "2026-09-09",
+   "category": "공정실습"
   },
   {
    "site": "SEMI 트레이닝(공정실습)",
@@ -913,7 +1905,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-06-17"
+   "last_date": "2026-06-17",
+   "category": "공정실습"
   },
   {
    "site": "SEMI 트레이닝(공정실습)",
@@ -930,7 +1923,8 @@
    "found": "2026-12-16 14:09",
    "deadline": null,
    "closed": false,
-   "last_date": "2026-04-23"
+   "last_date": "2026-04-23",
+   "category": "공정실습"
   },
   {
    "site": "렛유인 국비교육(내일도)",
@@ -946,7 +1940,8 @@
    "found": "2026-12-16 14:08",
    "deadline": null,
    "closed": false,
-   "last_date": "2027-01-12"
+   "last_date": "2027-01-12",
+   "category": "공정실습"
   },
   {
    "site": "렛유인 국비교육(내일도)",
@@ -959,7 +1954,8 @@
    "found": "2026-12-16 14:08",
    "deadline": "2026-01-20",
    "closed": false,
-   "last_date": "2026-01-20"
+   "last_date": "2026-01-20",
+   "category": "공정실습"
   },
   {
    "site": "KSTI 한국반도체교육원",
@@ -975,65 +1971,245 @@
    "found": "2026-12-16 14:08",
    "deadline": null,
    "closed": false,
-   "last_date": "2025-09-23"
+   "last_date": "2025-09-23",
+   "category": "공정실습"
   }
  ],
- "updated": "2026-12-16 14:24",
+ "updated": "2026-12-16 14:58",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "렛유인 국비교육(내일도)",
    "url": "https://naeildo-letuinedu.com/",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "KSTI 한국반도체교육원",
    "url": "https://ksti.co.kr/notice",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "SEMI 코리아 교육(공정실습 등)",
    "url": "https://semikrprogram.com/",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "SPTA 반도체공정기술교육원",
    "url": "https://www.sptakorea.com/",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "나노종합기술원(나종기) 교육일정",
    "url": "https://www.nnfc.re.kr/prog/edu/kor/sub01_03_04_02/list_year.do",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "KSIA 한국반도체산업협회 공지",
    "url": "https://www.ksia.or.kr/bbs/board.php?bo_table=notice",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "KSIA 반도체아카데미 공지",
    "url": "https://academy.ksia.or.kr/insights/notice",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "수원대 취업공지(반도체공정교육)",
    "url": "https://www.suwon.ac.kr/index.html?menuno=677",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
   },
   {
    "name": "한국나노기술원(KANC) 교육",
    "url": "https://css.kanc.re.kr/cgnb02/snb05.do",
-   "ok": true
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "KSIA 반도체아카데미 오프라인 강의",
+   "url": "https://academy.ksia.or.kr/lecture/offline",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "POSTECH 환동해 글로컬 연합 아카데미(나노융합기술원 실습) 교육신청",
+   "url": "https://popens.postech.ac.kr/contents/03_apply/sub01.html",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "차세대융합기술연구원(융기원) 공지사항",
+   "url": "https://aict.snu.ac.kr/bbs/BBSMSTR_000000000001/list.do",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "용인시산업진흥원 사업공지",
+   "url": "https://ypa.or.kr/information/businessnotice/",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "평택산업진흥원 공지사항(미래기술학교)",
+   "url": "https://www.pipabiz.or.kr/web/contents/notice.do",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "충북테크노파크 사업공고",
+   "url": "https://www.cbtp.or.kr/bbs/list.do?key=2608180019",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "한경국립대 산학협력단 공지",
+   "url": "https://www.hknu.ac.kr/bbs/sanhak/350/artclList.do",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "한경국립대 취업·외부프로그램 공지",
+   "url": "https://www.hknu.ac.kr/bbs/kor/597/artclList.do",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "링커리어 검색(반도체 공정)",
+   "url": "https://linkareer.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%B5%EC%A0%95&tab=activity",
+   "ok": true,
+   "category": "auto"
+  },
+  {
+   "name": "IDEC 반도체설계교육센터 공지",
+   "url": "https://www.idec.or.kr/edu/notice/list",
+   "ok": true,
+   "category": "부트캠프"
+  },
+  {
+   "name": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "url": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "ok": true,
+   "category": "부트캠프"
+  },
+  {
+   "name": "대한상의 경기인력개발원 취업연계과정",
+   "url": "https://kg.korchamhrd.net/education/professionalSkillEduList.do?rootMenuId=3416&menuId=3422&mojip_cd=111001",
+   "ok": true,
+   "category": "부트캠프"
+  },
+  {
+   "name": "한경국립대 반도체 부트캠프 공지",
+   "url": "https://www.hknu.ac.kr/bbs/bootcamp/721/artclList.do",
+   "ok": true,
+   "category": "부트캠프"
+  },
+  {
+   "name": "SSAFY 삼성청년SW·AI아카데미 공지",
+   "url": "https://www.ssafy.com/ksp/servlet/swp.main.controller.SwpIntroServlet",
+   "ok": true,
+   "category": "부트캠프"
+  },
+  {
+   "name": "KT 에이블스쿨 공지",
+   "url": "https://aivle.kt.co.kr/home/brd/bbs/listAtclMain?mcd=HM00803000&bbsCd=NOTICE",
+   "ok": true,
+   "category": "부트캠프"
+  },
+  {
+   "name": "LG Aimers 공지",
+   "url": "https://lgaimers.ai/",
+   "ok": true,
+   "category": "AI교육"
+  },
+  {
+   "name": "SK하이닉스 뉴스룸 '모집' 검색(교육·Hy-Five)",
+   "url": "https://news.skhynix.co.kr/?s=%EB%AA%A8%EC%A7%91",
+   "ok": true,
+   "category": "AI교육"
+  },
+  {
+   "name": "링커리어 교육(AI·반도체)",
+   "url": "https://linkareer.com/list/education",
+   "ok": true,
+   "category": "auto"
+  },
+  {
+   "name": "캠퍼스픽 교육(AI·반도체)",
+   "url": "https://www.campuspick.com/education",
+   "ok": true,
+   "category": "auto"
+  },
+  {
+   "name": "씽유 대외활동(AI·반도체 교육)",
+   "url": "https://thinkyou.co.kr/extAct/",
+   "ok": true,
+   "category": "auto"
+  },
+  {
+   "name": "올콘 교육(AI·반도체)",
+   "url": "https://www.all-con.co.kr/list/contest/6",
+   "ok": true,
+   "category": "auto"
+  },
+  {
+   "name": "KSIA 반도체아카데미 온라인 강의",
+   "url": "https://academy.ksia.or.kr/lecture/online",
+   "ok": true,
+   "category": "온라인"
+  },
+  {
+   "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "ok": true,
+   "category": "온라인"
+  },
+  {
+   "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "ok": true,
+   "category": "온라인"
+  },
+  {
+   "name": "IDEC 동영상강좌(VOD)",
+   "url": "https://www.idec.or.kr/vod/apply/list/",
+   "ok": true,
+   "category": "온라인"
+  },
+  {
+   "name": "K-MOOC 신규강좌(반도체·AI)",
+   "url": "https://www.kmooc.kr/view/course",
+   "ok": true,
+   "category": "온라인"
+  },
+  {
+   "name": "K-MOOC 반도체 강좌 검색",
+   "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
+   "ok": true,
+   "category": "온라인"
+  },
+  {
+   "name": "부스트코스 무료강의(AI·데이터)",
+   "url": "https://www.boostcourse.org/opencourse",
+   "ok": true,
+   "category": "온라인"
   }
  ]
 }
