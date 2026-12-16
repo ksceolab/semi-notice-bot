@@ -1,0 +1,419 @@
+"""반도체 공정실습 모집공고 알림봇.
+
+사이트 목록(sites.py)의 게시판을 열어 새 글이 올라왔는지 확인하고,
+반도체 공정실습/교육 모집 관련 글이면 상세페이지에서 모집일정·교육기간 등을 뽑아
+텔레그램 또는 ntfy 로 휴대폰에 알림을 보냅니다.
+
+사용법
+  python monitor.py                 # 평소 실행 (새 글만 알림)
+  python monitor.py --dry-run       # 알림/저장 없이 결과만 화면에 출력
+  python monitor.py --notify-existing  # 처음 등록되는 사이트의 기존 관련 글도 알림
+  python monitor.py --test          # 알림이 잘 오는지 테스트 메시지 1개 전송
+  python monitor.py --only SPTA     # 이름에 'SPTA' 가 들어간 사이트만 실행
+"""
+
+from __future__ import annotations
+
+import argparse
+import asyncio
+import json
+import os
+import re
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import urljoin
+
+import requests
+from playwright.async_api import async_playwright, Page
+
+from sites import SITES, DEFAULT_RELEVANT, DEFAULT_EXCLUDE, STATUS_MARKS
+
+BASE = Path(__file__).resolve().parent
+STATE_FILE = BASE / "state.json"
+KST = timezone(timedelta(hours=9))
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/131.0 Safari/537.36")
+FAIL_ALERT_AFTER = 3          # 연속 몇 번 실패하면 '사이트 확인 필요' 알림
+MAX_SEEN_PER_SITE = 500
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
+
+# ---------------------------------------------------------------- 설정/상태
+def load_dotenv() -> None:
+    env = BASE / ".env"
+    if not env.exists():
+        return
+    for line in env.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            k, v = line.split("=", 1)
+            os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
+
+
+def load_state() -> dict:
+    if STATE_FILE.exists():
+        return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    return {"seen": {}, "fail": {}}
+
+
+def save_state(state: dict) -> None:
+    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+ARCHIVE_FILE = BASE / "docs" / "announcements.json"
+MAX_ARCHIVE = 400
+CLOSED_RE = re.compile(r"마감|모집\s*완료|접수\s*완료|모집\s*종료|종료")
+
+
+def load_archive() -> dict:
+    if ARCHIVE_FILE.exists():
+        return json.loads(ARCHIVE_FILE.read_text(encoding="utf-8"))
+    return {"items": []}
+
+
+def save_archive(arc: dict) -> None:
+    ARCHIVE_FILE.parent.mkdir(exist_ok=True)
+    arc["items"] = sorted(arc["items"], key=lambda x: x["found"], reverse=True)[:MAX_ARCHIVE]
+    ARCHIVE_FILE.write_text(json.dumps(arc, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+DATE_PARTS = re.compile(
+    r"(?:(20\d{2})\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})(?!\d)")
+
+
+def parse_dates(text: str, found: datetime) -> list[datetime]:
+    out, year = [], None
+    for y, mo, d in DATE_PARTS.findall(text):
+        if y:
+            year = int(y)
+        try:
+            dt = datetime(year or found.year, int(mo), int(d), tzinfo=KST)
+        except ValueError:
+            continue
+        if not year and dt < found - timedelta(days=90):
+            dt = dt.replace(year=dt.year + 1)
+        out.append(dt)
+    return out
+
+
+def guess_last_date(info: list[str], found: datetime) -> str | None:
+    """본문에 나온 날짜 중 가장 늦은 날짜. 마감일을 못 찾은 글이 지났는지 판단하는 용도."""
+    dates = [d for l in info for d in parse_dates(l.split("|", 1)[-1], found)
+             if 2000 < d.year < found.year + 3]
+    return max(dates).strftime("%Y-%m-%d") if dates else None
+
+
+def guess_deadline(title: str, info: list[str], found: datetime) -> str | None:
+    """모집(신청)기간 줄이나 제목의 '(~12/18)'에서 마감일을 추정. 못 찾으면 None."""
+    cands = [l for l in info if l.startswith("📝")]
+    m = re.search(r"~\s*([\d./월일\s]+)\)", title)
+    if m:
+        cands.append(m.group(1))
+    for text in cands:
+        text = text.split("|", 1)[-1]
+        dates = []
+        year = None
+        for y, mo, d in DATE_PARTS.findall(text):
+            year = int(y) if y else year
+            try:
+                dt = datetime(year or found.year, int(mo), int(d), tzinfo=KST)
+            except ValueError:
+                continue
+            if not y and not year and dt < found - timedelta(days=90):
+                dt = dt.replace(year=dt.year + 1)
+            dates.append(dt)
+        if dates:
+            return max(dates).strftime("%Y-%m-%d")
+    return None
+
+
+def norm(s: str) -> str:
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+def key_of(title: str) -> str:
+    """같은 글 판별용 키: [마감]/(모집완료)/NEW 같은 상태표시와 공백을 지운 제목."""
+    return re.sub(r"\s+", "", re.sub(STATUS_MARKS, "", title, flags=re.I)).lower()
+
+
+# ---------------------------------------------------------------- 알림 전송
+def send(text: str, url: str | None = None, dry: bool = False) -> None:
+    if dry:
+        print("\n[알림 미리보기]\n" + text + (f"\n{url}" if url else "") + "\n")
+        return
+    sent = False
+    tok, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
+    if tok and chat:
+        body = text + (f"\n\n🔗 {url}" if url else "")
+        r = requests.post(f"https://api.telegram.org/bot{tok}/sendMessage",
+                          data={"chat_id": chat, "text": body[:4000],
+                                "disable_web_page_preview": "true"}, timeout=20)
+        if not r.ok:
+            print("텔레그램 전송 실패:", r.status_code, r.text[:200])
+        sent = True
+    topic = os.getenv("NTFY_TOPIC")
+    if topic:
+        server = os.getenv("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+        title, _, rest = text.partition("\n")
+        headers = {"Title": title.encode("utf-8"), "Tags": "bell"}
+        if url:
+            headers["Click"] = url
+        r = requests.post(f"{server}/{topic}", data=(rest or title).encode("utf-8"),
+                          headers=headers, timeout=20)
+        if not r.ok:
+            print("ntfy 전송 실패:", r.status_code, r.text[:200])
+        sent = True
+    if not sent:
+        print("⚠ 알림 설정이 없습니다(.env 또는 환경변수). 화면에만 출력합니다.\n" + text)
+
+
+# ---------------------------------------------------------------- 상세정보 추출
+FIELD_PATTERNS = [
+    ("📝 모집", r"(모집|접수|신청|원서)\s*(기간|일정|마감|기한)|모집\s*일정|신청\s*방법"),
+    ("📅 교육", r"(교육|실습|훈련|과정|강의)\s*(기간|일정|일시|날짜)|일\s*시|개강"),
+    ("👥 대상", r"(교육|모집|지원|신청)?\s*대상|지원\s*자격|자격\s*요건"),
+    ("📍 장소", r"(교육)?\s*장\s*소|교육장"),
+    ("💰 비용", r"교육비|수강료|참가비|비\s*용|부담금"),
+    ("🔢 인원", r"(모집|교육)?\s*인원|정\s*원"),
+]
+DATE_RE = re.compile(r"(20\d{2}|\d{2})\s*[.\-/년]\s*\d{1,2}\s*[.\-/월]\s*\d{1,2}|\d{1,2}\s*[./월]\s*\d{1,2}\s*일?\s*\(?[월화수목금토일]")
+
+
+def extract_info(text: str) -> list[str]:
+    """상세페이지 본문에서 모집기간/교육기간 등 핵심 줄만 뽑는다."""
+    lines = [norm(l) for l in re.split(r"[\r\n]+", text)]
+    lines = [l for l in lines if 2 < len(l) < 400
+             and not re.search(r"조회\s*수?|작성일|등록일|작성자|^날짜\s*:", l)]
+    out, used = [], set()
+    for label, pat in FIELD_PATTERNS:
+        rx = re.compile(pat)
+        for i, l in enumerate(lines):
+            if i in used or not rx.search(l[:25]):
+                continue
+            val = l
+            # '모집기간' 처럼 라벨만 있고 값이 다음 줄에 있는 경우
+            if len(l) < 14 and i + 1 < len(lines):
+                val = f"{l} {lines[i + 1]}"
+            # 실제 값(숫자나 '라벨: 값')이 없는 줄은 제목/메뉴일 가능성이 높아 건너뜀
+            if not re.search(r"\d|:|：", val):
+                continue
+            if val != l:
+                used.add(i + 1)
+            used.add(i)
+            out.append(f"{label} | {val[:160]}")
+            break
+    if not any(DATE_RE.search(o) for o in out):
+        dates = [l for l in lines if DATE_RE.search(l) and len(l) < 160][:3]
+        out += [f"📅 {d}" for d in dates]
+    return out
+
+
+async def page_main_text(page: Page) -> str:
+    return await page.evaluate("""() => {
+      const sels = ['#bo_v','.board_view','.bbs_view','.view_cont','.view-content','.board-view',
+                    '.viewArea','.view','article','.content','#content','main'];
+      for (const s of sels) {
+        const e = document.querySelector(s);
+        if (e && e.innerText && e.innerText.trim().length > 150) return e.innerText;
+      }
+      return document.body ? document.body.innerText : '';
+    }""")
+
+
+# ---------------------------------------------------------------- 목록 읽기
+LIST_JS = """([itemSel, titleSel, linkAttr]) => {
+  const out = [];
+  document.querySelectorAll(itemSel).forEach((el, idx) => {
+    const tEl = titleSel ? el.querySelector(titleSel) : el;
+    const title = ((tEl || el).innerText || '').replace(/\\s+/g, ' ').trim();
+    let link = '';
+    if (linkAttr) link = el.getAttribute(linkAttr) || '';
+    if (!link) {
+      const a = el.tagName === 'A' ? el : el.querySelector('a[href]');
+      link = a ? (a.getAttribute('href') || '') : '';
+    }
+    if (/^(#|javascript)/i.test(link)) link = '';
+    // 표의 한 줄이면 머리글과 짝지어 '모집기간: ...' 형태로
+    let row = '';
+    if (el.tagName === 'TR') {
+      const table = el.closest('table');
+      const heads = table ? [...table.querySelectorAll('thead th')].map(t => t.innerText.trim()) : [];
+      const cells = [...el.querySelectorAll('td')].map(t => t.innerText.replace(/\\s+/g, ' ').trim());
+      const off = heads.length - cells.length;
+      row = cells.map((c, i) => (heads[i + off] ? heads[i + off] + ': ' : '') + c).join('\\n');
+    }
+    out.push({idx, title, link, row});
+  });
+  return out;
+}"""
+
+
+async def open_list(page: Page, site: dict) -> list[dict]:
+    if site.get("static"):
+        r = requests.get(site["url"], headers={"User-Agent": UA}, timeout=30)
+        r.raise_for_status()
+        r.encoding = r.apparent_encoding if r.encoding in (None, "ISO-8859-1") else r.encoding
+        await page.set_content(r.text, wait_until="domcontentloaded")
+    else:
+        await page.goto(site["url"], wait_until="domcontentloaded", timeout=45000)
+        try:
+            await page.wait_for_load_state("networkidle", timeout=15000)
+        except Exception:
+            pass
+    if site.get("wait_for"):
+        await page.wait_for_selector(site["wait_for"], timeout=15000)
+    items = await page.evaluate(LIST_JS, [site.get("item", "a"), site.get("title"), site.get("link_attr")])
+    res, keys = [], set()
+    for it in items:
+        t = it["title"]
+        if not (5 <= len(t) <= 200) or t in keys:
+            continue
+        keys.add(t)
+        it["link"] = urljoin(site["url"], it["link"]) if it["link"] else ""
+        res.append(it)
+    return res
+
+
+def is_relevant(site: dict, title: str) -> bool:
+    inc = site.get("relevant", DEFAULT_RELEVANT)
+    return bool(re.search(inc, title, re.I)) and not re.search(DEFAULT_EXCLUDE, title, re.I)
+
+
+async def get_detail(ctx, list_page: Page, site: dict, item: dict) -> tuple[str, str]:
+    """(본문 텍스트, 링크) 반환."""
+    if site.get("row_detail") and item["row"]:
+        return item["row"], item["link"] or site["url"]
+    if item["link"]:
+        p = await ctx.new_page()
+        try:
+            await p.goto(item["link"], wait_until="domcontentloaded", timeout=40000)
+            try:
+                await p.wait_for_load_state("networkidle", timeout=10000)
+            except Exception:
+                pass
+            return await page_main_text(p), item["link"]
+        finally:
+            await p.close()
+    # 링크가 자바스크립트(onclick)인 게시판: 목록에서 직접 클릭해서 들어간다
+    await open_list(list_page, site)
+    el = list_page.locator(site.get("item", "a")).nth(item["idx"])
+    async with list_page.expect_navigation(timeout=20000):
+        await el.click()
+    try:
+        await list_page.wait_for_load_state("networkidle", timeout=10000)
+    except Exception:
+        pass
+    return await page_main_text(list_page), list_page.url
+
+
+def format_msg(site: dict, title: str, info: list[str]) -> str:
+    lines = [f"🔔 [{site['name']}] 새 공고", f"📌 {title}"]
+    if info:
+        lines.append("")
+        lines += info
+    else:
+        lines.append("(본문에서 일정을 찾지 못했어요. 링크에서 확인하세요)")
+    return "\n".join(lines)
+
+
+# ---------------------------------------------------------------- 메인
+async def run(args) -> None:
+    state = load_state()
+    arc = load_archive()
+    arc_keys = {(x["site"], x["key"]) for x in arc["items"]}
+    site_status = []
+    sites = [s for s in SITES if not args.only or args.only.lower() in s["name"].lower()]
+    total_new = 0
+    async with async_playwright() as pw:
+        browser = await pw.chromium.launch()
+        ctx = await browser.new_context(user_agent=UA, locale="ko-KR", ignore_https_errors=True)
+        page = await ctx.new_page()
+        for site in sites:
+            name = site["name"]
+            try:
+                items = await open_list(page, site)
+                if not items:
+                    raise RuntimeError("목록에서 글을 하나도 찾지 못함 (사이트 구조 변경 가능)")
+            except Exception as e:
+                n = state["fail"].get(name, 0) + 1
+                state["fail"][name] = n
+                print(f"✗ {name}: 실패 {n}회 - {str(e).splitlines()[0][:150]}")
+                site_status.append({"name": name, "url": site["url"], "ok": False})
+                if n == FAIL_ALERT_AFTER:
+                    send(f"⚠ [{name}] {n}회 연속 확인 실패\n사이트 주소/구조가 바뀌었을 수 있어요.\n{e}"[:500],
+                         site["url"], args.dry_run)
+                continue
+            state["fail"][name] = 0
+            site_status.append({"name": name, "url": site["url"], "ok": True})
+            # 제목에 [마감] 등이 붙으면 앱에서 마감으로 표시
+            for it in items:
+                if CLOSED_RE.search(it["title"]):
+                    for a in arc["items"]:
+                        if a["site"] == name and a["key"] == key_of(it["title"]):
+                            a["closed"] = True
+
+            first_time = name not in state["seen"]
+            seen = set(state["seen"].get(name, []))
+            new = [it for it in items if key_of(it["title"]) not in seen]
+            relevant = [it for it in new if is_relevant(site, it["title"])]
+            print(f"✓ {name}: 글 {len(items)}개, 새 글 {len(new)}개, 관련 {len(relevant)}개"
+                  + (" (첫 실행: 기준만 저장)" if first_time and not args.notify_existing else ""))
+
+            notify = not first_time or args.notify_existing
+            # 알림 대상(새 글) + 앱에 아직 없는 관련 글(첫 실행 때 기존 글 채우기)
+            todo = [it for it in items if is_relevant(site, it["title"]) and (
+                it in relevant or (name, key_of(it["title"])) not in arc_keys)]
+            for it in todo:
+                try:
+                    text, link = await get_detail(ctx, page, site, it)
+                    info = extract_info(text)
+                except Exception as e:
+                    print("   상세페이지 읽기 실패:", it["title"], "-", str(e).splitlines()[0][:100])
+                    info, link = [], it["link"] or site["url"]
+                k = key_of(it["title"])
+                if (name, k) not in arc_keys:
+                    now = datetime.now(KST)
+                    arc["items"].append({
+                        "site": name, "key": k, "title": it["title"], "link": link, "info": info,
+                        "found": now.strftime("%Y-%m-%d %H:%M"),
+                        "deadline": guess_deadline(it["title"], info, now),
+                        "last_date": guess_last_date(info, now), "closed": False,
+                    })
+                    arc_keys.add((name, k))
+                if it in relevant and notify:
+                    send(format_msg(site, it["title"], info), link, args.dry_run)
+                    total_new += 1
+
+            cur = [key_of(it["title"]) for it in items]
+            merged = cur + [k for k in state["seen"].get(name, []) if k not in set(cur)]
+            state["seen"][name] = merged[:MAX_SEEN_PER_SITE]
+        await browser.close()
+
+    state["last_run"] = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
+    if not args.dry_run:
+        save_state(state)
+        arc["updated"] = state["last_run"]
+        arc["sites"] = site_status if not args.only else arc.get("sites", site_status)
+        save_archive(arc)
+    print(f"완료: 알림 {total_new}건 ({state['last_run']} KST)")
+
+
+def main() -> None:
+    load_dotenv()
+    ap = argparse.ArgumentParser(description="반도체 공정실습 모집공고 알림봇")
+    ap.add_argument("--dry-run", action="store_true", help="알림/저장 없이 화면 출력만")
+    ap.add_argument("--notify-existing", action="store_true", help="처음 보는 사이트의 기존 관련 글도 알림")
+    ap.add_argument("--test", action="store_true", help="테스트 알림 1개 전송")
+    ap.add_argument("--only", help="이름에 이 글자가 들어간 사이트만 실행")
+    args = ap.parse_args()
+    if args.test:
+        send("✅ 반도체 공정실습 알림봇 테스트\n알림이 정상적으로 도착했어요!", "https://www.sptakorea.com/")
+        return
+    asyncio.run(run(args))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,9 @@
+{
+  "name": "반도체 공정실습 공고",
+  "short_name": "공정실습",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#0f172a",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

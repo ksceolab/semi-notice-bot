@@ -1,0 +1,46 @@
+name: 반도체 공정실습 공고 확인
+
+on:
+  schedule:
+    # 한국시간 08~22시 사이 3시간마다 (cron 은 UTC 기준)
+    - cron: "0 23,2,5,8,11,13 * * *"
+  workflow_dispatch:   # Actions 탭에서 'Run workflow' 버튼으로 수동 실행
+
+permissions:
+  contents: write      # state.json(이미 본 글) 과 앱 데이터 저장용
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 패키지 설치
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: 공고 확인 및 알림
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python monitor.py
+
+      - name: 본 글 목록 저장
+        run: |
+          git config user.name "notice-bot"
+          git config user.email "notice-bot@users.noreply.github.com"
+          git add state.json docs/announcements.json
+          git diff --cached --quiet || git commit -m "state 업데이트"
+          git push

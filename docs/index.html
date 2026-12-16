@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>반도체 공정실습 공고</title>
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="공정실습">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<style>
+  :root {
+    --bg: #f4f5f7; --card: #fff; --ink: #111827; --sub: #6b7280; --line: #e5e7eb;
+    --accent: #2563eb; --open: #059669; --soon: #d97706; --closed: #9ca3af;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b0f17; --card: #151b26; --ink: #e5e7eb; --sub: #94a3b8; --line: #243042;
+            --accent: #60a5fa; --open: #34d399; --soon: #fbbf24; --closed: #64748b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 14px 16px 8px;
+           padding-top: max(14px, env(safe-area-inset-top)); border-bottom: 1px solid var(--line); }
+  h1 { font-size: 20px; margin: 0; letter-spacing: -0.3px; }
+  .meta { color: var(--sub); font-size: 12.5px; margin-top: 2px; }
+  .search { width: 100%; margin-top: 10px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line);
+            background: var(--card); color: var(--ink); font-size: 15px; }
+  .tabs, .chips { display: flex; gap: 6px; margin-top: 10px; overflow-x: auto; scrollbar-width: none; }
+  .tabs::-webkit-scrollbar, .chips::-webkit-scrollbar { display: none; }
+  .tab, .chip { flex: none; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+                padding: 6px 12px; border-radius: 999px; font-size: 13.5px; cursor: pointer; }
+  .tab.on { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; }
+  .chip.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .tab .n { opacity: .7; margin-left: 3px; }
+  main { padding: 12px 16px 40px; max-width: 760px; margin: 0 auto; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
+  .card.closed { opacity: .6; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .site { font-size: 12px; color: var(--accent); font-weight: 600; }
+  .badge { flex: none; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 6px; color: #fff; }
+  .b-open { background: var(--open); } .b-soon { background: var(--soon); }
+  .b-closed { background: var(--closed); } .b-unknown { background: transparent; color: var(--sub); border: 1px solid var(--line); }
+  .title { font-size: 16px; font-weight: 650; margin: 6px 0 8px; letter-spacing: -0.2px; word-break: keep-all; }
+  .info { margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--sub); }
+  .info li { padding: 2px 0; word-break: break-all; }
+  .bottom { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
+  .found { font-size: 12px; color: var(--sub); }
+  .go { font-size: 13.5px; font-weight: 600; color: var(--accent); text-decoration: none; }
+  .empty { text-align: center; color: var(--sub); padding: 48px 0; }
+  details.sites { margin-top: 24px; font-size: 13px; color: var(--sub); }
+  details.sites a { color: var(--sub); }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 6px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>반도체 공정실습 공고</h1>
+  <div class="meta" id="meta">불러오는 중…</div>
+  <input class="search" id="q" type="search" placeholder="검색 (예: 포토, 패키징, 무료)">
+  <div class="tabs" id="tabs"></div>
+  <div class="chips" id="chips"></div>
+</header>
+<main>
+  <div id="list"></div>
+  <details class="sites"><summary>감시 중인 사이트</summary><div id="sites"></div></details>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const today = new Date(); today.setHours(0, 0, 0, 0);
+let data = { items: [] }, tab = "open", site = "", q = "";
+
+function status(it) {
+  if (it.closed) return { k: "closed", label: "마감" };
+  if (it.deadline) {
+    const d = Math.round((new Date(it.deadline + "T00:00:00") - today) / 864e5);
+    if (d < 0) return { k: "closed", label: "마감" };
+    if (d === 0) return { k: "soon", label: "오늘 마감" };
+    return { k: d <= 3 ? "soon" : "open", label: "D-" + d };
+  }
+  // 마감일은 못 찾았지만 본문 날짜가 있으면: 마지막 날짜가 지났으면 지난 공고
+  if (it.last_date) {
+    return new Date(it.last_date + "T00:00:00") < today ? { k: "closed", label: "지난 공고" }
+                                                         : { k: "unknown", label: "일정 확인" };
+  }
+  // 날짜가 전혀 없는 글: 올라온 지 45일 이내면 '진행 중일 수 있음'
+  const age = (today - new Date(it.found.replace(" ", "T"))) / 864e5;
+  return age <= 45 ? { k: "unknown", label: "일정 확인" } : { k: "closed", label: "지난 공고" };
+}
+
+function render() {
+  const items = data.items.map((it) => ({ ...it, st: status(it) }));
+  const counts = { open: 0, all: items.length, closed: 0 };
+  items.forEach((it) => it.st.k === "closed" ? counts.closed++ : counts.open++);
+  $("tabs").innerHTML = [["open", "모집 중"], ["all", "전체"], ["closed", "마감"]]
+    .map(([k, l]) => `<button class="tab ${tab === k ? "on" : ""}" data-t="${k}">${l}<span class="n">${counts[k]}</span></button>`).join("");
+
+  const names = [...new Set(data.items.map((x) => x.site))];
+  $("chips").innerHTML = [`<button class="chip ${site ? "" : "on"}" data-s="">전체 기관</button>`]
+    .concat(names.map((n) => `<button class="chip ${site === n ? "on" : ""}" data-s="${esc(n)}">${esc(n)}</button>`)).join("");
+
+  const ql = q.trim().toLowerCase();
+  const shown = items.filter((it) =>
+    (tab === "all" || (tab === "closed") === (it.st.k === "closed")) &&
+    (!site || it.site === site) &&
+    (!ql || (it.title + " " + it.site + " " + (it.info || []).join(" ")).toLowerCase().includes(ql)));
+  // 모집 중 탭은 마감 임박 순, 나머지는 최신순
+  shown.sort((a, b) => tab === "open"
+    ? (a.deadline || "9999").localeCompare(b.deadline || "9999") || b.found.localeCompare(a.found)
+    : b.found.localeCompare(a.found));
+
+  $("list").innerHTML = shown.length ? shown.map((it) => `
+    <article class="card ${it.st.k === "closed" ? "closed" : ""}">
+      <div class="top"><span class="site">${esc(it.site)}</span><span class="badge b-${it.st.k}">${it.st.label}</span></div>
+      <div class="title">${esc(it.title)}</div>
+      ${(it.info || []).length ? `<ul class="info">${it.info.map((l) => `<li>${esc(l.replace(/^(\S+) [^|]*\| /, "$1 "))}</li>`).join("")}</ul>`
+                               : `<ul class="info"><li>일정은 원문에서 확인하세요</li></ul>`}
+      <div class="bottom"><span class="found">수집 ${esc(it.found.slice(0, 10))}${it.deadline ? " · 마감 " + esc(it.deadline) : ""}</span>
+        <a class="go" href="${esc(it.link)}" target="_blank" rel="noopener">원문 보기 →</a></div>
+    </article>`).join("") : `<div class="empty">조건에 맞는 공고가 없어요</div>`;
+}
+
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-t]"), s = e.target.closest("[data-s]");
+  if (t) { tab = t.dataset.t; render(); }
+  if (s) { site = s.dataset.s; render(); }
+});
+$("q").addEventListener("input", (e) => { q = e.target.value; render(); });
+
+fetch("announcements.json?t=" + Date.now()).then((r) => r.json()).then((d) => {
+  data = d;
+  $("meta").textContent = `마지막 확인 ${d.updated || "-"} · 공고 ${d.items.length}개`;
+  $("sites").innerHTML = (d.sites || []).map((s) =>
+    `<div><span class="dot" style="background:${s.ok ? "var(--open)" : "#ef4444"}"></span><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>${s.ok ? "" : " (확인 실패)"}</div>`).join("");
+  render();
+}).catch(() => { $("meta").textContent = "데이터를 불러오지 못했어요"; });
+</script>
+</body>
+</html>
