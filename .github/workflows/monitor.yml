@@ -5,6 +5,11 @@ on:
     # 한국시간 08~22시 사이 3시간마다 (cron 은 UTC 기준)
     - cron: "0 23,2,5,8,11,13 * * *"
   workflow_dispatch:   # Actions 탭에서 'Run workflow' 버튼으로 수동 실행
+    inputs:
+      only:
+        description: "이름에 이 글자가 들어간 사이트만 실행 (비우면 전체)"
+        required: false
+        default: ""
 
 permissions:
   contents: write      # state.json(이미 본 글) 과 앱 데이터 저장용
@@ -35,7 +40,8 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-        run: python monitor.py
+          ONLY: ${{ github.event.inputs.only }}
+        run: python monitor.py ${ONLY:+--only "$ONLY"}
 
       - name: 본 글 목록 저장
         run: |

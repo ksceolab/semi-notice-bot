@@ -336,7 +336,9 @@ async def run(args) -> None:
             try:
                 items = await open_list(page, site)
                 if not items:
-                    raise RuntimeError("목록에서 글을 하나도 찾지 못함 (사이트 구조 변경 가능)")
+                    title = (await page.title())[:60]
+                    raise RuntimeError(f"목록에서 글을 하나도 찾지 못함 (사이트 구조 변경 또는 접속 차단 가능) "
+                                       f"[페이지 제목: {title} / 주소: {page.url[:80]}]")
             except Exception as e:
                 n = state["fail"].get(name, 0) + 1
                 state["fail"][name] = n
