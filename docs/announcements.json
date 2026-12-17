@@ -1,6 +1,141 @@
 {
  "items": [
   {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "고속메모리인터페이스회로개론",
+   "title": "고속 메모리 인터페이스 회로 개론",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2026-12-21 ~ 2026-12-22 2026-11-16 ~ 2026-12-16"
+   ],
+   "found": "2026-12-17 20:27",
+   "deadline": "2026-12-16",
+   "last_date": "2026-12-22",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[kdt]aixcloud인프라운영엔지니어양성과정1기훈련생모집",
+   "title": "[KDT] AI x Cloud 인프라 운영 엔지니어 양성 과정 1기 훈련생 모집",
+   "link": "https://linkareer.com/activity/371944",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.07 ~ 2027.01.29",
+    "🔢 인원 | 모집인원 25명"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": "2027-01-29",
+   "last_date": "2027-01-29",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "면접왕이형과함께하는반도체xai8일단기집중과정참여자모집",
+   "title": "면접왕이형과 함께하는 반도체 X AI 8일 단기 집중과정 참여자 모집",
+   "link": "https://linkareer.com/activity/371893",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.15 ~ 2027.01.09",
+    "🔢 인원 | 모집인원 100명"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": "2027-01-09",
+   "last_date": "2027-01-09",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "생성형ai·ai에이전트보안전문가직장은무료교육",
+   "title": "생성형 AI·AI 에이전트 보안 전문가 직장은 무료교육",
+   "link": "https://linkareer.com/activity/371892",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.17 ~ 2026.12.27",
+    "🔢 인원 | 모집인원 25명"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": "2026-12-27",
+   "last_date": "2026-12-27",
+   "closed": false
+  },
+  {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "[울산대학교]현직자와함께하는ai현장실무교육프로그램참가자모집",
+   "title": "[울산대학교] 현직자와 함께하는 AI 현장실무 교육 프로그램 참가자 모집",
+   "link": "https://www.campuspick.com/education/view?id=37403",
+   "info": [
+    "📝 모집 | - 접수 기간 : ~ 2026. 12. 27 (일)",
+    "👥 대상 | ○ 모집 대상 울산대학교 재학생 1~4학년 (휴학생 포함, 졸업생 제외)",
+    "🔢 인원 | ○ 모집 인원 직무당 10명, 총 120명"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": "2026-12-27",
+   "last_date": "2026-12-27",
+   "closed": false
+  },
+  {
+   "site": "씽유 대외활동(AI·반도체 교육)",
+   "category": "AI교육",
+   "key": "면접왕이형과함께하는반도체xai8일단기집중과정참여자모집",
+   "title": "면접왕이형과 함께하는 반도체 X AI 8일 단기 집중과정 참여자 모집",
+   "link": "https://thinkyou.co.kr/extAct/68622/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+   "info": [
+    "📝 모집 | 접수기간 2026-12-15 ~ 2027-01-09",
+    "📅 교육 | 🗓 모집 및 교육 일정 신청마감: 2027. 1. 9.(토) 23:00",
+    "👥 대상 | ■ 모집 대상 만 19세 이상 ~ 34세 이하 미취업 청년",
+    "📍 장소 | ■ 교육 장소 직무 부트캠프: 원씽홀 3층 (경기 과천시 과천대로 608-30, 4호선 선바위역 부근)",
+    "💰 비용 | [교육비 전액 무료] 면접왕이형과 함께하는 반도체 X AI 8일 단기 집중과정 참여자 모집 (~1/9)"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": "2027-01-09",
+   "last_date": "2027-08-30",
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "심화_생성형ai활용인재양성과정(조별멘토)",
+   "title": "심화_생성형 AI활용 인재양성과정 (조별멘토)",
+   "link": "https://www.all-con.co.kr/view/contest/546300?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.01~26.12.22"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "[kisia]2026년온택트융합보안ai보안로드맵추가교육생모집(~12/23)",
+   "title": "[KISIA] 2026년 온택트 융합보안 AI보안 로드맵 추가 교육생 모집(~12/23)",
+   "link": "https://www.all-con.co.kr/view/contest/546292?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.01~26.12.23"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": "2026-12-23",
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "면접왕이형과함께하는반도체xai8일단기집중과정참여자모집!",
+   "title": "면접왕이형과 함께하는 반도체 X AI 8일 단기 집중과정 참여자 모집!",
+   "link": "https://www.all-con.co.kr/view/contest/546275?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.15~27.01.09"
+   ],
+   "found": "2026-12-17 20:26",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
    "site": "씽유 대외활동(AI·반도체 교육)",
    "category": "AI교육",
    "key": "전주대ai융합비즈니스학과에서전북도민을위한ai무료특강(기본·심화과정)",
@@ -2117,7 +2252,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-17 12:00",
+ "updated": "2026-12-17 20:27",
  "sites": [
   {
    "name": "렛유인 공지",
