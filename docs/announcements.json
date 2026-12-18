@@ -3,6 +3,93 @@
   {
    "site": "링커리어 교육(AI·반도체)",
    "category": "AI교육",
+   "key": "성균관대학교국비지원ai교육,기계·전자전공을살리는임베디드취업준비(비전공자도가능)",
+   "title": "성균관대학교 국비지원 AI교육, 기계·전자 전공을 살리는 임베디드 취업 준비 ( 비전공자도 가능 )",
+   "link": "https://linkareer.com/activity/372310",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.18 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-18 23:38",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "성균관대학교판교캠퍼스온디바이스ai부트캠프전액국비지원",
+   "title": "성균관대학교 판교캠퍼스 온디바이스 AI부트캠프 전액 국비지원",
+   "link": "https://linkareer.com/activity/372269",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.18 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-18 23:38",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "씽유 대외활동(AI·반도체 교육)",
+   "category": "부트캠프",
+   "key": "[mbc]ai기반언리얼&블렌더시네마틱제작과정3기모집(~12/30)",
+   "title": "[MBC] AI 기반 언리얼&블렌더 시네마틱 제작과정 3기 모집(~12/30)",
+   "link": "https://thinkyou.co.kr/extAct/68649/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+   "info": [
+    "📝 모집 | 접수기간 2026-12-18 ~ 2026-12-30"
+   ],
+   "found": "2026-12-18 23:38",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[mbc]ai기반언리얼&블렌더시네마틱제작과정3기모집(~12/30)",
+   "title": "[MBC] AI 기반 언리얼&블렌더 시네마틱 제작과정 3기 모집(~12/30)",
+   "link": "https://www.all-con.co.kr/view/contest/546337?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.18~26.12.30"
+   ],
+   "found": "2026-12-18 23:38",
+   "deadline": "2026-12-30",
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "[ai시대에도필요한dba]아이티윌오라클국비지원취업교육",
+   "title": "[AI 시대에도 필요한 DBA] 아이티윌 오라클 국비지원 취업교육",
+   "link": "https://www.all-con.co.kr/view/contest/546334?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.18~27.01.25"
+   ],
+   "found": "2026-12-18 23:38",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[mbc]ai기반언리얼&블렌더시네마틱제작과정3기모집(~12/30)",
+   "title": "[MBC] AI 기반 언리얼&블렌더 시네마틱 제작과정 3기 모집(~12/30)",
+   "link": "https://linkareer.com/activity/372354",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.18 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-18 23:37",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
    "key": "[ai시대에도필요한dba]아이티윌오라클국비지원취업교육",
    "title": "[AI 시대에도 필요한 DBA] 아이티윌 오라클 국비지원 취업교육",
    "link": "https://linkareer.com/activity/372286",
@@ -2383,7 +2470,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-18 16:39",
+ "updated": "2026-12-18 23:40",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -2508,7 +2595,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "부트캠프"
   },
   {
@@ -2604,37 +2691,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   }
  ]
