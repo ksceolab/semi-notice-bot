@@ -1,6 +1,48 @@
 {
  "items": [
   {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "2026우송대학교ai활용local창업교육",
+   "title": "2026 우송대학교 AI 활용 LOCAL 창업교육",
+   "link": "https://www.all-con.co.kr/view/contest/545813?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.02~27.01.05"
+   ],
+   "found": "2026-12-18 10:56",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "아날로그회로의노이즈와피드백해석",
+   "title": "아날로그 회로의 노이즈와 피드백 해석",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-18 ~ 2027-01-19 2026-12-18 ~ 2027-01-11"
+   ],
+   "found": "2026-12-18 10:56",
+   "deadline": "2027-01-11",
+   "last_date": "2027-01-19",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[펌웨어개발엔지니어]온디바이스aisw개발(3기)sw최근수료과정96.6%취업",
+   "title": "[펌웨어 개발 엔지니어] 온디바이스 AI SW개발(3기) SW 최근 수료 과정 96.6% 취업",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2027.02.17~2027.09.13(7개월, 980시간)"
+   ],
+   "found": "2026-12-18 10:54",
+   "deadline": null,
+   "last_date": "2027-09-13",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "AI교육",
    "key": "성균관대학교ai국비지원교육,로봇·스마트기기에적용하는온디바이스ai취업준비",
@@ -2267,12 +2309,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-18 03:18",
+ "updated": "2026-12-18 10:56",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2284,7 +2326,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2452,7 +2494,7 @@
   {
    "name": "성균관대 반도체특성화대학 공지",
    "url": "https://ase.skku.edu/ase/notice.do",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2470,7 +2512,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": false,
+   "ok": true,
    "category": "auto"
   },
   {
