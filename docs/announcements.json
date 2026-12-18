@@ -1,6 +1,80 @@
 {
  "items": [
   {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "[ai시대에도필요한dba]아이티윌오라클국비지원취업교육",
+   "title": "[AI 시대에도 필요한 DBA] 아이티윌 오라클 국비지원 취업교육",
+   "link": "https://linkareer.com/activity/372286",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.18 ~ 2027.01.25",
+    "🔢 인원 | 모집인원 30명"
+   ],
+   "found": "2026-12-18 16:38",
+   "deadline": "2027-01-25",
+   "last_date": "2027-01-25",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "전주대ai융합비즈니스학과에서전북도민을위한ai무료특강(기본·심화과정)",
+   "title": "전주대 AI융합비즈니스학과에서 전북 도민을 위한 AI 무료 특강 (기본·심화과정)",
+   "link": "https://linkareer.com/activity/372208",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.04 ~ 2027.01.08",
+    "🔢 인원 | 모집인원 50명"
+   ],
+   "found": "2026-12-18 16:38",
+   "deadline": "2027-01-08",
+   "last_date": "2027-01-08",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "성균관대학교인공지능국비교육,로봇·스마트기기ai실무부터취업연계까지",
+   "title": "성균관대학교 인공지능 국비교육, 로봇·스마트기기 AI 실무부터 취업연계까지",
+   "link": "https://linkareer.com/activity/372189",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.18 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-18 16:38",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "[27.02.19]하루만에마스터하는ai에이전트실무집중교육",
+   "title": "[27.02.19] 하루만에 마스터하는 AI 에이전트 실무 집중 교육",
+   "link": "https://www.all-con.co.kr/view/contest/546309?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 제목: [27.02.19] 하루만에 마스터하는 AI 에이전트 실무 집중 교육N 새글",
+    "📅 기간: 26.12.01~27.02.18"
+   ],
+   "found": "2026-12-18 16:38",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "메모리반도체및뉴로모픽하드웨어",
+   "title": "메모리 반도체 및 뉴로모픽 하드웨어",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-18 ~ 2027-01-19 2026-12-21 ~ 2027-01-14"
+   ],
+   "found": "2026-12-18 16:38",
+   "deadline": "2027-01-14",
+   "last_date": "2027-01-19",
+   "closed": false
+  },
+  {
    "site": "올콘 교육(AI·반도체)",
    "category": "AI교육",
    "key": "2026우송대학교ai활용local창업교육",
@@ -2309,7 +2383,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-18 10:56",
+ "updated": "2026-12-18 16:39",
  "sites": [
   {
    "name": "렛유인 공지",
