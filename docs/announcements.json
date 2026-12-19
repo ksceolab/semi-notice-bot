@@ -1,6 +1,51 @@
 {
  "items": [
   {
+   "site": "코멘토 국비지원 강의(반도체·AI)",
+   "category": "온라인",
+   "key": "spotfire와ai를활용한반도체공정data분석#2027-01-07",
+   "title": "Spotfire와 AI를 활용한 반도체 공정 data 분석",
+   "link": "https://comento.kr/kdigital/%EB%B0%98%EB%8F%84%EC%B2%B4/spotfire%EC%99%80-ai%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B3%B5%EC%A0%95-data-%EB%B6%84%EC%84%9D",
+   "info": [
+    "📝 모집 | 모집기간 27.01.07 오후 5시까지",
+    "📅 교육 | 수강기간 27.01.08 ~ 27.02.15"
+   ],
+   "found": "2026-12-19 16:06",
+   "deadline": "2027-01-07",
+   "last_date": "2027-02-15",
+   "closed": false
+  },
+  {
+   "site": "코멘토 국비지원 강의(반도체·AI)",
+   "category": "온라인",
+   "key": "반도체sw개발자를위한soc브링업및개발실습#2027-01-07",
+   "title": "반도체 SW 개발자를 위한 SoC 브링업 및 개발 실습",
+   "link": "https://comento.kr/kdigital/%EB%B0%98%EB%8F%84%EC%B2%B4/%EB%B0%98%EB%8F%84%EC%B2%B4-sw-%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-soc-%EB%B8%8C%EB%A7%81%EC%97%85-%EB%B0%8F-%EA%B0%9C%EB%B0%9C-%EC%8B%A4%EC%8A%B5",
+   "info": [
+    "📝 모집 | 모집기간 27.01.07 오후 5시까지",
+    "📅 교육 | 수강기간 27.01.08 ~ 27.02.15"
+   ],
+   "found": "2026-12-19 16:06",
+   "deadline": "2027-01-07",
+   "last_date": "2027-02-15",
+   "closed": false
+  },
+  {
+   "site": "코멘토 국비지원 강의(반도체·AI)",
+   "category": "온라인",
+   "key": "ai기반반도체회로설계,검증자동화실무#2027-01-07",
+   "title": "AI기반 반도체 회로설계, 검증 자동화 실무",
+   "link": "https://comento.kr/kdigital/%EB%B0%98%EB%8F%84%EC%B2%B4/AI%EA%B8%B0%EB%B0%98-%EB%B0%98%EB%8F%84%EC%B2%B4-%ED%9A%8C%EB%A1%9C%EC%84%A4%EA%B3%84-%EA%B2%80%EC%A6%9D-%EC%9E%90%EB%8F%99%ED%99%94-%EC%8B%A4%EB%AC%B4",
+   "info": [
+    "📝 모집 | 모집기간 27.01.07 오후 5시까지",
+    "📅 교육 | 수강기간 27.01.08 ~ 27.02.15"
+   ],
+   "found": "2026-12-19 16:06",
+   "deadline": "2027-01-07",
+   "last_date": "2027-02-15",
+   "closed": false
+  },
+  {
    "site": "KSIA 반도체인프라 예비취업자 교육",
    "category": "공정실습",
    "key": "반도체패키징엔지니어양성(예비취업자-심화)",
@@ -2224,7 +2269,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-19 15:54",
+ "updated": "2026-12-19 16:06",
  "sites": [
   {
    "name": "렛유인 공지",

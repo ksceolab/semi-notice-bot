@@ -82,7 +82,7 @@ def save_archive(arc: dict) -> None:
 
 
 DATE_PARTS = re.compile(
-    r"(?:(20\d{2})\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})(?!\d)")
+    r"(?:(20\d{2}|(?<![\d.])2\d(?=\.\d{1,2}\.\d{1,2}))\s*[.\-/년]\s*)?(\d{1,2})\s*[.\-/월]\s*(\d{1,2})(?!\d)")
 
 
 def parse_dates(text: str, found: datetime, ref_year: int | None = None) -> list[datetime]:
@@ -91,7 +91,7 @@ def parse_dates(text: str, found: datetime, ref_year: int | None = None) -> list
     out, year = [], None
     for y, mo, d in DATE_PARTS.findall(text):
         if y:
-            year = int(y)
+            year = int(y) if len(y) == 4 else 2000 + int(y)   # '27.01.07' → 2027
         base = year or ref_year
         try:
             dt = datetime(base or found.year, int(mo), int(d), tzinfo=KST)
@@ -178,11 +178,11 @@ def send(text: str, url: str | None = None, dry: bool = False) -> None:
 # ---------------------------------------------------------------- 상세정보 추출
 FIELD_PATTERNS = [
     ("📝 모집", r"(모집|접수|신청|원서|등록)\s*(기간|일정|마감|기한)|모집\s*일정|신청\s*방법"),
-    ("📅 교육", r"(교육|실습|훈련|과정|강의)\s*(기간|일정|일시|날짜)|일\s*시|개강"),
+    ("📅 교육", r"(교육|실습|훈련|과정|강의|수강)\s*(기간|일정|일시|날짜)|일\s*시|개강"),
     ("👥 대상", r"(교육|모집|지원|신청)?\s*대상|지원\s*자격|자격\s*요건"),
     ("📍 장소", r"(교육)?\s*장\s*소|교육장"),
     ("💰 비용", r"교육비|수강료|참가비|비\s*용|부담금"),
-    ("🔢 인원", r"(모집|교육)?\s*인원|정\s*원"),
+    ("🔢 인원", r"(?<!올)(모집|교육)?\s*인원|정\s*원"),
 ]
 DATE_RE = re.compile(r"(20\d{2}|\d{2})\s*[.\-/년]\s*\d{1,2}\s*[.\-/월]\s*\d{1,2}|\d{1,2}\s*[./월]\s*\d{1,2}\s*일?\s*\(?[월화수목금토일]")
 
@@ -401,9 +401,24 @@ async def run(args) -> None:
                         if a["site"] == name and a["key"] == key_of(it["title"]):
                             a["closed"] = True
 
+            if site.get("cohort"):
+                # 같은 강의가 기수마다 같은 제목으로 다시 열리므로 '제목#모집마감' 을 키로 쓴다
+                for it in items:
+                    if not is_relevant(site, it["title"]):
+                        continue
+                    try:
+                        text, link = await get_detail(ctx, page, site, it)
+                        info = extract_info(text)
+                        dl = guess_deadline(it["title"], info, datetime.now(KST))
+                        it["ckey"] = key_of(it["title"]) + ("#" + dl if dl else "")
+                        it["pre"] = (text, link, info)
+                    except Exception as e:
+                        print("   상세페이지 읽기 실패:", it["title"], "-", str(e).splitlines()[0][:100])
+            kf = lambda it: it.get("ckey") or key_of(it["title"])
+
             first_time = name not in state["seen"]
             seen = set(state["seen"].get(name, []))
-            new = [it for it in items if key_of(it["title"]) not in seen]
+            new = [it for it in items if kf(it) not in seen]
             relevant = [it for it in new if is_relevant(site, it["title"])]
             print(f"✓ {name}: 글 {len(items)}개, 새 글 {len(new)}개, 관련 {len(relevant)}개"
                   + (" (첫 실행: 기준만 저장)" if first_time and not args.notify_existing else ""))
@@ -412,15 +427,18 @@ async def run(args) -> None:
             # 알림 대상(새 글) + 앱에 아직 없는 관련 글(첫 실행 때 기존 글 채우기)
             # 새 관련 글 + (사이트 첫 실행이면) 앱에 아직 없는 기존 관련 글
             todo = [it for it in items if is_relevant(site, it["title"]) and (
-                it in relevant or (first_time and (name, key_of(it["title"])) not in arc_keys))]
+                it in relevant or (first_time and (name, kf(it)) not in arc_keys))]
             for it in todo:
                 try:
-                    text, link = await get_detail(ctx, page, site, it)
-                    info = extract_info(text)
+                    if it.get("pre"):
+                        text, link, info = it["pre"]
+                    else:
+                        text, link = await get_detail(ctx, page, site, it)
+                        info = extract_info(text)
                 except Exception as e:
                     print("   상세페이지 읽기 실패:", it["title"], "-", str(e).splitlines()[0][:100])
                     text, info, link = "", [], it["link"] or site["url"]
-                k = key_of(it["title"])
+                k = kf(it)
                 baseline_only = first_time and not args.notify_existing
                 if (name, k) not in arc_keys:
                     now = datetime.now(KST)
@@ -449,7 +467,7 @@ async def run(args) -> None:
                     send(format_msg(site, it["title"], info), link, args.dry_run)
                     total_new += 1
 
-            cur = [key_of(it["title"]) for it in items]
+            cur = [kf(it) for it in items]
             merged = cur + [k for k in state["seen"].get(name, []) if k not in set(cur)]
             state["seen"][name] = merged[:MAX_SEEN_PER_SITE]
         await browser.close()

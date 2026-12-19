@@ -433,6 +433,7 @@ SITES = [
         "url": "https://comento.kr/kdigital",
         "item": "a[href*='/kdigital/']",
         "title": "[data-sentry-element='EduCardTitle']",
-        "relevant": "반도체|공정|소자|회로|설계|SoC|AI|인공지능|데이터",
+        "relevant": "반도체|공정|소자|회로|설계|SoC|웨이퍼|패키징|수율|불량|Spotfire|스팟파이어",
+        "cohort": True,   # 같은 강의가 기수마다 같은 제목으로 다시 열림 → 모집마감이 바뀌면 새 글로 알림
     },
 ]
