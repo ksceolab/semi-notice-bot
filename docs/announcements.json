@@ -2224,7 +2224,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-19 15:47",
+ "updated": "2026-12-19 15:54",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -2475,6 +2475,18 @@
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
+   "ok": true,
+   "category": "온라인"
+  },
+  {
+   "name": "KSIA 반도체인프라 예비취업자 교육",
+   "url": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "ok": true,
+   "category": "공정실습"
+  },
+  {
+   "name": "코멘토 국비지원 강의(반도체·AI)",
+   "url": "https://comento.kr/kdigital",
    "ok": true,
    "category": "온라인"
   }
