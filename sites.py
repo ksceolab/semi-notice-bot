@@ -45,6 +45,15 @@ TRAINING_RELEVANT = r".{6,}"
 
 CATEGORIES = ["공정실습", "부트캠프", "AI교육", "온라인"]
 
+# AI 교육은 반도체 직무에 도움되는 것만: 제목에 AI 관련 말이 있으면 SEMI_JOB 말도 있어야 통과
+# (DBA·창업·보안·마케팅용 AI 같은 일반 AI 강의는 걸러짐). 사이트에 "ai_ok": True 를 주면 예외
+AI_TERMS = r"(?<![A-Za-z])AI(?![a-z])|인공지능|머신\s*러닝|딥\s*러닝|LLM|생성형|에이전트|데이터\s*(분석|사이언스|엔지니어)|파이썬|Python"
+SEMI_JOB = (
+    r"반도체|공정|소자|회로|설계|SoC|칩|팹|FAB|웨이퍼|장비|설비|패키징|수율|품질|불량|제조|"
+    r"스마트\s*팩토리|임베디드|온디바이스|피지컬|NPU|FPGA|Verilog|하드웨어|로봇|머신\s*비전|비전\s*검사|"
+    r"MES|PLC|전자|디스플레이|이차\s*전지|배터리"
+)
+
 SITES = [
     # ---------------- 사용자가 지정한 곳 ----------------
     {
@@ -105,6 +114,7 @@ SITES = [
     },
     {
         "name": "KSIA 한국반도체산업협회 공지",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "공정실습",
         "url": "https://www.ksia.or.kr/bbs/board.php?bo_table=notice",
         "item": "a[href*='wr_id']",
@@ -112,6 +122,7 @@ SITES = [
     },
     {
         "name": "KSIA 반도체아카데미 공지",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "공정실습",
         "url": "https://academy.ksia.or.kr/insights/notice",
         "item": "a[href*='/insights/notice/']",
@@ -134,6 +145,7 @@ SITES = [
     # ---------------- 공정실습 (추가 조사) ----------------
     {
         "name": "KSIA 반도체아카데미 오프라인 강의",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "공정실습",
         "url": "https://academy.ksia.or.kr/lecture/offline",
         "item": "ul.lecture-list > li",
@@ -208,6 +220,7 @@ SITES = [
     # ---------------- 부트캠프 · AI교육 (aggregator 는 category=auto: 제목으로 자동 분류) ----------------
     {
         "name": "IDEC 반도체설계교육센터 공지",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "부트캠프",
         "url": "https://www.idec.or.kr/edu/notice/list",
         "item": "td.left a[href*='notice/view']",
@@ -333,6 +346,7 @@ SITES = [
     # ---------------- 온라인 교육 ----------------
     {
         "name": "KSIA 반도체아카데미 온라인 강의",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "온라인",
         "url": "https://academy.ksia.or.kr/lecture/online",
         "item": "ul.lecture-list > li",
@@ -344,6 +358,7 @@ SITES = [
     },
     {
         "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "온라인",
         "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
         "item": "table.tbl2 tbody tr.hand",
@@ -354,6 +369,7 @@ SITES = [
     },
     {
         "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "온라인",
         "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
         "item": "table.tbl2 tbody tr.hand",
@@ -364,6 +380,7 @@ SITES = [
     },
     {
         "name": "IDEC 동영상강좌(VOD)",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "온라인",
         "url": "https://www.idec.or.kr/vod/apply/list/",
         "item": "table.tbl2 tbody tr.hand",
@@ -401,6 +418,7 @@ SITES = [
     },
     {
         "name": "KSIA 반도체인프라 예비취업자 교육",
+        "ai_ok": True,   # 반도체 전문 기관: AI 강의도 반도체 관련
         "category": "공정실습",
         "url": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
         "static": True,

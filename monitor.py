@@ -27,7 +27,7 @@ from urllib.parse import urljoin
 import requests
 from playwright.async_api import async_playwright, Page
 
-from sites import SITES, DEFAULT_RELEVANT, DEFAULT_EXCLUDE, STATUS_MARKS
+from sites import SITES, DEFAULT_RELEVANT, DEFAULT_EXCLUDE, STATUS_MARKS, AI_TERMS, SEMI_JOB
 
 BASE = Path(__file__).resolve().parent
 STATE_FILE = BASE / "state.json"
@@ -292,6 +292,9 @@ def is_relevant(site: dict, title: str) -> bool:
     if re.search(DEFAULT_EXCLUDE, title, re.I):
         return False
     if site.get("exclude") and re.search(site["exclude"], title, re.I):   # 사이트별 추가 제외
+        return False
+    if (not site.get("ai_ok") and site.get("category") != "공정실습" and re.search(AI_TERMS, title)
+            and not re.search(SEMI_JOB, title, re.I)):   # 반도체 직무와 관계없는 AI 강의
         return False
     return bool(re.search(inc, title, re.I))
 
