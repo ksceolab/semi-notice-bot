@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "온디바이스국비지원부트캠프,ai불량검수프로젝트취업교육",
+   "title": "온디바이스 국비지원 부트캠프, AI 불량검수 프로젝트 취업교육",
+   "link": "https://linkareer.com/activity/372271",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.18 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-19 22:51",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
    "site": "코멘토 국비지원 강의(반도체·AI)",
    "category": "온라인",
    "key": "spotfire와ai를활용한반도체공정data분석#2027-01-07",
@@ -2269,7 +2284,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-19 16:27",
+ "updated": "2026-12-19 22:53",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -2394,7 +2409,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "부트캠프"
   },
   {
@@ -2490,37 +2505,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
