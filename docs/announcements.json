@@ -1,6 +1,97 @@
 {
  "items": [
   {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "반도체패키징엔지니어양성(예비취업자-심화)",
+   "title": "반도체 패키징 엔지니어 양성 (예비취업자-심화)",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.12.13 ~ 2026.12.15",
+    "📅 교육 | 교육기간2027.01.11 ~ 2027.01.22"
+   ],
+   "found": "2026-12-19 15:46",
+   "deadline": "2026-12-15",
+   "last_date": "2027-01-22",
+   "closed": true
+  },
+  {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "반도체소자이해및moscap제조실습",
+   "title": "반도체 소자 이해 및 MOSCAP 제조 실습",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.12.21 ~ 2026.12.24",
+    "📅 교육 | 교육기간2027.01.11 ~ 2027.01.22"
+   ],
+   "found": "2026-12-19 15:46",
+   "deadline": "2026-12-24",
+   "last_date": "2027-01-22",
+   "closed": false
+  },
+  {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "fullcustom반도체설계기초실습교육",
+   "title": "Full Custom 반도체 설계 기초 실습 교육",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.12.02 ~ 2026.12.18",
+    "📅 교육 | 교육기간2027.01.04 ~ 2027.01.08"
+   ],
+   "found": "2026-12-19 15:46",
+   "deadline": "2026-12-18",
+   "last_date": "2027-01-08",
+   "closed": true
+  },
+  {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "예비취업자대상반도체단위공정및장비요소기술교육4주과정",
+   "title": "예비취업자 대상 반도체 단위공정 및 장비 요소 기술교육 4주과정",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.12.01 ~ 2026.12.13",
+    "📅 교육 | 교육기간2027.01.04 ~ 2027.01.29",
+    "👥 대상 | 예비취업자 대상 반도체 단위공정 및 장비 요소 기술교육 4주과정"
+   ],
+   "found": "2026-12-19 15:46",
+   "deadline": "2026-12-13",
+   "last_date": "2027-01-29",
+   "closed": true
+  },
+  {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "전력반도체소자제작및특성분석/hemt제작실습및분석",
+   "title": "전력반도체 소자제작 및 특성분석 /HEMT 제작 실습 및 분석",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.11.12 ~ 2027.01.15",
+    "📅 교육 | 교육기간2027.01.25 ~ 2027.01.25"
+   ],
+   "found": "2026-12-19 15:46",
+   "deadline": "2027-01-15",
+   "last_date": "2027-01-25",
+   "closed": true
+  },
+  {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "전력반도체공정품질관리(esd검증및이물관리)",
+   "title": "전력반도체 공정 품질 관리(ESD 검증 및 이물관리)",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.11.06 ~ 2026.12.31",
+    "📅 교육 | 교육기간2027.01.18 ~ 2027.01.22"
+   ],
+   "found": "2026-12-19 15:46",
+   "deadline": "2026-12-31",
+   "last_date": "2027-01-22",
+   "closed": true
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "AI교육",
    "key": "성균관대학교국비지원ai교육,기계·전자전공을살리는임베디드취업준비(비전공자도가능)",
@@ -2470,7 +2561,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-19 10:53",
+ "updated": "2026-12-19 15:47",
  "sites": [
   {
    "name": "렛유인 공지",

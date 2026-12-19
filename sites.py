@@ -399,4 +399,22 @@ SITES = [
         "title": "div.title strong",
         "relevant": '^(?!.*(기획서|제안서|마케팅|영상|엑셀|글쓰기|보고서|디자인)).*(AI|인공지능|머신\\s*러닝|딥\\s*러닝|데이터|파이썬|Python|PyTorch|자연어|컴퓨터\\s*비전|CNN|LLM)',
     },
+    {
+        "name": "KSIA 반도체인프라 예비취업자 교육",
+        "category": "공정실습",
+        "url": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+        "static": True,
+        "item": "ul.programList > li",
+        "title": ".program-info .title > a",
+        "row_detail": True,   # 카드에 모집기간·교육기간이 바로 있음
+        "relevant": ".{6,}",
+    },
+    {
+        "name": "코멘토 국비지원 강의(반도체·AI)",
+        "category": "온라인",
+        "url": "https://comento.kr/kdigital",
+        "item": "a[href*='/kdigital/']",
+        "title": "[data-sentry-element='EduCardTitle']",
+        "relevant": "반도체|공정|소자|회로|설계|SoC|AI|인공지능|데이터",
+    },
 ]
