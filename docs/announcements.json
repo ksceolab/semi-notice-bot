@@ -2269,12 +2269,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-19 16:08",
+ "updated": "2026-12-19 16:27",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -2286,7 +2286,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -2394,7 +2394,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "부트캠프"
   },
   {
@@ -2472,7 +2472,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": true,
+   "ok": false,
    "category": "auto"
   },
   {
@@ -2490,37 +2490,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
