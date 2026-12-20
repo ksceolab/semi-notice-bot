@@ -1,6 +1,23 @@
 {
  "items": [
   {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "아마존데이터센터엔지니어양성과정교육생모집",
+   "title": "아마존 데이터센터 엔지니어 양성과정 교육생 모집",
+   "link": "https://www.campuspick.com/education/view?id=37406",
+   "info": [
+    "📝 모집 | 모집일정: 12/14 ~ 1/3",
+    "📅 교육 | 교육기간: 2027. 1. 18. ~ 2027. 3. 3. (240H, 6주)",
+    "💰 비용 | 교육비: 전액 무료 (국비 지원)",
+    "🔢 인원 | 선발인원 및 방법: ID Install 20명 / DCEO 20명 / 100% 면접 선발"
+   ],
+   "found": "2026-12-20 10:41",
+   "deadline": "2027-01-03",
+   "last_date": "2027-12-14",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "온디바이스국비지원부트캠프,ai불량검수프로젝트취업교육",
@@ -2284,7 +2301,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-19 22:53",
+ "updated": "2026-12-20 10:45",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -2409,7 +2426,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "부트캠프"
   },
   {
@@ -2505,37 +2522,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
