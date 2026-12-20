@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[2027반도체취업대비신규과정]ai-driven첨단반도체아카데미s-pass1기교육생모집",
+   "title": "[2027 반도체 취업 대비 신규과정] AI-Driven 첨단 반도체 아카데미 S-PASS 1기 교육생 모집",
+   "link": "https://linkareer.com/activity/371372",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.15 ~ 2026.12.23",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-20 23:00",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
    "site": "캠퍼스픽 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "아마존데이터센터엔지니어양성과정교육생모집",
@@ -2301,7 +2316,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-20 16:31",
+ "updated": "2026-12-20 23:02",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -2510,7 +2525,7 @@
   {
    "name": "올콘 교육(AI·반도체)",
    "url": "https://www.all-con.co.kr/list/contest/6",
-   "ok": true,
+   "ok": false,
    "category": "auto"
   },
   {
