@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "고효율인공지능가속기설계기초",
+   "title": "고효율 인공지능 가속기 설계 기초",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-21 ~ 2027-01-22 2026-12-23 ~ 2027-01-18"
+   ],
+   "found": "2026-12-21 10:48",
+   "deadline": "2027-01-18",
+   "last_date": "2027-01-22",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "[2027반도체취업대비신규과정]ai-driven첨단반도체아카데미s-pass1기교육생모집",
@@ -120,7 +134,7 @@
    "found": "2026-12-19 15:46",
    "deadline": "2026-12-24",
    "last_date": "2027-01-22",
-   "closed": false
+   "closed": true
   },
   {
    "site": "KSIA 반도체인프라 예비취업자 교육",
@@ -2316,7 +2330,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-20 23:02",
+ "updated": "2026-12-21 10:49",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -2525,7 +2539,7 @@
   {
    "name": "올콘 교육(AI·반도체)",
    "url": "https://www.all-con.co.kr/list/contest/6",
-   "ok": false,
+   "ok": true,
    "category": "auto"
   },
   {
