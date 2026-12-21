@@ -1,6 +1,109 @@
 {
  "items": [
   {
+   "site": "K-MOOC 신규강좌(반도체·AI)",
+   "category": "온라인",
+   "key": "데이터보안활용융합진로설계",
+   "title": "데이터보안활용융합진로설계",
+   "link": "https://www.kmooc.kr/view/course/detail/20349",
+   "info": [
+    "📅 2026.12.21 ~ 2027.01.22"
+   ],
+   "found": "2026-12-22 05:05",
+   "deadline": null,
+   "last_date": "2027-01-22",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 신규강좌(반도체·AI)",
+   "category": "온라인",
+   "key": "사회문제해결을위한공공데이터의이해",
+   "title": "사회문제 해결을 위한 공공데이터의 이해",
+   "link": "https://www.kmooc.kr/view/course/detail/21751",
+   "info": [
+    "📅 2026.12.21 ~ 2027.02.15"
+   ],
+   "found": "2026-12-22 05:05",
+   "deadline": null,
+   "last_date": "2027-02-15",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "판교)온디바이스ai부트캠프,전액국비지원교육",
+   "title": "판교) 온디바이스 AI 부트캠프, 전액 국비지원 교육",
+   "link": "https://linkareer.com/activity/372629",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.21 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-22 05:04",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "성균관대판교캠퍼스온디바이스ai무료교육및취업지",
+   "title": "성균관대 판교캠퍼스 온디바이스 AI 무료교육 및 취업지",
+   "link": "https://linkareer.com/activity/372609",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.21 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-22 05:04",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[2027반도체취업신규과정]s-pass1기교육생모집",
+   "title": "[2027 반도체 취업 신규과정] S-PASS 1기 교육생 모집",
+   "link": "https://www.campuspick.com/education/view?id=37395",
+   "info": [
+    "📝 모집 | - 모집기간: 2026. 12. 15 ~ 2027. 1. 5",
+    "📅 교육 | - 교육기간: 2027. 1. 6 ~ 3. 8",
+    "📍 장소 | - 교육장소: 서울 종로 ORD AX CAMPUS",
+    "💰 비용 | - 교육비: 0원(국민내일배움카드 필요)"
+   ],
+   "found": "2026-12-22 05:04",
+   "deadline": "2027-01-05",
+   "last_date": "2027-03-08",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "딥러닝기초와fpga구현",
+   "title": "딥러닝 기초와 FPGA 구현",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-20 ~ 2027-01-22 2026-12-21 ~ 2027-01-17"
+   ],
+   "found": "2026-12-22 05:04",
+   "deadline": "2027-01-17",
+   "last_date": "2027-01-22",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "저전력edgeai회로설계",
+   "title": "저전력 Edge AI회로 설계",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-18 ~ 2027-01-19 2026-12-22 ~ 2027-01-13"
+   ],
+   "found": "2026-12-22 05:04",
+   "deadline": "2027-01-13",
+   "last_date": "2027-01-19",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "성균관대학교ai부트캠프,기계·전기전자전공자를위한제조ai취업준비",
@@ -2387,12 +2490,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-21 17:22",
+ "updated": "2026-12-22 05:06",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2404,7 +2507,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2512,7 +2615,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "부트캠프"
   },
   {
@@ -2590,7 +2693,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": false,
+   "ok": true,
    "category": "auto"
   },
   {
@@ -2608,37 +2711,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
