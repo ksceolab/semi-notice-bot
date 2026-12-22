@@ -2,6 +2,96 @@
  "items": [
   {
    "site": "링커리어 교육(AI·반도체)",
+   "category": "공정실습",
+   "key": "추천반도체제조공정실무엔지니어양성과정17기",
+   "title": "추천반도체 제조공정 실무 엔지니어 양성과정 17기",
+   "link": "https://linkareer.com/activity/366212",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.23 ~ 2026.12.23",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-22 21:28",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[전액국비취업연계교육/월최대100만원수당/kdtai캠퍼스]온디바이스aisw개발3기모집",
+   "title": "[전액국비 취업연계 교육/월 최대 100만원 수당/KDT AI캠퍼스] 온디바이스 AI SW개발 3기 모집",
+   "link": "https://linkareer.com/activity/372966",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.18 ~ 2027.02.16",
+    "🔢 인원 | 모집인원 25명"
+   ],
+   "found": "2026-12-22 21:28",
+   "deadline": "2027-02-16",
+   "last_date": "2027-02-16",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "판교)임베디드&온디바이스로컬ai부트캠프",
+   "title": "판교) 임베디드&온디바이스 로컬AI부트캠프",
+   "link": "https://linkareer.com/activity/372954",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.22 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-22 21:28",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "[🚨공대생주목]첨단ax모빌리티catiaai설계·해석취업캠프",
+   "title": "[🚨공대생 주목] 첨단 AX모빌리티 CATIA AI설계·해석 취업캠프",
+   "link": "https://www.campuspick.com/education/view?id=37456",
+   "info": [],
+   "found": "2026-12-22 21:28",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[마감임박~12/23]피지컬ai세미휴머노이드dapier3기|국비교육생모집",
+   "title": "[마감임박 ~12/23] 피지컬 AI 세미 휴머노이드 DAPIER 3기 | 국비 교육생 모집",
+   "link": "https://www.campuspick.com/education/view?id=37452",
+   "info": [
+    "📝 모집 | 접수 마감 12/23(수) · 마감임박",
+    "📅 교육 | 2026년 12월 개강 | 동국대 AI캠퍼스 | 국비 지원",
+    "📍 장소 | [일정·장소·비용] - 접수: ~ 2026.12.23(수)",
+    "💰 비용 | - 교육비 전액 국비 지원(자부담 0원), 훈련장려금 지급"
+   ],
+   "found": "2026-12-22 21:28",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[마감임박~12/23]ai자율주행로봇amr개발자과정1기|국비교육생모집",
+   "title": "[마감임박 ~12/23] AI 자율주행 로봇 AMR 개발자 과정 1기 | 국비 교육생 모집",
+   "link": "https://www.campuspick.com/education/view?id=37451",
+   "info": [
+    "📝 모집 | 접수 마감 12/23(수) · 마감임박",
+    "📅 교육 | 2026년 12월 개강 | 동국대 AI캠퍼스 | 국비 지원",
+    "📍 장소 | [일정·장소·비용] - 접수: ~ 2026.12.23(수)"
+   ],
+   "found": "2026-12-22 21:28",
+   "deadline": "2026-12-23",
+   "last_date": "2026-12-23",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "성균관대학교ai부트캠프,반도체·로봇·자율주행ai취업교육",
    "title": "성균관대학교 AI 부트캠프, 반도체·로봇·자율주행 AI 취업교육",
@@ -2505,12 +2595,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-22 12:47",
+ "updated": "2026-12-22 21:32",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -2522,7 +2612,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -2690,7 +2780,7 @@
   {
    "name": "성균관대 반도체특성화대학 공지",
    "url": "https://ase.skku.edu/ase/notice.do",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -2708,7 +2798,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": true,
+   "ok": false,
    "category": "auto"
   },
   {
@@ -2744,19 +2834,19 @@
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
