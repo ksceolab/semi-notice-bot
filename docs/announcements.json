@@ -1,6 +1,21 @@
 {
  "items": [
   {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[성균관대]온디바이스ai임베디드ai전액무료부트캠프",
+   "title": "[성균관대] 온디바이스AI 임베디드AI 전액무료 부트캠프",
+   "link": "https://www.campuspick.com/education/view?id=37350",
+   "info": [
+    "📅 교육 | 교육기간: 2026년 12월 30일 ~ 2027년 5월 20일(약 5개월)",
+    "💰 비용 | ⭐ 교육비 전액 국비지원, 자비부담금 0원!"
+   ],
+   "found": "2026-12-23 04:51",
+   "deadline": null,
+   "last_date": "2027-05-20",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "공정실습",
    "key": "추천반도체제조공정실무엔지니어양성과정17기",
@@ -72,7 +87,7 @@
    "found": "2026-12-22 21:28",
    "deadline": "2026-12-23",
    "last_date": "2026-12-23",
-   "closed": false
+   "closed": true
   },
   {
    "site": "캠퍼스픽 교육(AI·반도체)",
@@ -88,7 +103,7 @@
    "found": "2026-12-22 21:28",
    "deadline": "2026-12-23",
    "last_date": "2026-12-23",
-   "closed": false
+   "closed": true
   },
   {
    "site": "링커리어 교육(AI·반도체)",
@@ -2595,12 +2610,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-22 21:32",
+ "updated": "2026-12-23 04:53",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2612,7 +2627,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2624,13 +2639,13 @@
   {
    "name": "SEMI 코리아 교육(공정실습 등)",
    "url": "https://semikrprogram.com/",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
    "name": "SPTA 반도체공정기술교육원",
    "url": "https://www.sptakorea.com/",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -2780,7 +2795,7 @@
   {
    "name": "성균관대 반도체특성화대학 공지",
    "url": "https://ase.skku.edu/ase/notice.do",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2798,7 +2813,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": false,
+   "ok": true,
    "category": "auto"
   },
   {
@@ -2834,19 +2849,19 @@
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
