@@ -59,7 +59,7 @@
   .search svg { position: absolute; left: 13px; top: 13px; width: 18px; height: 18px; color: var(--ink3); }
 
   /* 분류: 세그먼트 컨트롤 */
-  .seg { display: grid; grid-template-columns: repeat(5, 1fr); background: var(--fill); border-radius: 11px; padding: 3px; gap: 2px; }
+  .seg { display: grid; grid-template-columns: repeat(6, 1fr); background: var(--fill); border-radius: 11px; padding: 3px; gap: 2px; }
   .seg button { border: 0; background: transparent; padding: 8px 2px; border-radius: 9px; font-size: 14px;
                 color: var(--ink); cursor: pointer; white-space: nowrap; transition: background .2s, box-shadow .2s; }
   .seg button.on { background: var(--surface); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 0 0 .5px rgba(0,0,0,.04); }
@@ -132,6 +132,7 @@
   @media (max-width: 560px) {
     .wrap, .nav-in { padding: 0 16px; }
     .hero { padding-top: 30px; }
+    .seg { grid-template-columns: repeat(3, 1fr); }
     .seg button { font-size: 13px; }
     .arrow { display: none; }
     .grid { grid-template-columns: 1fr; gap: 12px; }
@@ -151,7 +152,7 @@
 
   <label class="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" type="search" placeholder="검색 (포토, 패키징, 부트캠프, 무료…)" autocomplete="off">
+    <input id="q" type="search" placeholder="검색 (포토, 패키징, 공모전, 무료…)" autocomplete="off">
   </label>
 
   <div class="seg" id="cats" role="tablist"></div>
