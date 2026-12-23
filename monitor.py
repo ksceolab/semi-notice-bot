@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+from difflib import SequenceMatcher
 import json
 import os
 import re
@@ -27,7 +28,8 @@ from urllib.parse import urljoin
 import requests
 from playwright.async_api import async_playwright, Page
 
-from sites import SITES, DEFAULT_RELEVANT, DEFAULT_EXCLUDE, STATUS_MARKS, AI_TERMS, SEMI_JOB
+from sites import SITES, DEFAULT_RELEVANT, DEFAULT_EXCLUDE, STATUS_MARKS, AI_TERMS, SEMI_JOB, \
+    CONTEST_WORDS, CONTEST_TOPIC, CONTEST_EXCLUDE
 
 BASE = Path(__file__).resolve().parent
 STATE_FILE = BASE / "state.json"
@@ -259,6 +261,21 @@ LIST_JS = """([itemSel, titleSel, linkAttr]) => {
 
 
 async def open_list(page: Page, site: dict) -> list[dict]:
+    """목록 읽기. pages 가 있으면 뒤쪽 목록까지 이어 읽는다 (뒤쪽 실패는 무시)."""
+    res = await _open_one(page, site)
+    have = {it["title"] for it in res}
+    for url in site.get("pages", []):
+        try:
+            more = await _open_one(page, {**site, "url": url})
+        except Exception as e:
+            print(f"   {site['name']}: 뒤쪽 목록 읽기 실패 - {str(e).splitlines()[0][:80]}")
+            break
+        res += [it for it in more if it["title"] not in have]
+        have |= {it["title"] for it in more}
+    return res
+
+
+async def _open_one(page: Page, site: dict) -> list[dict]:
     if site.get("static"):
         r = requests.get(site["url"], headers={"User-Agent": UA}, timeout=30)
         r.raise_for_status()
@@ -272,6 +289,12 @@ async def open_list(page: Page, site: dict) -> list[dict]:
             await page.wait_for_load_state("networkidle", timeout=15000)
         except Exception:
             pass
+    if site.get("snapshot"):
+        # 사이트 자체 스크립트가 읽기를 방해하는 경우: 다 그려진 화면을 스크립트 없이 복사해서 읽는다
+        await page.wait_for_timeout(2000)
+        html = re.sub(r"<script\b[^>]*>.*?</script>|<link\b[^>]*>", "", await page.content(), flags=re.S | re.I)
+        await page.goto("about:blank")
+        await page.set_content(html, wait_until="domcontentloaded")
     if site.get("wait_for"):
         await page.wait_for_selector(site["wait_for"], timeout=15000)
     items = await page.evaluate(LIST_JS, [site.get("item", "a"), site.get("title"), site.get("link_attr")])
@@ -279,6 +302,8 @@ async def open_list(page: Page, site: dict) -> list[dict]:
     for it in items:
         # 모음 사이트의 광고 머리말 제거 (예: '추천[마감임박] …')
         t = it["title"] = re.sub(r"^\s*(추천|AD|광고|HOT|NEW)(?:\s+|(?=[\[\(【❗!]))", "", it["title"]).strip()
+        if site.get("category") == "공모전":   # '추천2027 …' 처럼 붙어 있는 경우 (【기관】 표시도 정리)
+            t = it["title"] = re.sub(r"^추천(?=\S)", "", t).replace("【", "[").replace("】", "]").strip()
         if not (5 <= len(t) <= 200) or t in keys:
             continue
         keys.add(t)
@@ -287,7 +312,36 @@ async def open_list(page: Page, site: dict) -> list[dict]:
     return res
 
 
+def contest_name(title: str) -> str:
+    """여러 사이트에 올라온 같은 공모전을 알아보기 위한 이름: 괄호·주최·회차·흔한 말을 지운다."""
+    t = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", title)
+    if len(re.sub(r"\W", "", t)) < 6:   # 이름이 통째로 괄호 안에 있던 경우
+        t = title
+    t = re.sub(r"제\s*\d+\s*회|참가(자|팀)?|모집|안내|공고|대회|개최|접수|기간\s*연장|20\d\d년?도?", " ", t)
+    return re.sub(r"[\W_]", "", t).lower()
+
+
+def same_contest(a: str, b: str) -> bool:
+    ya, yb = set(re.findall(r"20\d\d", a)), set(re.findall(r"20\d\d", b))
+    if ya and yb and not ya & yb:   # 2026년 대회와 2027년 대회는 다른 대회
+        return False
+    x, y = contest_name(a), contest_name(b)
+    if not x or not y:
+        return False
+    short, long = sorted((x, y), key=len)
+    return x == y or (len(short) >= 10 and short in long) or SequenceMatcher(None, x, y).ratio() >= 0.88
+
+
+def contest_ok(title: str) -> bool:
+    return bool(re.search(CONTEST_TOPIC, title, re.I)) and not re.search(CONTEST_EXCLUDE, title, re.I)
+
+
 def is_relevant(site: dict, title: str) -> bool:
+    has_word = bool(re.search(CONTEST_WORDS, title, re.I))
+    if site.get("category") == "공모전":
+        return contest_ok(title) and (has_word or not site.get("contest_only"))
+    if has_word and contest_ok(title):   # 렛유인·KSIA·대학 게시판에 올라온 공모전도 받는다
+        return True
     inc = site.get("relevant", DEFAULT_RELEVANT)
     if re.search(DEFAULT_EXCLUDE, title, re.I):
         return False
@@ -336,6 +390,8 @@ AUTO_RULES = [   # category 가 'auto' 인 모음 사이트(링커리어 등)는
 
 def category_of(site: dict, title: str) -> str:
     cat = site.get("category", "공정실습")
+    if cat != "공모전" and re.search(CONTEST_WORDS, title, re.I) and contest_ok(title):
+        return "공모전"
     if cat != "auto":
         return cat
     for c, rx in AUTO_RULES:
@@ -344,7 +400,7 @@ def category_of(site: dict, title: str) -> str:
     return "부트캠프"
 
 
-CAT_ICON = {"공정실습": "🔬", "부트캠프": "🏕", "AI교육": "🤖", "온라인": "💻"}
+CAT_ICON = {"공정실습": "🔬", "부트캠프": "🏕", "AI교육": "🤖", "온라인": "💻", "공모전": "🏆"}
 
 
 def format_msg(site: dict, title: str, info: list[str]) -> str:
@@ -367,7 +423,8 @@ async def run(args) -> None:
         x.setdefault("category", cat_of.get(x["site"], "공정실습"))
     arc_keys = {(x["site"], x["key"]) for x in arc["items"]}
     site_status = []
-    sites = [s for s in SITES if not args.only or args.only.lower() in s["name"].lower()]
+    sites = [s for s in SITES if not args.only or args.only.lower() in s["name"].lower()
+             or args.only == s.get("category")]
     total_new = 0
     async with async_playwright() as pw:
         browser = await pw.chromium.launch()
@@ -433,12 +490,21 @@ async def run(args) -> None:
                     if it.get("pre"):
                         text, link, info = it["pre"]
                     else:
-                        text, link = await get_detail(ctx, page, site, it)
+                        try:
+                            text, link = await get_detail(ctx, page, site, it)
+                        except Exception:
+                            if not it["link"]:
+                                raise
+                            text, link = await get_detail(ctx, page, site, it)   # 탭이 죽는 등 일시 오류는 한 번 더
                         info = extract_info(text)
                 except Exception as e:
                     print("   상세페이지 읽기 실패:", it["title"], "-", str(e).splitlines()[0][:100])
                     text, info, link = "", [], it["link"] or site["url"]
                 k = kf(it)
+                contest = category_of(site, it["title"]) == "공모전"
+                dup = next((a for a in arc["items"] if a.get("category") == "공모전"
+                            and (a["site"], a["key"]) != (name, k) and same_contest(a["title"], it["title"])),
+                           None) if contest else None
                 baseline_only = first_time and not args.notify_existing
                 if (name, k) not in arc_keys:
                     now = datetime.now(KST)
@@ -446,11 +512,20 @@ async def run(args) -> None:
                     if site.get("deadline_regex"):
                         m = re.search(site["deadline_regex"], text or "")
                         got = parse_dates(m.group(1), now) if m else []
+                        if got and not any(l.startswith("📝") for l in info):
+                            info.insert(0, "📝 모집 | 기간 " + norm(m.group(1)))
                         dl = max(got).strftime("%Y-%m-%d") if got else dl
                     last = guess_last_date(info, now)
                     today = now.strftime("%Y-%m-%d")
+                    if dup:   # 다른 사이트에서 이미 본 공모전: 알림·카드는 생략하고 빠진 마감일만 채운다
+                        if dl and not dup.get("deadline"):
+                            dup["deadline"], dup["last_date"] = dl, last
+                            dup["info"] = info or dup["info"]
+                        print(f"   중복 공모전 생략: {it['title'][:40]} (= {dup['site']})")
+                        continue
                     # 처음 등록하는 사이트의 기존 글은 아직 모집 중이거나 앞으로 일정이 있는 것만 앱에 넣는다
-                    if baseline_only and not ((dl and dl >= today) or (last and last >= today)):
+                    if baseline_only and not (
+                            (dl and dl >= today) or (last and last >= today and not (contest and dl))):
                         arc_keys.add((name, k))
                         continue
                     arc["items"].append({
@@ -487,7 +562,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true", help="알림/저장 없이 화면 출력만")
     ap.add_argument("--notify-existing", action="store_true", help="처음 보는 사이트의 기존 관련 글도 알림")
     ap.add_argument("--test", action="store_true", help="테스트 알림 1개 전송")
-    ap.add_argument("--only", help="이름에 이 글자가 들어간 사이트만 실행")
+    ap.add_argument("--only", help="이름에 이 글자가 들어간 사이트(또는 이 분류)만 실행")
     args = ap.parse_args()
     if args.test:
         send("✅ 반도체 공정실습 알림봇 테스트\n알림이 정상적으로 도착했어요!", "https://www.sptakorea.com/")

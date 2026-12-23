@@ -1,6 +1,162 @@
 {
  "items": [
   {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "aico-scientistchallengekorea2027(ai연구동료경진대회)",
+   "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+   "link": "https://linkareer.com/activity/371415",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.11 ~ 2027.01.07"
+   ],
+   "found": "2026-12-23 16:17",
+   "deadline": "2027-01-07",
+   "last_date": "2027-01-07",
+   "closed": false
+  },
+  {
+   "site": "캠퍼스픽 공모전",
+   "category": "공모전",
+   "key": "제3회스마트그리드아이디어공모전",
+   "title": "제 3회 스마트그리드 아이디어 공모전",
+   "link": "https://www.campuspick.com/contest/view?id=37219",
+   "info": [
+    "📝 모집 | ◎ 접수기간 : 2026. 11. 16.(월) ~ 12. 24.(목) 14:59:59"
+   ],
+   "found": "2026-12-23 16:16",
+   "deadline": "2026-12-24",
+   "last_date": "2026-12-24",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "2026천안시ai기본사회를위한아이디어경진대회",
+   "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
+   "link": "https://linkareer.com/activity/370190",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.08 ~ 2027.01.02"
+   ],
+   "found": "2026-12-23 16:15",
+   "deadline": "2027-01-02",
+   "last_date": "2027-01-02",
+   "closed": false
+  },
+  {
+   "site": "위비티 공모전(과학·공학)",
+   "category": "공모전",
+   "key": "제6회wonderchild창의발명대회",
+   "title": "제6회 WONDERCHILD 창의발명대회",
+   "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=112607",
+   "info": [
+    "📝 모집 | 접수기간 2026-11-16 ~ 2027-01-14 D-22",
+    "👥 대상 | - 고등학교 1~3학년 : 대상(100만원) / 금상(70만원) / 은상(50만원) / 동상(1인당)(30만원) / 과학혁신상(50만원)"
+   ],
+   "found": "2026-12-23 16:15",
+   "deadline": "2027-01-14",
+   "last_date": "2027-01-14",
+   "closed": false
+  },
+  {
+   "site": "콘테스트코리아(학문·과학·IT)",
+   "category": "공모전",
+   "key": "[데이콘]월간해커톤:humanintheloop",
+   "title": "[데이콘] 월간 해커톤: HUMAN IN THE LOOP",
+   "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612020036",
+   "info": [
+    "📝 모집 | 기간 12.02~01.04"
+   ],
+   "found": "2026-12-23 16:15",
+   "deadline": "2027-01-04",
+   "last_date": "2027-01-04",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "deepxnpuphysicalaichallenge2027(makeitreal)",
+   "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+   "link": "https://linkareer.com/activity/372277",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.28 ~ 2027.01.08"
+   ],
+   "found": "2026-12-23 16:14",
+   "deadline": "2027-01-08",
+   "last_date": "2027-01-08",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "첫선—제1회ai창작·메이커등단전",
+   "title": "첫선 — 제1회 AI 창작·메이커 등단전",
+   "link": "https://linkareer.com/activity/371144",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.14 ~ 2027.01.31",
+    "👥 대상 | 제22회 생활문예대상 공모전"
+   ],
+   "found": "2026-12-23 16:14",
+   "deadline": "2027-01-31",
+   "last_date": "2027-01-31",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "[교육부]ai온이음dream챌린지-ai경진대회",
+   "title": "[교육부] AI 온이음 DREAM 챌린지 - AI 경진대회",
+   "link": "https://linkareer.com/activity/371007",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.24 ~ 2026.12.31"
+   ],
+   "found": "2026-12-23 16:14",
+   "deadline": "2026-12-31",
+   "last_date": "2026-12-31",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "2027제2회superbaixbdaivisionai해커톤",
+   "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
+   "link": "https://linkareer.com/activity/365130",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.16 ~ 2026.12.24"
+   ],
+   "found": "2026-12-23 16:13",
+   "deadline": "2026-12-24",
+   "last_date": "2026-12-24",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "[키움증권]제1회ai트레이딩에이전트해커톤참가자모집",
+   "title": "[키움증권] 제 1회 AI 트레이딩 에이전트 해커톤 참가자 모집",
+   "link": "https://linkareer.com/activity/371394",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.17 ~ 2027.01.22"
+   ],
+   "found": "2026-12-23 16:13",
+   "deadline": "2027-01-22",
+   "last_date": "2027-01-22",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "[참가자모집]cauai창업해커톤",
+   "title": "[참가자 모집] CAU AI 창업 해커톤",
+   "link": "https://linkareer.com/activity/372944",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.22 ~ 2027.01.03"
+   ],
+   "found": "2026-12-23 16:13",
+   "deadline": "2027-01-03",
+   "last_date": "2027-01-03",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "성균관대국비지원로봇및온디바이스ai개발부트캠프",
@@ -2665,7 +2821,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-23 12:05",
+ "updated": "2026-12-23 16:18",
  "sites": [
   {
    "name": "렛유인 공지",

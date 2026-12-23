@@ -17,13 +17,13 @@
     --bg: #f5f5f7; --surface: #ffffff; --ink: #1d1d1f; --ink2: #6e6e73; --ink3: #86868b;
     --line: rgba(0,0,0,.08); --fill: rgba(0,0,0,.05); --blue: #0071e3; --link: #0066cc;
     --green: #1d8a3f; --orange: #c2410c; --nav: rgba(245,245,247,.78);
-    --c-공정실습: #0071e3; --c-부트캠프: #bf4800; --c-AI교육: #8e44ec; --c-온라인: #1d8a3f;
+    --c-공정실습: #0071e3; --c-부트캠프: #bf4800; --c-AI교육: #8e44ec; --c-온라인: #1d8a3f; --c-공모전: #d30f45;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #000; --surface: #1c1c1e; --ink: #f5f5f7; --ink2: #a1a1a6; --ink3: #8e8e93;
             --line: rgba(255,255,255,.1); --fill: rgba(255,255,255,.08); --blue: #0a84ff; --link: #2997ff;
             --green: #30d158; --orange: #ff9f0a; --nav: rgba(22,22,23,.78);
-            --c-공정실습: #2997ff; --c-부트캠프: #ff9f0a; --c-AI교육: #bf5af2; --c-온라인: #30d158; }
+            --c-공정실습: #2997ff; --c-부트캠프: #ff9f0a; --c-AI교육: #bf5af2; --c-온라인: #30d158; --c-공모전: #ff375f; }
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html { -webkit-text-size-adjust: 100%; }
@@ -179,7 +179,7 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const today = new Date(); today.setHours(0, 0, 0, 0);
 let data = { items: [] }, tab = "open", site = "", q = "", cat = "";
-const CATS = [["", "전체"], ["공정실습", "공정실습"], ["부트캠프", "부트캠프"], ["AI교육", "AI 교육"], ["온라인", "온라인"]];
+const CATS = [["", "전체"], ["공정실습", "공정실습"], ["부트캠프", "부트캠프"], ["AI교육", "AI 교육"], ["온라인", "온라인"], ["공모전", "공모전"]];
 const catOf = (it) => it.category && it.category !== "auto" ? it.category : "공정실습";
 const LABEL = { "📝": "모집", "📅": "일정", "👥": "대상", "📍": "장소", "💰": "비용", "🔢": "인원" };
 

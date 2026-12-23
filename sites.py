@@ -2,7 +2,7 @@
 
 각 항목 설명
 - name      : 알림에 표시될 기관 이름
-- category  : 분류 (공정실습 / AI교육 / 부트캠프 / 온라인). 앱의 분류 탭과 알림 머리말에 쓰임
+- category  : 분류 (공정실습 / AI교육 / 부트캠프 / 온라인 / 공모전). 앱의 분류 탭과 알림 머리말에 쓰임
 - url       : 공지/모집 목록 페이지 주소
 - item      : 목록에서 '글 하나'를 가리키는 CSS 선택자 (기본값 "a")
 - title     : item 안에서 제목만 뽑을 선택자 (없으면 item 전체 글자)
@@ -10,6 +10,10 @@
 - row_detail: True 면 상세페이지 대신 목록의 그 줄(표의 행) 내용을 그대로 상세정보로 사용
 - relevant  : 이 정규식에 맞는 제목만 알림 (없으면 DEFAULT_RELEVANT 사용)
 - wait_for  : 페이지가 자바스크립트로 그려질 때 기다릴 선택자
+- static    : True 면 브라우저 대신 HTML 만 받아서 읽음 (빠름)
+- snapshot  : True 면 화면을 다 그린 뒤 스크립트를 뺀 사본으로 읽음
+- pages     : 목록 2쪽, 3쪽… 주소 리스트 (글이 많은 사이트용)
+- contest_only: True 면 제목에 공모전·경진대회 같은 말이 있는 글만 (정부부처 공지처럼 다른 글이 섞인 게시판)
 - deadline_regex: 모집 마감일을 자동으로 못 찾는 사이트용. 첫 번째 괄호 그룹이 마감 날짜
 
 새 사이트를 추가하려면 아래 리스트에 dict 하나만 더 넣으면 됩니다.
@@ -43,7 +47,24 @@ STATUS_MARKS = (
 # 교육 전문 기관은 거의 모든 글이 관련 있으므로 조건을 넓게
 TRAINING_RELEVANT = r".{6,}"
 
-CATEGORIES = ["공정실습", "부트캠프", "AI교육", "온라인"]
+CATEGORIES = ["공정실습", "부트캠프", "AI교육", "온라인", "공모전"]
+
+# ---- 공모전: 과학·AI·데이터·반도체 관련만 ----
+# 어느 사이트든 제목에 이 말이 있으면 공모전으로 분류
+CONTEST_WORDS = r"공모전|경진\s*대회|경연\s*대회|해커톤|hackathon|챌린지|challenge|콘테스트|설계\s*대전|아이디어\s*공모"
+CONTEST_TOPIC = (
+    r"반도체|NPU|SoC|팹리스|나노|소재|회로|전자|임베디드|로봇|로보틱스|robot|디스플레이|배터리|이차\s*전지|"
+    r"(?<![A-Za-z])AI(?![a-z])|인공지능|머신\s*러닝|딥\s*러닝|LLM|에이전트|알고리즘|데이터|(?<![A-Za-z])SW(?![A-Za-z])|소프트웨어|ICT|IoT|양자|"
+    r"과학|공학|기술|R&D|이공계|발명|특허|에너지|스마트\s*(그리드|팩토리|제조)|제조|모빌리티|자율\s*주행|우주|항공|바이오|해커톤|hackathon"
+)
+CONTEST_EXCLUDE = (
+    r"영상|숏폼|쇼츠|UCC|포스터|웹툰|만화|캐릭터|디자인|이미지|필름|영화|사진|그림|미술|음악|음원|노래|작곡|콩쿠르|"
+    r"수기|글짓기|글쓰기|독후감|문학|스토리|에세이|슬로건|네이밍|명칭|문구|표어|게임|e-?스포츠|댄스|맛|요리|레시피|패션|뷰티|"
+    r"마케팅|광고|홍보|콘텐츠|어워[즈드]|관광|부동산|보험|모의\s*재판|"
+    r"초등|중학|고등학|중[·・]고|청소년|어린이|올림피아드|"
+    r"결과|발표|수상|시상|선정|심사|성료|개최\s*소식|과제|지원\s*사업|참여\s*기업|이용\s*신청|평가\s*위원|입찰|용역|"
+    r"교육생|훈련생|(제작|양성)\s*과정|기초\s*교육|캠퍼스|부트캠프|영재|박람회|페스티벌|music|video|동아리|서포터즈|마감(?!\s*임박)|종료"
+)
 
 # AI 교육은 반도체 직무에 도움되는 것만: 제목에 AI 관련 말이 있으면 SEMI_JOB 말도 있어야 통과
 # (DBA·창업·보안·마케팅용 AI 같은 일반 AI 강의는 걸러짐). 사이트에 "ai_ok": True 를 주면 예외
@@ -435,5 +456,132 @@ SITES = [
         "title": "[data-sentry-element='EduCardTitle']",
         "relevant": "반도체|공정|소자|회로|설계|SoC|웨이퍼|패키징|수율|불량|Spotfire|스팟파이어",
         "cohort": True,   # 같은 강의가 기수마다 같은 제목으로 다시 열림 → 모집마감이 바뀌면 새 글로 알림
+    },
+    # ---------------- 공모전 (과학·AI·데이터·반도체) ----------------
+    # 같은 공모전이 여러 곳에 올라오면 먼저 나온 것만 알림 → 주최/정부 쪽을 앞에 둔다
+    {
+        "name": "소통24 공모전(정부부처 통합)",
+        "category": "공모전",
+        "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
+        "item": "li.thm_card",
+        "title": ".ac_title",
+        "snapshot": True,
+        "row_detail": True,
+        "deadline_regex": r"(20\d\d-\d\d-\d\d\s*~\s*20\d\d-\d\d-\d\d)",
+    },
+    {
+        "name": "과학기술정보통신부 사업공고",
+        "category": "공모전",
+        "contest_only": True,
+        "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
+        "item": "a[href*='view.do'][onclick*='fn_detail']",
+        "title": "p.title",
+    },
+    {
+        "name": "산업통상부 공지",
+        "category": "공모전",
+        "contest_only": True,
+        "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
+        "item": ".board-link a",
+    },
+    {
+        "name": "공공데이터포털 공지(행정안전부)",
+        "category": "공모전",
+        "contest_only": True,
+        "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
+        "item": "td a.title",
+    },
+    {
+        "name": "NIA 한국지능정보사회진흥원 공지",
+        "category": "공모전",
+        "contest_only": True,
+        "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/List.do?cbIdx=99835",
+        "item": "a[onclick*='doBbsFView']",
+        "title": ".subject",
+    },
+    {
+        "name": "링커리어 공모전",
+        "category": "공모전",
+        "url": "https://linkareer.com/list/contest",
+        "pages": [f"https://linkareer.com/list/contest?page={n}" for n in range(2, 9)],
+        "static": True,
+        "item": "div.card-content",
+        "title": ".activity-title",
+    },
+    {
+        "name": "링커리어 검색(반도체 공모전)",
+        "category": "공모전",
+        "contest_only": True,
+        "url": "https://linkareer.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%B5%EB%AA%A8%EC%A0%84&tab=activity",
+        "item": "a[href^='/activity/']",
+    },
+    {
+        "name": "위비티 공모전(과학·공학)",
+        "category": "공모전",
+        "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22",
+        "item": "ul.list > li:has(.tit a)",
+        "title": ".tit a",
+    },
+    {
+        "name": "위비티 공모전(SW·IT)",
+        "category": "공모전",
+        "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21",
+        "pages": ["https://www.wevity.com/?c=find&s=1&gub=1&cidx=20"],
+        "item": "ul.list > li:has(.tit a)",
+        "title": ".tit a",
+    },
+    {
+        "name": "콘테스트코리아(학문·과학·IT)",
+        "category": "공모전",
+        "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001",
+        "pages": ["https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001&page=2"],
+        "item": "div.list_style_2 li:has(> .title)",
+        "title": ".title .txt",
+        "row_detail": True,
+        "deadline_regex": r"접수\s*(\d+\.\d+\s*~\s*\d+\.\d+)",
+    },
+    {
+        "name": "캠퍼스픽 공모전",
+        "category": "공모전",
+        "url": "https://www.campuspick.com/contest",
+        "item": "a[href*='/contest/view']:has(> h3)",
+        "title": "h3",
+        "deadline_regex": r"접수\s*기간\s*(?:D[-+]?\w*\s*)?(\d+월[^\n]*)",
+    },
+    {
+        "name": "씽유 공모전",
+        "category": "공모전",
+        "url": "https://thinkyou.co.kr/contest/?page=1&pagesize=45",
+        "pages": ["https://thinkyou.co.kr/contest/?page=2&pagesize=45", "https://thinkyou.co.kr/contest/?page=3&pagesize=45"],
+        "item": "div.title:has(a[href*='/contest/'])",
+        "title": "h3",
+    },
+    {
+        "name": "올콘 공모전",
+        "category": "공모전",
+        "url": "https://www.all-con.co.kr/list/contest/1",
+        "pages": [f"https://www.all-con.co.kr/list/contest/1?page={n}&sortname=cl_order&sortorder=asc" for n in range(2, 6)],
+        "item": "tr:has(td.title)",
+        "title": "td.title a",
+        "row_detail": True,
+        "deadline_regex": r"(\d\d\.\d\d\.\d\d\s*~\s*\d\d\.\d\d\.\d\d)",
+    },
+    {
+        "name": "인공지능팩토리 경진대회",
+        "category": "공모전",
+        "url": "https://aifactory.space/competition",
+        "item": "li > a[href*='/competitions/']:has(span.text-gray-500)",
+        "title": "p.text-lg",
+        # 목록의 날짜는 접수마감이 아니라 대회 기간이라 쓰지 않고, 상세페이지의 신청/접수 기간만 본다
+        "deadline_regex": r"(?:접수|신청|참가)\s*기간[^0-9\n]{0,10}(20\d\d[^\n]{5,60})",
+        "wait_for": "li > a[href*='/competitions/']",
+    },
+    {
+        "name": "데이콘 경진대회",
+        "category": "공모전",
+        "url": "https://dacon.io/competitions",
+        "item": "a.clearfix[href*='/competition']",
+        "title": "p.name",
+        "wait_for": "a.clearfix p.name",
     },
 ]
