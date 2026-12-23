@@ -3,6 +3,107 @@
   {
    "site": "링커리어 공모전",
    "category": "공모전",
+   "key": "[또봉이통닭]ai굿즈인스타그램공모전",
+   "title": "[또봉이통닭] AI 굿즈 인스타그램 공모전",
+   "link": "https://linkareer.com/activity/373223",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.21 ~ 2026.12.27",
+    "👥 대상 | 대상 제한 없음"
+   ],
+   "found": "2026-12-23 21:02",
+   "deadline": "2026-12-27",
+   "last_date": "2026-12-27",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[판교]자율주행,ai로봇&온디바이스ai부트캠프국비지원",
+   "title": "[판교] 자율주행, AI로봇 & 온디바이스 AI 부트캠프 국비지원",
+   "link": "https://linkareer.com/activity/373268",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.01 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-23 21:00",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "판교)비전공자온디바이스ai전액국비지원부트캠프",
+   "title": "판교) 비전공자 온디바이스 AI 전액 국비지원 부트캠프",
+   "link": "https://linkareer.com/activity/373211",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.23 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-23 21:00",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "cmoslidar회로설계:광자입력부터거리연산까지",
+   "title": "CMOS LiDAR 회로설계: 광자 입력부터 거리 연산까지",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-25 ~ 2027-01-26 2026-12-21 ~ 2027-01-21"
+   ],
+   "found": "2026-12-23 21:00",
+   "deadline": "2027-01-21",
+   "last_date": "2027-01-26",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "무선송수신기용아날로그집적회로",
+   "title": "무선 송수신기용 아날로그 집적회로",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-18 ~ 2027-01-19 2026-12-21 ~ 2027-01-14"
+   ],
+   "found": "2026-12-23 21:00",
+   "deadline": "2027-01-14",
+   "last_date": "2027-01-19",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 신규강좌(반도체·AI)",
+   "category": "온라인",
+   "key": "공정사회로가는계약법",
+   "title": "공정사회로 가는 계약법",
+   "link": "https://www.kmooc.kr/view/course/detail/21748",
+   "info": [
+    "📅 D-1 2026.12.23 ~ 2027.01.21"
+   ],
+   "found": "2026-12-23 21:00",
+   "deadline": null,
+   "last_date": "2027-01-21",
+   "closed": false
+  },
+  {
+   "site": "K-MOOC 신규강좌(반도체·AI)",
+   "category": "온라인",
+   "key": "데이터로세상읽기withtableau",
+   "title": "데이터로 세상 읽기 with Tableau",
+   "link": "https://www.kmooc.kr/view/course/detail/21445",
+   "info": [
+    "📅 2026.12.22 ~ 2027.08.01"
+   ],
+   "found": "2026-12-23 21:00",
+   "deadline": null,
+   "last_date": "2027-08-01",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
    "key": "aico-scientistchallengekorea2027(ai연구동료경진대회)",
    "title": "AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
    "link": "https://linkareer.com/activity/371415",
@@ -2800,7 +2901,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-23 16:38",
+ "updated": "2026-12-23 21:03",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -3065,6 +3166,96 @@
    "url": "https://comento.kr/kdigital",
    "ok": true,
    "category": "온라인"
+  },
+  {
+   "name": "소통24 공모전(정부부처 통합)",
+   "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "과학기술정보통신부 사업공고",
+   "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "산업통상부 공지",
+   "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "공공데이터포털 공지(행정안전부)",
+   "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "NIA 한국지능정보사회진흥원 공지",
+   "url": "https://www.nia.or.kr/site/nia_kor/ex/bbs/List.do?cbIdx=99835",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "링커리어 공모전",
+   "url": "https://linkareer.com/list/contest",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "링커리어 검색(반도체 공모전)",
+   "url": "https://linkareer.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B3%B5%EB%AA%A8%EC%A0%84&tab=activity",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "위비티 공모전(과학·공학)",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "위비티 공모전(SW·IT)",
+   "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "콘테스트코리아(학문·과학·IT)",
+   "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "캠퍼스픽 공모전",
+   "url": "https://www.campuspick.com/contest",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "씽유 공모전",
+   "url": "https://thinkyou.co.kr/contest/?page=1&pagesize=45",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "올콘 공모전",
+   "url": "https://www.all-con.co.kr/list/contest/1",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "인공지능팩토리 경진대회",
+   "url": "https://aifactory.space/competition",
+   "ok": true,
+   "category": "공모전"
+  },
+  {
+   "name": "데이콘 경진대회",
+   "url": "https://dacon.io/competitions",
+   "ok": true,
+   "category": "공모전"
   }
  ]
 }
