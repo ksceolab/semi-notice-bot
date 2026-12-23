@@ -1,6 +1,61 @@
 {
  "items": [
   {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "성균관대국비지원로봇및온디바이스ai개발부트캠프",
+   "title": "성균관대 국비지원 로봇 및 온디바이스 AI 개발 부트캠프",
+   "link": "https://linkareer.com/activity/373086",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.23 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-23 12:04",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "[siemens-tessent]실습중심메모리테스트구현및검증프로세스",
+   "title": "[Siemens-Tessent] 실습 중심 메모리 테스트 구현 및 검증 프로세스",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-02-01 ~ 2027-02-02 2027-01-04 ~ 2027-01-27"
+   ],
+   "found": "2026-12-23 12:04",
+   "deadline": "2027-01-27",
+   "last_date": "2027-02-02",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "vivado기반의fpga설계실습",
+   "title": "Vivado 기반의 FPGA 설계 실습",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-13 ~ 2027-01-14 2026-12-23 ~ 2027-01-10"
+   ],
+   "found": "2026-12-23 12:04",
+   "deadline": "2027-01-10",
+   "last_date": "2027-01-14",
+   "closed": false
+  },
+  {
+   "site": "IDEC 동영상강좌(VOD)",
+   "category": "온라인",
+   "key": "highspeedwirelinetransceiverarchit..",
+   "title": "high speed wireline transceiver archit..",
+   "link": "https://www.idec.or.kr/vod/apply/list/",
+   "info": [],
+   "found": "2026-12-23 12:04",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
    "site": "캠퍼스픽 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "[성균관대]온디바이스ai임베디드ai전액무료부트캠프",
@@ -2610,7 +2665,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-23 04:53",
+ "updated": "2026-12-23 12:05",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -2639,13 +2694,13 @@
   {
    "name": "SEMI 코리아 교육(공정실습 등)",
    "url": "https://semikrprogram.com/",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
    "name": "SPTA 반도체공정기술교육원",
    "url": "https://www.sptakorea.com/",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -2735,7 +2790,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "부트캠프"
   },
   {
@@ -2831,19 +2886,19 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
