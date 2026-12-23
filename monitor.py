@@ -332,6 +332,32 @@ def same_contest(a: str, b: str) -> bool:
     return x == y or (len(short) >= 10 and short in long) or SequenceMatcher(None, x, y).ratio() >= 0.88
 
 
+TARGET_LABEL = re.compile(r"^\W*(?:\d+[.)]\s*)?((참여|응모|참가|지원|신청|모집|공모)\s*(대상|자격)|대상(?=\s*[.:：]|$))\W*(.*)$")
+STUDENT_OK = re.compile(r"대학|누구나|제한\s*없|국민|일반인?|성인|만\s*1[89]\s*세|휴학|재학\s*중|학\s*[,·]?\s*석\s*[,·]?\s*박사")
+STUDENT_NO = re.compile(r"초등|중학|고등|중[·・,/]\s*고|청소년|어린이|유치원|직장인|재직자|기업|교사|교원")
+
+
+def student_target(text: str) -> tuple[bool | None, str]:
+    """공모전 본문의 '참가 대상' 을 읽어 (대학생 참가 가능 여부, 대상 문구). 못 찾으면 (None, '')."""
+    lines = [norm(l) for l in text.splitlines() if l.strip()]
+    for i, l in enumerate(lines):
+        m = TARGET_LABEL.match(l)
+        if not m or "|" in l:
+            continue
+        # 라벨 옆에 값이 없으면 바로 아래 두 줄까지 본다
+        for cand in [m.group(4).strip()] if m.group(4).strip() else lines[i + 1:i + 3]:
+            if STUDENT_OK.search(cand):
+                return True, cand[:100]
+            if STUDENT_NO.search(cand):
+                return False, cand[:100]
+    # 올콘처럼 목록에 '대학생' '제한없음' 꼬리표만 있는 경우 (짧은 글에서만)
+    if len(text) < 400:
+        tags = re.findall(r"대학생|제한없음|일반인|초등학생|중학생|고등학생|청소년|어린이|직장인", text)
+        if tags:
+            return any(STUDENT_OK.search(t) for t in tags), ", ".join(dict.fromkeys(tags))
+    return None, ""
+
+
 def contest_ok(title: str) -> bool:
     return bool(re.search(CONTEST_TOPIC, title, re.I)) and not re.search(CONTEST_EXCLUDE, title, re.I)
 
@@ -505,6 +531,18 @@ async def run(args) -> None:
                 dup = next((a for a in arc["items"] if a.get("category") == "공모전"
                             and (a["site"], a["key"]) != (name, k) and same_contest(a["title"], it["title"])),
                            None) if contest else None
+                if contest:   # 대학생이 참가할 수 있는 공모전만
+                    skip = state.setdefault("contest_skip", [])
+                    if any(same_contest(x, it["title"]) for x in skip):
+                        continue   # 다른 사이트에서 이미 '대학생 불가' 로 확인됨
+                    ok, target = student_target(text)
+                    if ok is False:
+                        print(f"   대학생 대상 아님: {it['title'][:40]} ({target[:40]})")
+                        skip.append(it["title"])
+                        del skip[:-300]
+                        continue
+                    info = [l for l in info if not l.startswith("👥")]
+                    info.append("👥 대상 | " + (target or "원문에서 확인 필요"))
                 baseline_only = first_time and not args.notify_existing
                 if (name, k) not in arc_keys:
                     now = datetime.now(KST)
