@@ -1,6 +1,96 @@
 {
  "items": [
   {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "공모전",
+   "key": "[국비지원]『디지털컨버전스』데이터융합자바(java)&스프링(spring)대학생대외활동공모전채용사이트링커리어https://linkareer.com/",
+   "title": "[국비지원]『디지털컨버전스』데이터 융합 자바(JAVA) & 스프링(spring) 대학생 대외활동 공모전 채용 사이트 링커리어 https://linkareer.com/",
+   "link": "https://linkareer.com/activity/373559",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.24 ~ 상시모집",
+    "🔢 인원 | 모집인원 00명",
+    "👥 대상 | 원문에서 확인 필요"
+   ],
+   "found": "2026-12-24 21:06",
+   "deadline": "2026-12-24",
+   "last_date": "2026-12-24",
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[멋쟁이사자처럼]피지컬ai로봇sw개발자부트캠프1기",
+   "title": "[멋쟁이사자처럼] 피지컬 AI 로봇 SW 개발자 부트캠프 1기",
+   "link": "https://www.all-con.co.kr/view/contest/546502?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.28~27.01.26"
+   ],
+   "found": "2026-12-24 21:06",
+   "deadline": null,
+   "last_date": "2027-01-26",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "공정실습",
+   "key": "[한국ai반도체팹리스산업협회/rtl설계·uvm검증]ai시스템반도체설계(3기)(전액국비취업연계교육/반도체엔지니어과정/월최대100만원수당/kdtai캠퍼스)",
+   "title": "[한국AI반도체팹리스산업협회/RTL설계·UVM검증] AI 시스템반도체 설계 (3기) (전액국비 취업연계 교육/반도체 엔지니어 과정/월 최대 100만원 수당/KDT AI캠퍼스)",
+   "link": "https://linkareer.com/activity/334036",
+   "info": [
+    "📝 모집 | 접수기간 2026.11.16 ~ 2027.01.04",
+    "👥 대상 | [인천폴리텍] (초)대졸 대상 국비 무료 하이테크과정 모집 (~12/31)",
+    "🔢 인원 | 모집인원 40명"
+   ],
+   "found": "2026-12-24 21:05",
+   "deadline": "2027-01-04",
+   "last_date": "2027-12-31",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "판교)성균관대ai온디바이스전액국비부트캠프",
+   "title": "판교) 성균관대 AI온디바이스 전액국비 부트캠프",
+   "link": "https://linkareer.com/activity/373610",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.24 ~ 2026.12.28",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-24 21:05",
+   "deadline": "2026-12-28",
+   "last_date": "2026-12-28",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "기계·로봇ai개발자취업양성과정성균관대학국비지원교육",
+   "title": "기계·로봇 AI 개발자 취업 양성과정 성균관대학 국비지원교육",
+   "link": "https://linkareer.com/activity/373605",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.24 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-24 21:05",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[한국ai반도체팹리스산업협회][ai캠퍼스]ai시스템반도체설계(3기)(판교/평균취업률86.9%,지인추천최다과정)",
+   "title": "[한국AI반도체팹리스산업협회] [AI캠퍼스] AI 시스템반도체 설계(3기) (판교/평균취업률 86.9%, 지인추천 최다과정)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2027.01.05~2027.08.02(7개월, 980시간)"
+   ],
+   "found": "2026-12-24 21:04",
+   "deadline": null,
+   "last_date": "2027-08-02",
+   "closed": false
+  },
+  {
    "site": "링커리어 공모전",
    "category": "공모전",
    "key": "nextproduct:피지컬ai메이커톤",
@@ -56,7 +146,7 @@
    "found": "2026-12-24 12:03",
    "deadline": "2026-12-25",
    "last_date": "2027-01-22",
-   "closed": false
+   "closed": true
   },
   {
    "site": "링커리어 교육(AI·반도체)",
@@ -2989,7 +3079,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-24 12:06",
+ "updated": "2026-12-24 21:09",
  "sites": [
   {
    "name": "렛유인 공지",
