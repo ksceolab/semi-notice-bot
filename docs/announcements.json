@@ -1,6 +1,79 @@
 {
  "items": [
   {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "nextproduct:피지컬ai메이커톤",
+   "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
+   "link": "https://linkareer.com/activity/373390",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.22 ~ 2027.01.10",
+    "👥 대상 | 대학생"
+   ],
+   "found": "2026-12-24 12:05",
+   "deadline": "2027-01-10",
+   "last_date": "2027-01-10",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "flashadc이론및실습",
+   "title": "Flash ADC 이론 및 실습",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-02-01 ~ 2027-02-02 2026-12-30 ~ 2027-01-26"
+   ],
+   "found": "2026-12-24 12:03",
+   "deadline": "2027-01-26",
+   "last_date": "2027-02-02",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
+   "category": "온라인",
+   "key": "tisaradc설계실습",
+   "title": "TI SAR ADC 설계 실습",
+   "link": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-02-03 ~ 2027-02-05 2027-01-04 ~ 2027-01-29"
+   ],
+   "found": "2026-12-24 12:03",
+   "deadline": "2027-01-29",
+   "last_date": "2027-02-05",
+   "closed": false
+  },
+  {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "반도체pkg공정엔지니어양성과정",
+   "title": "반도체 PKG 공정 엔지니어 양성과정",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.12.24 ~ 2026.12.25",
+    "📅 교육 | 교육기간2027.01.18 ~ 2027.01.22"
+   ],
+   "found": "2026-12-24 12:03",
+   "deadline": "2026-12-25",
+   "last_date": "2027-01-22",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "성균관대학교기계·로봇ai개발자취업국비지원과정",
+   "title": "성균관대학교 기계·로봇 AI 개발자 취업 국비지원 과정",
+   "link": "https://linkareer.com/activity/373407",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.24 ~ 2026.12.30",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-24 12:02",
+   "deadline": "2026-12-30",
+   "last_date": "2026-12-30",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "부트캠프",
    "key": "성균관대학교기계·로봇분야인공지능개발자취업부트캠프",
@@ -2916,7 +2989,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-24 04:31",
+ "updated": "2026-12-24 12:06",
  "sites": [
   {
    "name": "렛유인 공지",
