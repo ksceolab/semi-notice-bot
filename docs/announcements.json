@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "면접왕이형과함께하는반도체xai8일단기집중과정참여자모집",
+   "title": "면접왕이형과 함께하는 반도체 X AI 8일 단기 집중과정 참여자 모집",
+   "link": "https://www.campuspick.com/education/view?id=37416",
+   "info": [
+    "💰 비용 | - 교육비 전액 무료 - 최대 110만 원 지원 (수료 80만 + 취업축하금 최대 30만, 기준 충족 시)"
+   ],
+   "found": "2026-12-26 04:12",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "AI교육",
    "key": "성균관대온디바이스ai교육,로봇인식·판단·제어기술습득",
@@ -3094,12 +3108,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-25 21:06",
+ "updated": "2026-12-26 04:14",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -3111,7 +3125,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -3279,7 +3293,7 @@
   {
    "name": "성균관대 반도체특성화대학 공지",
    "url": "https://ase.skku.edu/ase/notice.do",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -3297,7 +3311,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": false,
+   "ok": true,
    "category": "auto"
   },
   {
@@ -3363,25 +3377,25 @@
   {
    "name": "소통24 공모전(정부부처 통합)",
    "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "산업통상부 공지",
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "공공데이터포털 공지(행정안전부)",
    "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
@@ -3417,7 +3431,7 @@
   {
    "name": "콘테스트코리아(학문·과학·IT)",
    "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
@@ -3429,7 +3443,7 @@
   {
    "name": "씽유 공모전",
    "url": "https://thinkyou.co.kr/contest/?page=1&pagesize=45",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
