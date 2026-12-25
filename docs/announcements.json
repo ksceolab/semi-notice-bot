@@ -3094,12 +3094,12 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-25 11:58",
+ "updated": "2026-12-25 21:06",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -3111,7 +3111,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -3297,7 +3297,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": true,
+   "ok": false,
    "category": "auto"
   },
   {
@@ -3363,25 +3363,25 @@
   {
    "name": "소통24 공모전(정부부처 통합)",
    "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "산업통상부 공지",
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "공공데이터포털 공지(행정안전부)",
    "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
@@ -3417,7 +3417,7 @@
   {
    "name": "콘테스트코리아(학문·과학·IT)",
    "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
@@ -3429,7 +3429,7 @@
   {
    "name": "씽유 공모전",
    "url": "https://thinkyou.co.kr/contest/?page=1&pagesize=45",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
