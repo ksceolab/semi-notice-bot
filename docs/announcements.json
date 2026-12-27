@@ -1,6 +1,22 @@
 {
  "items": [
   {
+   "site": "씽유 공모전",
+   "category": "공모전",
+   "key": "제1회ai문해력경진대회",
+   "title": "제1회 AI 문해력 경진대회",
+   "link": "https://thinkyou.co.kr/contest/68731/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+   "info": [
+    "📝 모집 | 접수기간 2027-01-04 ~ 2027-01-31",
+    "💰 비용 | 참가비: 없음 접수방법",
+    "👥 대상 | 만 18세 이상 누구나 (학력·전공 제한 없음)"
+   ],
+   "found": "2026-12-27 20:37",
+   "deadline": "2027-01-31",
+   "last_date": "2027-01-31",
+   "closed": false
+  },
+  {
    "site": "링커리어 교육(AI·반도체)",
    "category": "AI교육",
    "key": "임베디드&온디바이스ai불량검수프로젝트전액국비지원교육",
@@ -3123,7 +3139,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-27 11:15",
+ "updated": "2026-12-27 20:38",
  "sites": [
   {
    "name": "렛유인 공지",
