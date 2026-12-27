@@ -3123,7 +3123,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-27 03:00",
+ "updated": "2026-12-27 11:15",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -3254,13 +3254,13 @@
   {
    "name": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
    "url": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
-   "ok": true,
+   "ok": false,
    "category": "부트캠프"
   },
   {
    "name": "대한상의 경기인력개발원 취업연계과정",
    "url": "https://kg.korchamhrd.net/education/professionalSkillEduList.do?rootMenuId=3416&menuId=3422&mojip_cd=111001",
-   "ok": true,
+   "ok": false,
    "category": "부트캠프"
   },
   {
