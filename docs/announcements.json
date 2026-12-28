@@ -1,6 +1,123 @@
 {
  "items": [
   {
+   "site": "올콘 공모전",
+   "category": "공모전",
+   "key": "ai로여는새로운건축의상상",
+   "title": "AI로 여는 새로운 건축의 상상",
+   "link": "https://www.all-con.co.kr/view/contest/546507?page=1&sortname=cl_order&sortorder=asc&t=1&ct=&sc=&tg=",
+   "info": [
+    "📝 모집 | 기간 26.12.01~26.12.31",
+    "📅 기간: 26.12.01~26.12.31",
+    "👥 대상 | 대학생"
+   ],
+   "found": "2026-12-28 22:58",
+   "deadline": "2026-12-31",
+   "last_date": "2026-12-31",
+   "closed": false
+  },
+  {
+   "site": "링커리어 공모전",
+   "category": "공모전",
+   "key": "[모집]2026aixsolution로컬창업ir경진대회참가팀모집",
+   "title": "[모집] 2026 AI X Solution 로컬창업 IR경진대회 참가팀 모집",
+   "link": "https://linkareer.com/activity/373954",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.28 ~ 2027.01.04",
+    "👥 대상 | 대상 제한 없음"
+   ],
+   "found": "2026-12-28 22:57",
+   "deadline": "2027-01-04",
+   "last_date": "2027-01-04",
+   "closed": false
+  },
+  {
+   "site": "IDEC 동영상강좌(VOD)",
+   "category": "온라인",
+   "key": "(세미나)복잡한불확실성을고려한에너..",
+   "title": "(세미나)복잡한 불확실성을 고려한 에너..",
+   "link": "https://www.idec.or.kr/vod/apply/list/",
+   "info": [],
+   "found": "2026-12-28 22:55",
+   "deadline": null,
+   "last_date": null,
+   "closed": false
+  },
+  {
+   "site": "KSIA 반도체인프라 예비취업자 교육",
+   "category": "공정실습",
+   "key": "예비취업자대상반도체단위공정및장비요소기술교육_1.반도체공학",
+   "title": "예비취업자 대상 반도체 단위공정 및 장비 요소 기술교육 _1.반도체공학",
+   "link": "https://infra.ksia.or.kr/user/Wo/WoUser0101.do?SCH_PRM_GB=002&TAB_ID=1&CURRENT_MENU_CODE=MENU0040&TOP_MENU_CODE=MENU0040",
+   "info": [
+    "📝 모집 | 모집기간2026.12.01 ~ 2026.12.25",
+    "📅 교육 | 교육기간2027.01.04 ~ 2027.01.08",
+    "👥 대상 | 예비취업자 대상 반도체 단위공정 및 장비 요소 기술교육 _1.반도체공학"
+   ],
+   "found": "2026-12-28 22:55",
+   "deadline": "2026-12-25",
+   "last_date": "2027-01-08",
+   "closed": true
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[선착순10명]nvidia피지컬ai로봇개발자취업캠프3기모집｜nvidiajetsonorinnx·ros2physicalairobot",
+   "title": "[선착순 10명] NVIDIA 피지컬AI 로봇 개발자 취업캠프 3기 모집｜NVIDIA Jetson Orin NX·ROS2 Physical AI Robot",
+   "link": "https://linkareer.com/activity/300014",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.21 ~ 2027.01.18",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-28 22:54",
+   "deadline": "2027-01-18",
+   "last_date": "2027-01-18",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "성균관대국비지원온디바이스ai·로봇개발자취업부트캠프",
+   "title": "성균관대 국비지원 온디바이스 AI·로봇 개발자 취업 부트캠프",
+   "link": "https://linkareer.com/activity/374022",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.28 ~ 2027.01.04",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-28 22:54",
+   "deadline": "2027-01-04",
+   "last_date": "2027-01-04",
+   "closed": false
+  },
+  {
+   "site": "올콘 교육(AI·반도체)",
+   "category": "공정실습",
+   "key": "[대한상공회의소경기도팹리스아카데미]ai시스템반도체설계(3기)1월개강채용연계과정…",
+   "title": "[대한상공회의소 경기도팹리스아카데미] AI 시스템반도체 설계(3기) 1월 개강 채용연계과정…",
+   "link": "https://www.all-con.co.kr/view/contest/545963?page=1&sortname=cl_order&sortorder=asc&t=6&ct=&sc=&tg=",
+   "info": [
+    "📅 기간: 26.12.08~27.01.04"
+   ],
+   "found": "2026-12-28 22:54",
+   "deadline": null,
+   "last_date": "2027-01-04",
+   "closed": false
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "고속디지털신호무결성(signalintegrity)의기초와응용",
+   "title": "고속 디지털 신호 무결성(Signal Integrity)의 기초와 응용",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-25 ~ 2027-01-27 2026-12-24 ~ 2027-01-18"
+   ],
+   "found": "2026-12-28 22:54",
+   "deadline": "2027-01-18",
+   "last_date": "2027-01-27",
+   "closed": false
+  },
+  {
    "site": "씽유 공모전",
    "category": "공모전",
    "key": "[국립경국대학교]2027ai활용융합인문연구캠프참가자모집",
@@ -3185,7 +3302,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-28 11:42",
+ "updated": "2026-12-28 22:58",
  "sites": [
   {
    "name": "렛유인 공지",
