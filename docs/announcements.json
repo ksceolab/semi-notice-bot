@@ -3,6 +3,52 @@
   {
    "site": "씽유 공모전",
    "category": "공모전",
+   "key": "[국립경국대학교]2027ai활용융합인문연구캠프참가자모집",
+   "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+   "link": "https://thinkyou.co.kr/contest/68735/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
+   "info": [
+    "📝 모집 | 접수기간 2026-12-28 ~ 2026-12-31",
+    "📍 장소 | 운영장소: 국립경국대학교, 안동그랜드호텔 및 안동 지역 일대",
+    "🔢 인원 | 모집인원: 50~60명 개인 또는 팀 단위 신청 가능",
+    "👥 대상 | 대구·경북 소재 대학 학부생 및 대학원생"
+   ],
+   "found": "2026-12-28 11:42",
+   "deadline": "2026-12-31",
+   "last_date": "2026-12-31",
+   "closed": false
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "AI교육",
+   "key": "(전액무료)성균관대컴퓨터비전·로봇ai개발자취업준비과정",
+   "title": "(전액무료)성균관대 컴퓨터비전·로봇 AI 개발자 취업 준비 과정",
+   "link": "https://linkareer.com/activity/373803",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.28 ~ 2027.05.20",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-28 11:38",
+   "deadline": "2027-05-20",
+   "last_date": "2027-05-20",
+   "closed": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
+   "key": "[펌웨어개발엔지니어]온디바이스aisw개발(3기)본과정최근취업률96.6%",
+   "title": "[펌웨어 개발 엔지니어] 온디바이스 AI SW개발(3기) 본 과정 최근 취업률 96.6%",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2027.02.17~2027.09.13(7개월, 980시간)"
+   ],
+   "found": "2026-12-28 11:37",
+   "deadline": null,
+   "last_date": "2027-09-13",
+   "closed": false
+  },
+  {
+   "site": "씽유 공모전",
+   "category": "공모전",
    "key": "제1회ai문해력경진대회",
    "title": "제1회 AI 문해력 경진대회",
    "link": "https://thinkyou.co.kr/contest/68731/?page=1&pagesize=45&serstatus=&serdivision=&serfield=&sertarget=&serprizeMoney=&seritem=0&searchstr=",
@@ -3139,7 +3185,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-28 03:25",
+ "updated": "2026-12-28 11:42",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -3270,13 +3316,13 @@
   {
    "name": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
    "url": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
-   "ok": false,
+   "ok": true,
    "category": "부트캠프"
   },
   {
    "name": "대한상의 경기인력개발원 취업연계과정",
    "url": "https://kg.korchamhrd.net/education/professionalSkillEduList.do?rootMenuId=3416&menuId=3422&mojip_cd=111001",
-   "ok": false,
+   "ok": true,
    "category": "부트캠프"
   },
   {
