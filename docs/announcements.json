@@ -1,6 +1,49 @@
 {
  "items": [
   {
+   "site": "렛유인 국비교육(내일도)",
+   "category": "공정실습",
+   "key": "[반도체후공정입문:밸류체인및advancedpkg기술이해]권장커리큘럼",
+   "title": "[반도체 후공정 입문 : 밸류체인 및 Advanced PKG 기술 이해] 권장 커리큘럼",
+   "link": "https://naeildo-letuinedu.com/Board/NtcView?no=45",
+   "info": [
+    "📅 [공지] 통합회원 서비스 도입에 따른 개인정보처리방침 개정 안내 (2027.01.12 시행) 2026.12.01",
+    "📅 [반도체 후공정 입문 : 밸류체인 및 Advanced PKG 기술 이해] 권장 커리큘럼 2026.12.29",
+    "📅 [의약품 GMP 제조공정 실무 : 제조공정 및 데이터처리] 권장 커리큘럼 2026.12.29"
+   ],
+   "found": "2026-12-29 22:15",
+   "deadline": null,
+   "last_date": "2027-01-12",
+   "card": true,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "후공정"
+   ]
+  },
+  {
+   "site": "렛유인 국비교육(내일도)",
+   "category": "공정실습",
+   "key": "[의약품gmp제조공정실무:제조공정및데이터처리]권장커리큘럼",
+   "title": "[의약품 GMP 제조공정 실무 : 제조공정 및 데이터처리] 권장 커리큘럼",
+   "link": "https://naeildo-letuinedu.com/Board/NtcView?no=44",
+   "info": [
+    "📅 [공지] 통합회원 서비스 도입에 따른 개인정보처리방침 개정 안내 (2027.01.12 시행) 2026.12.01",
+    "📅 [반도체 후공정 입문 : 밸류체인 및 Advanced PKG 기술 이해] 권장 커리큘럼 2026.12.29",
+    "📅 [의약품 GMP 제조공정 실무 : 제조공정 및 데이터처리] 권장 커리큘럼 2026.12.29"
+   ],
+   "found": "2026-12-29 22:15",
+   "deadline": null,
+   "last_date": "2027-01-12",
+   "card": true,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "공정 전반",
+    "AI·데이터"
+   ]
+  },
+  {
    "site": "윈스펙 반도체·디스플레이(내일배움카드)",
    "category": "온라인",
    "key": "엑셀로쉽게배우는반도체데이터분석과정",
@@ -4758,7 +4801,7 @@
    ]
   }
  ],
- "updated": "2026-12-29 19:21",
+ "updated": "2026-12-29 22:25",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -5027,25 +5070,25 @@
   {
    "name": "소통24 공모전(정부부처 통합)",
    "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "산업통상부 공지",
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "공공데이터포털 공지(행정안전부)",
    "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
@@ -5142,12 +5185,6 @@
    "name": "온오프믹스(반도체)",
    "url": "https://onoffmix.com/event/main/?s=%EB%B0%98%EB%8F%84%EC%B2%B4",
    "ok": true,
-   "category": "auto"
-  },
-  {
-   "name": "잡아바 취업교육(경기도)",
-   "url": "https://job.gg.go.kr/empmEdu/list.do",
-   "ok": false,
    "category": "auto"
   },
   {
