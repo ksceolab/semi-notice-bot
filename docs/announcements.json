@@ -1,6 +1,315 @@
 {
  "items": [
   {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "엑셀로쉽게배우는반도체데이터분석과정",
+   "title": "엑셀로 쉽게 배우는 반도체 데이터 분석과정",
+   "link": "https://winspec.co.kr/lectures/716",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 12시간 (23강)",
+    "👥 신청 | 일반과정 누구나 수강 가능",
+    "💰 비용 | 175,000원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "AI·데이터"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "[반도체8대공정집중과정]-포토공정",
+   "title": "[반도체 8대공정 집중 과정] - 포토 공정",
+   "link": "https://winspec.co.kr/lectures/2344",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 10시간 (9강)",
+    "👥 신청 | 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 29,700원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "쉽게따라하는반도체디지털ip회로설계실무과정",
+   "title": "쉽게 따라하는 반도체 디지털 IP회로설계 실무과정",
+   "link": "https://winspec.co.kr/lectures/888",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 8시간 (26강)",
+    "👥 신청 | 일반과정 누구나 수강 가능",
+    "💰 비용 | 390,000원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "설계"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "[반도체8대공정집중과정]-식각공정",
+   "title": "[반도체 8대공정 집중 과정] - 식각 공정",
+   "link": "https://winspec.co.kr/lectures/2343",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 11시간 (10강)",
+    "👥 신청 | 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 32,670원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "[반도체8대공정집중과정]-박막증착공정",
+   "title": "[반도체 8대공정 집중 과정] - 박막 증착 공정",
+   "link": "https://winspec.co.kr/lectures/2342",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 10시간 (9강)",
+    "👥 신청 | 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 29,700원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "비전공자도쉽게배우는디스플레이제조공정",
+   "title": "비전공자도 쉽게 배우는 디스플레이 제조 공정",
+   "link": "https://winspec.co.kr/lectures/1447",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 34시간 (25강)",
+    "👥 신청 | 일반과정 누구나 수강 가능",
+    "💰 비용 | 490,000원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "공정 전반"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "핵심만압축한반도체공정진공기술",
+   "title": "핵심만 압축한 반도체 공정 진공 기술",
+   "link": "https://winspec.co.kr/lectures/5026",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 5시간 (4강)",
+    "👥 신청 | 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 14,850원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "장비·설비"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "한눈에보이는반도체포토공정",
+   "title": "한눈에 보이는 반도체 포토 공정",
+   "link": "https://winspec.co.kr/lectures/5079",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 8시간 (7강)",
+    "👥 신청 | 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 23,760원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "한번에끝내는반도체소자·공정·메모리",
+   "title": "한 번에 끝내는 반도체 소자·공정·메모리",
+   "link": "https://winspec.co.kr/lectures/5080",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 6시간 (5강)",
+    "👥 신청 | 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 17,820원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "소자·재료"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "반도체소자및전공정핵심과정",
+   "title": "반도체 소자 및 전공정 핵심 과정",
+   "link": "https://winspec.co.kr/lectures/5298",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 20시간 (19강)",
+    "👥 신청 | 내일배움카드(근로자) 일반과정 누구나 수강 가능",
+    "💰 비용 | 59,400원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": true,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정",
+    "소자·재료"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "반도체후공정집중과정",
+   "title": "반도체 후 공정 집중 과정",
+   "link": "https://winspec.co.kr/lectures/5228",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 13시간 (12강)",
+    "👥 신청 | 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 38,610원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "후공정"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "깎고쌓아완성하는반도체식각·박막증착공정",
+   "title": "깎고 쌓아 완성하는 반도체 식각·박막증착 공정",
+   "link": "https://winspec.co.kr/lectures/5083",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 18시간 (17강)",
+    "👥 신청 | 내일배움카드(근로자) 사업주지원 일반과정 누구나 수강 가능",
+    "💰 비용 | 110,880원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": true,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "반도체8대공정과연마·세정의모든것",
+   "title": "반도체 8대 공정과 연마·세정의 모든것",
+   "link": "https://winspec.co.kr/lectures/5081",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 19시간 (18강)",
+    "👥 신청 | 내일배움카드(근로자) 일반과정 누구나 수강 가능",
+    "💰 비용 | 117,040원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": true,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+   "category": "온라인",
+   "key": "반도체전공정8대공정제대로이해하기",
+   "title": "반도체 전공정 8대공정 제대로 이해하기",
+   "link": "https://winspec.co.kr/lectures/5082",
+   "info": [
+    "📝 모집 | 상시 모집 (언제든 신청 가능)",
+    "📅 분량 | 18시간 (17강)",
+    "👥 신청 | 내일배움카드(근로자) 일반과정 누구나 수강 가능",
+    "💰 비용 | 110,880원"
+   ],
+   "found": "2026-12-29 19:20",
+   "deadline": null,
+   "last_date": null,
+   "card": true,
+   "always": true,
+   "closed": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
    "site": "부트텐트 로봇·스마트팩토리",
    "category": "공정실습",
    "key": "부산인력개발원스마트제조공정로보틱스부트캠프[plc/로봇/전기]5회차",
@@ -482,7 +791,8 @@
    ],
    "fields": [
     "설계"
-   ]
+   ],
+   "always": false
   },
   {
    "site": "고용24 국민내일배움카드 훈련과정",
@@ -515,7 +825,8 @@
    "fields": [
     "계측·품질",
     "AI·데이터"
-   ]
+   ],
+   "always": false
   },
   {
    "site": "고용24 국민내일배움카드 훈련과정",
@@ -548,7 +859,8 @@
    "fields": [
     "후공정",
     "계측·품질"
-   ]
+   ],
+   "always": false
   },
   {
    "site": "고용24 국민내일배움카드 훈련과정",
@@ -580,7 +892,8 @@
    ],
    "fields": [
     "장비·설비"
-   ]
+   ],
+   "always": false
   },
   {
    "site": "고용24 국민내일배움카드 훈련과정",
@@ -612,7 +925,8 @@
    ],
    "fields": [
     "AI·데이터"
-   ]
+   ],
+   "always": false
   },
   {
    "site": "고용24 국민내일배움카드 훈련과정",
@@ -788,7 +1102,14 @@
    "fields": [
     "공정 전반",
     "소자·재료"
-   ]
+   ],
+   "also": [
+    {
+     "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+     "link": "https://winspec.co.kr/lectures/713"
+    }
+   ],
+   "always": true
   },
   {
    "site": "부트텐트 반도체·디스플레이",
@@ -2991,7 +3312,8 @@
    "fields": [
     "전공정",
     "소자·재료"
-   ]
+   ],
+   "always": false
   },
   {
    "site": "고용24 국민내일배움카드 훈련과정",
@@ -4436,7 +4758,7 @@
    ]
   }
  ],
- "updated": "2026-12-29 19:19",
+ "updated": "2026-12-29 19:20",
  "sites": [
   {
    "name": "렛유인 공지",

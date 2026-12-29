@@ -466,7 +466,8 @@ async def get_detail(ctx, list_page: Page, site: dict, item: dict) -> tuple[str,
                 await p.wait_for_load_state("networkidle", timeout=10000)
             except Exception:
                 pass
-            return await page_main_text(p), item["link"]
+            text = await p.inner_text("body") if site.get("full_text") else await page_main_text(p)
+            return text, item["link"]
         finally:
             await p.close()
     # 링크가 자바스크립트(onclick)인 게시판: 목록에서 직접 클릭해서 들어간다
@@ -520,6 +521,8 @@ def fields_of(title: str, category: str, site: str = "") -> list[str]:
 
 def uses_card(site: dict, text: str) -> bool:
     """국민내일배움카드로 들을 수 있는 과정인지."""
+    if site.get("card_regex"):
+        return bool(re.search(site["card_regex"], norm(text)))
     return bool(site.get("card") or re.search(CARD_WORDS, text, re.I))
 
 
@@ -618,6 +621,7 @@ def merge_into(keep: dict, other: dict) -> None:
         if o["site"] not in have:
             also.append(o)
             have.add(o["site"])
+    keep["always"] = bool(keep.get("always") or other.get("always"))
     if not keep.get("deadline") and other.get("deadline"):
         for f in ("deadline", "last_date", "info"):
             keep[f] = other[f] or keep.get(f)
@@ -823,15 +827,27 @@ async def run(args) -> None:
                         continue
                     info = [l for l in info if not l.startswith("👥")]
                     info.append("👥 대상 | " + (target or "원문에서 확인 필요"))
+                for label, rx in site.get("extra", {}).items():
+                    got = re.search(rx, norm(text))
+                    if got and not any(l.startswith(label[0]) for l in info):
+                        info.append(f"{label} | {got.group(1)}")
                 baseline_only = first_time and not args.notify_existing
                 if (name, k) not in arc_keys:
                     now = datetime.now(KST)
                     dl = it.get("deadline") or site_deadline(site, it["title"], info, text, now)
+                    # 상시 과정: 본문의 다른 날짜(후기·안내문)는 일정이 아니므로 지운다
+                    always = bool(site.get("always") and (not dl or dl < now.strftime("%Y-%m-%d"))
+                                  and re.search(site["always"], norm(text)))
+                    if always:
+                        dl = None
+                        info = ["📝 모집 | 상시 모집 (언제든 신청 가능)"] + [
+                            f"{label} | {got.group(1)}" for label, rx in site.get("extra", {}).items()
+                            if (got := re.search(rx, norm(text)))]
                     last = guess_last_date(info, now)
                     today = now.strftime("%Y-%m-%d")
                     post = {
                         "site": name, "category": cat, "key": k, "title": it["title"], "link": link, "info": info,
-                        "found": now.strftime("%Y-%m-%d %H:%M"), "deadline": dl, "last_date": last, "card": card,
+                        "found": now.strftime("%Y-%m-%d %H:%M"), "deadline": dl, "last_date": last, "card": card, "always": always,
                         # 카드/표 형태 목록에 '모집마감'·'Closed' 배지가 붙어 있으면 마감으로
                         "closed": bool(site.get("row_detail") and CARD_CLOSED_RE.search(text or "")),
                     }
@@ -846,7 +862,7 @@ async def run(args) -> None:
                         print(f"   중복 생략: {it['title'][:40]} (= {dup['site']})")
                         continue
                     # 처음 등록하는 사이트의 기존 글은 아직 모집 중이거나 앞으로 일정이 있는 것만 앱에 넣는다
-                    if baseline_only and not (
+                    if baseline_only and not (always or
                             (dl and dl >= today) or (not dl and last and last >= today)):
                         arc_keys.add((name, k))
                         continue

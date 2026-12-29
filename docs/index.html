@@ -203,10 +203,11 @@ function status(it) {
   if (it.closed) return { k: "closed", label: "마감" };
   if (it.deadline) {
     const d = Math.round((new Date(it.deadline + "T00:00:00") - today) / 864e5);
-    if (d < 0) return { k: "closed", label: "마감" };
+    if (d < 0) return it.always ? { k: "open", label: "상시 모집" } : { k: "closed", label: "마감" };
     if (d === 0) return { k: "soon", label: "오늘 마감" };
     return { k: d <= 3 ? "soon" : "open", label: "D-" + d };
   }
+  if (it.always) return { k: "open", label: "상시 모집" };
   if (it.last_date) {
     return new Date(it.last_date + "T00:00:00") < today ? { k: "closed", label: "지난 공고" }
                                                          : { k: "unknown", label: "일정 확인" };

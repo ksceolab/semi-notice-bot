@@ -17,6 +17,10 @@
 - title_attr: 제목이 글자가 아니라 속성(aria-label 등)에 있을 때 그 속성 이름
 - title_strip: 제목에서 지울 정규식
 - card      : True 면 국민내일배움카드로 듣는 과정
+- card_regex: 본문이 이 정규식에 맞을 때만 내일배움카드 과정으로 표시 (메뉴에 늘 '내일배움카드' 가 있는 사이트용)
+- always    : 마감일이 없고 본문이 이 정규식에 맞으면 '상시 모집' 으로 표시
+- extra     : {표시 이름: 정규식} 본문에서 추가로 뽑을 정보
+- full_text : True 면 상세페이지의 본문 칸이 아니라 화면 전체 글자를 읽음
 - refresh   : True 면 같은 과정이 계속 다시 열리는 곳. 마감일이 지나면 새 회차 일정으로 갱신
 - work24    : 고용24 훈련 검색어 리스트 (고용24 전용)
 - deadline_regex: 모집 마감일을 자동으로 못 찾는 사이트용. 첫 번째 괄호 그룹이 마감 날짜
@@ -645,7 +649,20 @@ SITES = [
     {
         "name": "윈스펙 반도체·디스플레이(내일배움카드)",
         "category": "온라인",
-        "card": True,
+        "card_regex": "신청유형 상세보기.{0,30}내일배움카드|내일배움카드 보유 시",
+        "exclude": "2차\\s*전지",
+        "full_text": True,
+        "always": "누구나 수강 가능",
+        "extra": {
+            "📅 분량": "강좌 구성\\s*(\\d+시간\\s*\\(\\d+강\\))",
+            "👥 신청": "신청유형 상세보기\\s*(.{2,40}?)\\s*강의금액",
+            "💰 비용": "강의금액\\s*([\\d,]+원)",
+        },
+        "pages": [
+            "https://winspec.co.kr/lectures/category/digital/semiconductor-display?page=2",
+            "https://winspec.co.kr/lectures/category/learn-card/semiconductor-engineering",
+            "https://winspec.co.kr/lectures/category/learn-card/semiconductor-engineering?page=2",
+        ],
         "ai_ok": True,
         "url": "https://winspec.co.kr/lectures/category/digital/semiconductor-display",
         "item": "a.card-link[href^='/lectures/']",
@@ -667,14 +684,6 @@ SITES = [
         "exclude": "아두이노|수요\\s*기업|산업\\s*전망",
         "deadline_regex": "(\\d{1,2}\\.\\d{1,2})\\s*\\([월화수목금토일]\\)",
         "deadline_label": "시작일",
-    },
-    {
-        "name": "잡아바 취업교육(경기도)",
-        "category": "auto",
-        "url": "https://job.gg.go.kr/empmEdu/list.do",
-        "item": "a.jb-poster",
-        "title": ".jb-poster__title",
-        "relevant": "반도체|회로|패키징|공정|PLC|설비",
     },
     {
         "name": "요즘것들 교육",
