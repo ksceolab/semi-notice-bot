@@ -1,6 +1,20 @@
 {
  "items": [
   {
+   "site": "대한상의 경기인력개발원 취업연계과정",
+   "category": "부트캠프",
+   "key": "[plc/로봇제어/자동화]ai로봇엔지니어1회차[비전공자가능][k-digital]",
+   "title": "[PLC/로봇제어/자동화] AI로봇엔지니어 1회차 [비전공자 가능][K-Digital]",
+   "link": "https://kg.korchamhrd.net/education/professionalSkillEduList.do?rootMenuId=3416&menuId=3422&mojip_cd=111001",
+   "info": [
+    "📅 교육 | 교육기간: 2027.02.23~2027.09.28(7개월, 960시간)"
+   ],
+   "found": "2026-12-29 13:33",
+   "deadline": null,
+   "last_date": "2027-09-28",
+   "closed": false
+  },
+  {
    "site": "올콘 공모전",
    "category": "공모전",
    "key": "ai로여는새로운건축의상상",
@@ -3302,7 +3316,7 @@
    "category": "공정실습"
   }
  ],
- "updated": "2026-12-28 22:58",
+ "updated": "2026-12-29 13:39",
  "sites": [
   {
    "name": "렛유인 공지",
