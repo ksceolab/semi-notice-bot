@@ -23,13 +23,13 @@ import re
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 
 import requests
 from playwright.async_api import async_playwright, Page
 
 from sites import SITES, DEFAULT_RELEVANT, DEFAULT_EXCLUDE, STATUS_MARKS, AI_TERMS, SEMI_JOB, \
-    CONTEST_WORDS, CONTEST_TOPIC, CONTEST_EXCLUDE
+    CONTEST_WORDS, CONTEST_TOPIC, CONTEST_EXCLUDE, FIELD_RULES, CARD_WORDS
 
 BASE = Path(__file__).resolve().parent
 STATE_FILE = BASE / "state.json"
@@ -66,7 +66,7 @@ def save_state(state: dict) -> None:
 
 
 ARCHIVE_FILE = BASE / "docs" / "announcements.json"
-MAX_ARCHIVE = 400
+MAX_ARCHIVE = 600
 CARD_CLOSED_RE = re.compile(r"모집\s*마감|접수\s*마감|모집\s*종료|신청\s*마감|\bClosed\b")
 CLOSED_RE = re.compile(r"마감|모집\s*완료|접수\s*완료|모집\s*종료|종료")
 
@@ -135,6 +135,18 @@ def guess_deadline(title: str, info: list[str], found: datetime) -> str | None:
         if dates:
             return max(dates).strftime("%Y-%m-%d")
     return None
+
+
+def site_deadline(site: dict, title: str, info: list[str], text: str, now: datetime) -> str | None:
+    """모집 마감일. 사이트에 deadline_regex 가 있으면 그것을 우선한다 (info 에 모집 줄이 없으면 채워 넣음)."""
+    dl = guess_deadline(title, info, now)
+    if site.get("deadline_regex") and not (dl and re.search(r"~\s*\d{1,2}\s*[./월]\s*\d", title)):   # 제목의 '(~12/3)' 이 우선
+        m = re.search(site["deadline_regex"], text or "")
+        got = parse_dates(m.group(1), now) if m else []
+        if got and not any(l.startswith("📝") for l in info):
+            info.insert(0, f"📝 모집 | {site.get('deadline_label', '기간')} " + norm(m.group(1)))
+        dl = max(got).strftime("%Y-%m-%d") if got else dl
+    return dl
 
 
 def norm(s: str) -> str:
@@ -231,11 +243,11 @@ async def page_main_text(page: Page) -> str:
 
 
 # ---------------------------------------------------------------- 목록 읽기
-LIST_JS = """([itemSel, titleSel, linkAttr]) => {
+LIST_JS = """([itemSel, titleSel, linkAttr, titleAttr]) => {
   const out = [];
   document.querySelectorAll(itemSel).forEach((el, idx) => {
     const tEl = titleSel ? el.querySelector(titleSel) : el;
-    const title = ((tEl || el).innerText || '').replace(/\\s+/g, ' ').trim();
+    const title = ((titleAttr && (tEl || el).getAttribute(titleAttr)) || (tEl || el).innerText || '').replace(/\\s+/g, ' ').trim();
     let link = '';
     if (linkAttr) link = el.getAttribute(linkAttr) || '';
     if (!link) {
@@ -275,7 +287,68 @@ async def open_list(page: Page, site: dict) -> list[dict]:
     return res
 
 
+WORK24_LIST = "https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do"
+WORK24_VIEW = "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do"
+WORK24_JS = """() => [...document.querySelectorAll('div.list[data-tracseid]')].map(d => {
+  const a = d.querySelector('h3 a'), q = s => { const e = d.querySelector(s); return e ? e.innerText.replace(/\\s+/g, ' ').trim() : ''; };
+  return {call: a ? a.getAttribute('onclick') : '', title: a ? a.innerText.replace(/\\s+/g, ' ').trim() : '',
+    org: q('.company_title a'), kind: [...d.querySelectorAll('.hashtag_wrap .clr_blue')].map(e => e.innerText.trim()).join(', '),
+    period: q('.info_area .time'), place: q('.info_area .site'), hours: q('.info_area .info a'),
+    state: q('.right_btn_area > .t3_sb'), pay: q('.right_btn_area [aria-label^="할인 금액"]')};
+})"""
+
+
+async def open_work24(page: Page, site: dict) -> list[dict]:
+    """고용24 훈련 통합검색 (국민내일배움카드·K-디지털 등). 같은 과정의 여러 회차는
+    아직 모집 중인 가장 빠른 회차 하나로 묶는다."""
+    now = datetime.now(KST)
+    a, b = now, now + timedelta(days=180)
+    params = {"dghtSe": "A", "traingMthCd": "A", "trng_prd": "A", "totamtSuptYn": "A", "srchType": "all_type",
+              "keywordType": "1", "crseTracseSe": "A|훈련유형 전체", "trng_type": "A", "totTraingTime": "A", "i2": "A",
+              "area": "00|전국 전체", "orderKey": "2", "orderBy": "ASC", "pageOrder": "2ASC", "currentTab": "1",
+              "pageId": "2", "pageIndex": "1", "pageSize": "100", "pageRow": "100", "noTrngPay": "Y",
+              "programMenuIdentification": "EBG020000510010", "action": "trnnCrsInfPost.do",
+              "startDate": a.strftime("%Y%m%d"), "endDate": b.strftime("%Y%m%d"),
+              "startDate_datepicker": a.strftime("%Y-%m-%d"), "endDate_datepicker": b.strftime("%Y-%m-%d")}
+    best: dict[str, dict] = {}
+    rows = 0
+    for kw in site["work24"]:
+        r = requests.get(WORK24_LIST, params={**params, "keyword": kw}, headers={"User-Agent": UA}, timeout=60)
+        r.raise_for_status()
+        html = re.sub(r"<script\b[^>]*>.*?</script>|<link\b[^>]*>", "", r.text, flags=re.S | re.I)
+        await page.set_content(html, wait_until="domcontentloaded")
+        for x in await page.evaluate(WORK24_JS):
+            rows += 1
+            ids = re.findall(r"'([^']*)'", x["call"] or "")
+            days = re.findall(r"20\d\d-\d\d-\d\d", x["period"])
+            if len(ids) < 4 or len(days) < 2 or "모집중" not in x["state"]:
+                continue
+            title = norm(x["title"])
+            k = f"{key_of(title)}@{key_of(x['org'])}"
+            # 온라인 강의는 매주 새 회차가 열리므로 한 과정으로, 대면 과정은 회차마다 새 공고로 본다
+            online = "원격" in x["kind"] or "인터넷" in x["kind"]
+            if not online:
+                k += "#" + ids[1]
+            if days[0] <= now.strftime("%Y-%m-%d"):   # 오늘 이미 개강한 회차
+                continue
+            last_day = (datetime.fromisoformat(days[0]) - timedelta(days=1)).strftime("%Y-%m-%d")
+            if k in best and best[k]["deadline"] <= last_day:
+                continue
+            info = [f"📝 모집 | 모집중 · 개강 {days[0]} 전까지 신청", f"📅 교육 | {days[0]} ~ {days[1]} ({x['hours']})",
+                    f"👥 유형 | {x['kind'] or '국민내일배움카드'}", f"📍 장소 | {'온라인' if online else x['place'].split('(')[0].strip()} · {x['org']}",
+                    f"💰 비용 | 본인부담 {x['pay'] or '원문 확인'} (내일배움카드)"]
+            best[k] = {"idx": 0, "title": title, "row": "\n".join(info), "info": info, "ckey": k, "deadline": last_day,
+                       "cat": "온라인" if online else None, "org": x["org"],
+                       "link": f"{WORK24_VIEW}?tracseId={quote(ids[0])}&tracseTme={quote(ids[1])}"
+                               f"&crseTracseSe={quote(ids[2])}&trainstCstmrId={quote(ids[3])}"}
+    if not rows:
+        return []
+    return list(best.values())
+
+
 async def _open_one(page: Page, site: dict) -> list[dict]:
+    if site.get("work24"):
+        return await open_work24(page, site)
     if site.get("static"):
         r = requests.get(site["url"], headers={"User-Agent": UA}, timeout=30)
         r.raise_for_status()
@@ -297,13 +370,15 @@ async def _open_one(page: Page, site: dict) -> list[dict]:
         await page.set_content(html, wait_until="domcontentloaded")
     if site.get("wait_for"):
         await page.wait_for_selector(site["wait_for"], timeout=15000)
-    items = await page.evaluate(LIST_JS, [site.get("item", "a"), site.get("title"), site.get("link_attr")])
+    items = await page.evaluate(LIST_JS, [site.get("item", "a"), site.get("title"), site.get("link_attr"), site.get("title_attr")])
     res, keys = [], set()
     for it in items:
         # 모음 사이트의 광고 머리말 제거 (예: '추천[마감임박] …')
         t = it["title"] = re.sub(r"^\s*(추천|AD|광고|HOT|NEW)(?:\s+|(?=[\[\(【❗!]))", "", it["title"]).strip()
         if site.get("category") == "공모전":   # '추천2027 …' 처럼 붙어 있는 경우 (【기관】 표시도 정리)
             t = it["title"] = re.sub(r"^추천(?=\S)", "", t).replace("【", "[").replace("】", "]").strip()
+        if site.get("title_strip"):   # 제목에 늘 붙는 군더더기 제거
+            t = it["title"] = re.sub(site["title_strip"], "", t).strip()
         if not (5 <= len(t) <= 200) or t in keys:
             continue
         keys.add(t)
@@ -414,7 +489,9 @@ AUTO_RULES = [   # category 가 'auto' 인 모음 사이트(링커리어 등)는
 ]
 
 
-def category_of(site: dict, title: str) -> str:
+def category_of(site: dict, title: str, forced: str | None = None) -> str:
+    if forced:
+        return forced
     cat = site.get("category", "공정실습")
     if cat != "공모전" and re.search(CONTEST_WORDS, title, re.I) and contest_ok(title):
         return "공모전"
@@ -429,9 +506,174 @@ def category_of(site: dict, title: str) -> str:
 CAT_ICON = {"공정실습": "🔬", "부트캠프": "🏕", "AI교육": "🤖", "온라인": "💻", "공모전": "🏆"}
 
 
-def format_msg(site: dict, title: str, info: list[str]) -> str:
-    cat = category_of(site, title)
+def fields_of(title: str, category: str, site: str = "") -> list[str]:
+    """제목으로 세부 분야(전공정·후공정·설계 …)를 정한다. 여러 개일 수 있다."""
+    out = [f for f, rx in FIELD_RULES if re.search(rx, title, re.I)]
+    if "공정 전반" in out and ("전공정" in out or "후공정" in out):
+        out.remove("공정 전반")
+    if not out and category == "공정실습":
+        out = ["공정 전반"]
+    if not out and "IDEC" in site:
+        out = ["설계"]
+    return out or ["기타"]
+
+
+def uses_card(site: dict, text: str) -> bool:
+    """국민내일배움카드로 들을 수 있는 과정인지."""
+    return bool(site.get("card") or re.search(CARD_WORDS, text, re.I))
+
+
+# ---------------------------------------------------------------- 중복 합치기
+AGGREGATOR = re.compile(r"링커리어|캠퍼스픽|씽유|올콘|온오프믹스|부트텐트|요즘것들|위비티|콘테스트코리아|데브이벤트|소통24|고용24")
+VARIANT = re.compile(r"전\s*공정|후\s*공정|이론|실습|초급|중급|고급|기초|심화|입문|상반기|하반기|주말|평일|재직자|"
+                     r"온라인|오프라인|서울|대전|울산|경기|개요|레이아웃|검증|단기|장기")
+FILLER = re.compile(r"\d+\s*(기|차|회차|기수)(?![가-힣])|제\s*\d+\s*(기|차|회)|20\d\d\s*(년도?|학년도)?|"
+                    r"(교육|수강|훈련|참여|참가|신입)?(생|자)\s*(추가\s*)?모집|모집|안내|공고|신청|접수|추가|선착순|\d+명|"
+                    r"무료|전액|국비(지원)?|취업\s*연계|채용\s*연계(형)?|과정|교육|프로그램|신규|함께하는|개강|\d+\s*월|상세\s*보기")
+
+
+def cohort_of(title: str) -> str | None:
+    m = re.search(r"(?<!\d)(\d{1,3})\s*(?:기(?![가-힣])|기\s*(?:모집|교육)|회차|차(?![가-힣]))", title)
+    return m.group(1) if m else None
+
+
+def course_name(title: str) -> str:
+    core = re.sub(r"\[[^\]]*\]|\([^)]*\)|【[^】]*】", " ", title)
+    if len(re.sub(r"\W", "", core)) < 6:
+        core = title
+    core = re.split(r"[｜|]", core)[0]
+    return re.sub(r"[\W_]", "", FILLER.sub(" ", core)).lower()
+
+
+UNIV_AI = re.compile(r"온디바이스|임베디드|피지컬|로봇|컴퓨터\s*비전|부트캠프|취업|국비|무료")
+
+
+def _campaign(title: str, info: list[str]) -> str | None:
+    """같은 대학이 제목만 바꿔 여러 번 올리는 AI 취업과정 광고를 하나로 묶기 위한 이름."""
+    if re.search(r"반도체\s*(공정|소자|설계|장비)", title) or not re.search(AI_TERMS, title) or not UNIV_AI.search(title):
+        return None
+    m = re.search(r"([가-힣]{2,5}대)(?:학교)?(?![가-힣]*상|기업|회)", title) or re.search(r"([가-힣]{2,5}대)학교", " ".join(info))
+    return m.group(1) if m else None
+
+
+def same_post(a: dict, b: dict) -> bool:
+    """두 글(title, site, category, deadline, info)이 같은 모집인지."""
+    if (a["category"] == "공모전") != (b["category"] == "공모전"):
+        return False
+    if a["category"] == "공모전":
+        return same_contest(a["title"], b["title"])
+    ta, tb = a["title"], b["title"]
+    agg = bool(AGGREGATOR.search(a["site"]) or AGGREGATOR.search(b["site"]))
+    gap = None
+    if a.get("deadline") and b.get("deadline"):
+        gap = abs((datetime.fromisoformat(a["deadline"]) - datetime.fromisoformat(b["deadline"])).days)
+    ca, cb = cohort_of(ta), cohort_of(tb)
+    if ca and cb and ca != cb:
+        return False
+    brand = lambda t: {b for b in re.findall(r"(?<![A-Za-z])[A-Z]+-[A-Z]{2,}(?![a-z])", t) if not b.startswith("K-")}
+    if agg and brand(ta) & brand(tb) and (gap is None or gap <= 14):   # 'S-PASS' 같은 고유 이름이 같음
+        return True
+    if agg:
+        x, y = _campaign(ta, a.get("info") or []), _campaign(tb, b.get("info") or [])
+        if x and x == y:
+            return True
+    for rx in (r"20\d\d", r"(\d{1,2})\s*월"):   # 연도·월이 다르면 다른 모집
+        p, q = set(re.findall(rx, ta)), set(re.findall(rx, tb))
+        if p and q and not p & q:
+            return False
+    if set(VARIANT.findall(re.sub(r"\s", "", ta))) != set(VARIANT.findall(re.sub(r"\s", "", tb))) and not agg:
+        return False
+    if {"전공정", "후공정"} & set(re.findall("전공정|후공정", re.sub(r"\s", "", ta))) != \
+            {"전공정", "후공정"} & set(re.findall("전공정|후공정", re.sub(r"\s", "", tb))):
+        return False
+    x, y = course_name(ta), course_name(tb)
+    if not x or not y:
+        return False
+    short, long = sorted((x, y), key=len)
+    if a["site"] == b["site"] and "대한상의" in a["site"] and x == y and not (ca and cb):   # 기수만 빼고 다시 올린 글
+        return True
+    if a["site"] == b["site"] and not agg:   # 한 기관 게시판에서는 이름이 똑같고 월·기수 표시도 같을 때만
+        months = lambda t: re.findall(r"\d{1,2}\s*월|\d+\s*차|\d+\s*기", t)
+        return x == y and len(x) >= 6 and months(ta) == months(tb) and (gap is None or gap <= 7)
+    if gap is not None and gap > 30:
+        return False
+    if x == y:
+        return len(x) >= 5
+    return agg and ((len(short) >= 9 and short in long) or
+                    (len(short) >= 8 and SequenceMatcher(None, x, y).ratio() >= 0.92))
+
+
+def _rank(x: dict, today: str) -> tuple:
+    """대표로 남길 글: 모집 중 > 마감일 있음 > 주관기관·고용24 원문 > 먼저 본 글"""
+    dl = x.get("deadline")
+    agg = AGGREGATOR.search(x["site"])
+    return (bool(x.get("closed")) or bool(dl and dl < today), not dl,
+            1 if agg and "고용24" in x["site"] else 2 if agg else 0, x["found"])
+
+
+def merge_into(keep: dict, other: dict) -> None:
+    also = keep.setdefault("also", [])
+    have = {keep["site"]} | {o["site"] for o in also}
+    for o in [{"site": other["site"], "link": other["link"]}] + other.get("also", []):
+        if o["site"] not in have:
+            also.append(o)
+            have.add(o["site"])
+    if not keep.get("deadline") and other.get("deadline"):
+        for f in ("deadline", "last_date", "info"):
+            keep[f] = other[f] or keep.get(f)
+    if other["category"] == "온라인" and AGGREGATOR.search(keep["site"]) and keep["category"] != "공모전":
+        keep["category"] = "온라인"   # 모음 사이트는 온라인 강의인지 모르고 올리는 경우가 많다
+    keep["card"] = bool(keep.get("card") or other.get("card"))
+    if not other.get("closed"):
+        keep["found"] = min(keep["found"], other["found"])
+
+
+def title_is_past(title: str, today: str) -> bool:
+    """제목에 적힌 연·월이 이미 지났는지 ('2025년 6월 교육 일정', '8월 교육 안내')."""
+    y, mth = int(today[:4]), int(today[5:7])
+    years = [int(v) for v in re.findall(r"(20\d\d)", title)]
+    months = [int(v) for v in re.findall(r"(?<!\d)(\d{1,2})\s*월", title) if 1 <= int(v) <= 12]
+    if years and max(years) < y:
+        return True
+    if not months:
+        return False
+    if years:
+        return max(years) == y and max(months) < mth
+    return all((m - mth) % 12 > 4 for m in months)   # 연도가 없으면 앞으로 넉 달 안의 달만 '예정'
+
+
+def merge_duplicates(arc: dict, today: str) -> int:
+    kept: list[dict] = []
+    for x in sorted(arc["items"], key=lambda x: _rank(x, today)):
+        twin = next((k for k in kept if same_post(k, x)), None)
+        if twin:
+            merge_into(twin, x)
+        else:
+            kept.append(x)
+    # 같은 과정의 새 기수가 올라와 있으면, 마감일을 모르는 이전 기수 글은 마감으로 본다
+    newest: dict[str, int] = {}
+    for x in kept:
+        c = cohort_of(x["title"])
+        if c and x["category"] != "공모전":
+            nm = course_name(x["title"])
+            newest[nm] = max(newest.get(nm, 0), int(c))
+    for x in kept:
+        c = cohort_of(x["title"])
+        if c and not x.get("deadline") and x["category"] != "공모전" and int(c) < newest.get(course_name(x["title"]), 0):
+            x["closed"] = True
+        if not x.get("deadline") and title_is_past(x["title"], today):
+            x["closed"] = True
+    n = len(arc["items"]) - len(kept)
+    arc["items"] = kept
+    return n
+
+
+def format_msg(site: dict, title: str, info: list[str], forced: str | None = None, card: bool = False) -> str:
+    cat = category_of(site, title, forced)
+    tags = [f for f in fields_of(title, cat, site["name"]) if f != "기타"] + (["💳내일배움카드"] if card else [])
     lines = [f"{CAT_ICON.get(cat, '🔔')} [{cat}] {site['name']} · 새 공고", f"📌 {title}"]
+    if tags:
+        lines.append("🏷 " + " · ".join(tags))
     if info:
         lines.append("")
         lines += info
@@ -447,10 +689,11 @@ async def run(args) -> None:
     cat_of = {x["name"]: x.get("category", "공정실습") for x in SITES}
     for x in arc["items"]:
         x.setdefault("category", cat_of.get(x["site"], "공정실습"))
+        x["card"] = bool(x.get("card") or uses_card({}, " ".join([x["title"]] + (x.get("info") or []))))
     arc_keys = {(x["site"], x["key"]) for x in arc["items"]}
     site_status = []
-    sites = [s for s in SITES if not args.only or args.only.lower() in s["name"].lower()
-             or args.only == s.get("category")]
+    only = [o.strip() for o in (args.only or "").split(",") if o.strip()]
+    sites = [s for s in SITES if not only or any(o.lower() in s["name"].lower() or o == s.get("category") for o in only)]
     total_new = 0
     async with async_playwright() as pw:
         browser = await pw.chromium.launch()
@@ -499,6 +742,28 @@ async def run(args) -> None:
                         print("   상세페이지 읽기 실패:", it["title"], "-", str(e).splitlines()[0][:100])
             kf = lambda it: it.get("ckey") or key_of(it["title"])
 
+            # 매주 새 회차가 열리는 과정: 앱에 있는 카드의 모집일정을 최신 회차로 갱신 (알림은 보내지 않음)
+            if site.get("work24") or site.get("refresh"):
+                today = datetime.now(KST).strftime("%Y-%m-%d")
+                byk = {a["key"]: a for a in arc["items"] if a["site"] == name}
+                left = 15
+                for it in items:
+                    a = byk.get(kf(it))
+                    if not a or not is_relevant(site, it["title"]):
+                        continue
+                    if it.get("deadline"):
+                        a.update(info=it["info"], link=it["link"], deadline=it["deadline"], last_date=it["deadline"], closed=False)
+                    elif a.get("deadline") and a["deadline"] < today and left:
+                        left -= 1
+                        try:
+                            text, link = await get_detail(ctx, page, site, it)
+                            info = extract_info(text)
+                            dl = site_deadline(site, it["title"], info, text, datetime.now(KST))
+                            if dl and dl >= today:
+                                a.update(info=info, deadline=dl, last_date=guess_last_date(info, datetime.now(KST)), closed=False)
+                        except Exception as e:
+                            print("   일정 갱신 실패:", it["title"][:40], "-", str(e).splitlines()[0][:80])
+
             first_time = name not in state["seen"]
             seen = set(state["seen"].get(name, []))
             new = [it for it in items if kf(it) not in seen]
@@ -511,9 +776,23 @@ async def run(args) -> None:
             # 새 관련 글 + (사이트 첫 실행이면) 앱에 아직 없는 기존 관련 글
             todo = [it for it in items if is_relevant(site, it["title"]) and (
                 it in relevant or (first_time and (name, kf(it)) not in arc_keys))]
+            # 상세페이지는 5개씩 동시에 미리 읽는다
+            gate = asyncio.Semaphore(5)
+
+            async def prefetch(it):
+                async with gate:
+                    try:
+                        text, link = await get_detail(ctx, page, site, it)
+                        it["pre"] = (text, link, extract_info(text))
+                    except Exception:
+                        pass   # 아래에서 한 번 더 시도한다
+            await asyncio.gather(*[prefetch(it) for it in todo
+                                   if it["link"] and not it.get("pre") and not it.get("info") and not site.get("row_detail")])
             for it in todo:
                 try:
-                    if it.get("pre"):
+                    if it.get("info"):   # 고용24: 목록에 모든 정보가 있음
+                        text, link, info = it["row"], it["link"], it["info"]
+                    elif it.get("pre"):
                         text, link, info = it["pre"]
                     else:
                         try:
@@ -527,10 +806,11 @@ async def run(args) -> None:
                     print("   상세페이지 읽기 실패:", it["title"], "-", str(e).splitlines()[0][:100])
                     text, info, link = "", [], it["link"] or site["url"]
                 k = kf(it)
-                contest = category_of(site, it["title"]) == "공모전"
-                dup = next((a for a in arc["items"] if a.get("category") == "공모전"
-                            and (a["site"], a["key"]) != (name, k) and same_contest(a["title"], it["title"])),
-                           None) if contest else None
+                cat = category_of(site, it["title"], it.get("cat"))
+                contest = cat == "공모전"
+                if site.get("category") == "auto" and not contest and re.search(r"온라인[^\n]{0,20}진행되는", norm(text)[:8000]):
+                    cat = it["cat"] = "온라인"
+                card = uses_card(site, it["title"] + " " + (text or "")[:6000]) and not contest
                 if contest:   # 대학생이 참가할 수 있는 공모전만
                     skip = state.setdefault("contest_skip", [])
                     if any(same_contest(x, it["title"]) for x in skip):
@@ -546,38 +826,34 @@ async def run(args) -> None:
                 baseline_only = first_time and not args.notify_existing
                 if (name, k) not in arc_keys:
                     now = datetime.now(KST)
-                    dl = guess_deadline(it["title"], info, now)
-                    if site.get("deadline_regex"):
-                        m = re.search(site["deadline_regex"], text or "")
-                        got = parse_dates(m.group(1), now) if m else []
-                        if got and not any(l.startswith("📝") for l in info):
-                            info.insert(0, "📝 모집 | 기간 " + norm(m.group(1)))
-                        dl = max(got).strftime("%Y-%m-%d") if got else dl
+                    dl = it.get("deadline") or site_deadline(site, it["title"], info, text, now)
                     last = guess_last_date(info, now)
                     today = now.strftime("%Y-%m-%d")
-                    if dup:   # 다른 사이트에서 이미 본 공모전: 알림·카드는 생략하고 빠진 마감일만 채운다
-                        if dl and not dup.get("deadline"):
-                            dup["deadline"], dup["last_date"] = dl, last
-                            dup["info"] = info or dup["info"]
-                        print(f"   중복 공모전 생략: {it['title'][:40]} (= {dup['site']})")
+                    post = {
+                        "site": name, "category": cat, "key": k, "title": it["title"], "link": link, "info": info,
+                        "found": now.strftime("%Y-%m-%d %H:%M"), "deadline": dl, "last_date": last, "card": card,
+                        # 카드/표 형태 목록에 '모집마감'·'Closed' 배지가 붙어 있으면 마감으로
+                        "closed": bool(site.get("row_detail") and CARD_CLOSED_RE.search(text or "")),
+                    }
+                    # 다른 곳에서 이미 본 모집: 알림·카드는 생략하고 '다른 출처'와 빠진 마감일만 채운다.
+                    # 단, 이미 끝난 지난 모집과 이름이 같은 새 모집은 새 공고로 본다
+                    dup = next((a for a in arc["items"] if (a["site"], a["key"]) != (name, k) and same_post(a, post)
+                                and not ((a.get("closed") or (a.get("deadline") or "9999") < today) and dl and dl >= today)),
+                               None)
+                    if dup:
+                        merge_into(dup, post)
+                        arc_keys.add((name, k))
+                        print(f"   중복 생략: {it['title'][:40]} (= {dup['site']})")
                         continue
                     # 처음 등록하는 사이트의 기존 글은 아직 모집 중이거나 앞으로 일정이 있는 것만 앱에 넣는다
                     if baseline_only and not (
-                            (dl and dl >= today) or (last and last >= today and not (contest and dl))):
+                            (dl and dl >= today) or (not dl and last and last >= today)):
                         arc_keys.add((name, k))
                         continue
-                    arc["items"].append({
-                        "site": name, "category": category_of(site, it["title"]),
-                        "key": k, "title": it["title"], "link": link, "info": info,
-                        "found": now.strftime("%Y-%m-%d %H:%M"),
-                        "deadline": dl,
-                        "last_date": last,
-                        # 카드/표 형태 목록에 '모집마감'·'Closed' 배지가 붙어 있으면 마감으로
-                        "closed": bool(site.get("row_detail") and CARD_CLOSED_RE.search(text or "")),
-                    })
+                    arc["items"].append(post)
                     arc_keys.add((name, k))
                 if it in relevant and notify:
-                    send(format_msg(site, it["title"], info), link, args.dry_run)
+                    send(format_msg(site, it["title"], info, it.get("cat"), card), link, args.dry_run)
                     total_new += 1
 
             cur = [kf(it) for it in items]
@@ -588,6 +864,11 @@ async def run(args) -> None:
     state["last_run"] = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
     if not args.dry_run:
         save_state(state)
+        n = merge_duplicates(arc, state["last_run"][:10])
+        if n:
+            print(f"중복 카드 {n}개 합침")
+        for x in arc["items"]:
+            x["fields"] = fields_of(x["title"], x["category"], x["site"])
         arc["updated"] = state["last_run"]
         arc["sites"] = site_status if not args.only else arc.get("sites", site_status)
         save_archive(arc)

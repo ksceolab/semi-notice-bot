@@ -84,8 +84,17 @@ python monitor.py           # 첫 실행(기준 저장)
 | `python monitor.py --dry-run` | 알림이나 저장 없이 결과만 화면에 출력 |
 | `python monitor.py --dry-run --notify-existing` | 지금 올라와 있는 관련 글로 알림 내용을 미리 보기 |
 | `python monitor.py --notify-existing` | 처음 등록하는 사이트의 기존 관련 글까지 알림 |
-| `python monitor.py --only SPTA` | 특정 사이트만 실행 |
+| `python monitor.py --only SPTA,고용24` | 특정 사이트만 실행 (쉼표로 여러 개) |
 | `python monitor.py --test` | 테스트 알림 보내기 |
+
+## 분류·중복 규칙
+
+- **분류**: 공정실습 / 부트캠프 / AI교육 / 온라인 / 공모전
+- **세부 분야**: 전공정, 후공정, 공정 전반, 설계, 소자·재료, 장비·설비, 계측·품질, AI·데이터, 임베디드·로봇 (`sites.py` 의 `FIELD_RULES`, 제목 기준)
+- **💳 내일배움카드**: 고용24·윈스펙 과정과, 글에 내일배움카드·KDT·국비라고 적힌 과정에 표시
+- **중복**: 같은 모집이 여러 사이트에 올라오면 카드 하나로 합치고 알림도 한 번만 보냄. 나머지는 카드의 '같은 공고'에 링크로 남음
+- 고용24 는 같은 온라인 강의가 매주 새로 열리므로, 한 과정으로 묶고 가장 빠른 모집 회차로 일정을 갱신
+- 규칙을 고친 뒤에는 `python tests/test_merge.py` 로 확인
 
 ## 사이트 추가·수정
 `sites.py`의 `SITES` 리스트에 `{"name": ..., "url": 목록주소, "item": 글링크 CSS선택자}`를 추가하면 됩니다.

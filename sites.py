@@ -14,6 +14,11 @@
 - snapshot  : True 면 화면을 다 그린 뒤 스크립트를 뺀 사본으로 읽음
 - pages     : 목록 2쪽, 3쪽… 주소 리스트 (글이 많은 사이트용)
 - contest_only: True 면 제목에 공모전·경진대회 같은 말이 있는 글만 (정부부처 공지처럼 다른 글이 섞인 게시판)
+- title_attr: 제목이 글자가 아니라 속성(aria-label 등)에 있을 때 그 속성 이름
+- title_strip: 제목에서 지울 정규식
+- card      : True 면 국민내일배움카드로 듣는 과정
+- refresh   : True 면 같은 과정이 계속 다시 열리는 곳. 마감일이 지나면 새 회차 일정으로 갱신
+- work24    : 고용24 훈련 검색어 리스트 (고용24 전용)
 - deadline_regex: 모집 마감일을 자동으로 못 찾는 사이트용. 첫 번째 괄호 그룹이 마감 날짜
 
 새 사이트를 추가하려면 아래 리스트에 dict 하나만 더 넣으면 됩니다.
@@ -35,6 +40,7 @@ DEFAULT_EXCLUDE = (
     r"진행중인 교육이 없습니다|게시물이 없습니다|"
     r"선발\s*(학생|결과|자|팀)|합격자|최종\s*결과|결과\s*(안내|발표)|수상|"
     r"마케팅|콘텐츠\s*제작|무역|물류|회계|세무|영상\s*편집|쇼핑몰|뷰티|요리|부동산|"
+    r"데이터\s*센터|건축|용접|금형|CNC|^(?!.*반도체).*(CATIA|카티아)|"
     r"마감(?!\s*임박)|모집\s*완료|접수\s*완료|종료"
 )
 
@@ -61,19 +67,35 @@ CONTEST_EXCLUDE = (
     r"영상|숏폼|쇼츠|UCC|포스터|웹툰|만화|캐릭터|디자인|이미지|필름|영화|사진|그림|미술|음악|음원|노래|작곡|콩쿠르|"
     r"수기|글짓기|글쓰기|독후감|문학|스토리|에세이|슬로건|네이밍|명칭|문구|표어|게임|e-?스포츠|댄스|맛|요리|레시피|패션|뷰티|"
     r"마케팅|광고|홍보|콘텐츠|어워[즈드]|관광|부동산|보험|모의\s*재판|"
-    r"초등|중학|고등학|중[·・]고|청소년|어린이|올림피아드|"
+    r"건축|인문|초등|중학|고등학|중[·・]고|청소년|어린이|올림피아드|"
     r"결과|발표|수상|시상|선정|심사|성료|개최\s*소식|과제|지원\s*사업|참여\s*기업|이용\s*신청|평가\s*위원|입찰|용역|"
     r"교육생|훈련생|(제작|양성)\s*과정|기초\s*교육|캠퍼스|부트캠프|영재|박람회|페스티벌|music|video|동아리|서포터즈|마감(?!\s*임박)|종료"
 )
 
 # AI 교육은 반도체 직무에 도움되는 것만: 제목에 AI 관련 말이 있으면 SEMI_JOB 말도 있어야 통과
 # (DBA·창업·보안·마케팅용 AI 같은 일반 AI 강의는 걸러짐). 사이트에 "ai_ok": True 를 주면 예외
-AI_TERMS = r"(?<![A-Za-z])AI(?![a-z])|인공지능|머신\s*러닝|딥\s*러닝|LLM|생성형|에이전트|데이터\s*(분석|사이언스|엔지니어)|파이썬|Python"
+AI_TERMS = r"(?<![A-Za-z])A[Ii](?![a-z])|인공지능|머신\s*러닝|딥\s*러닝|LLM|생성형|에이전트|데이터\s*(분석|사이언스|엔지니어)|파이썬|Python"
 SEMI_JOB = (
     r"반도체|공정|소자|회로|설계|SoC|칩|팹|FAB|웨이퍼|장비|설비|패키징|수율|품질|불량|제조|"
     r"스마트\s*팩토리|임베디드|온디바이스|피지컬|NPU|FPGA|Verilog|하드웨어|로봇|머신\s*비전|비전\s*검사|"
     r"MES|PLC|전자|디스플레이|이차\s*전지|배터리"
 )
+
+# 국민내일배움카드로 듣는 과정이라는 표시
+CARD_WORDS = r"내일\s*배움\s*카드|내배카|K-?\s*디지털\s*(트레이닝|기초)|K-?Digital|(?<![A-Za-z])KDT(?![A-Za-z])|(?<![A-Za-z])KDC(?![A-Za-z])|국비"
+
+# 세부 분야. 제목에 맞는 것이 모두 붙는다
+FIELD_RULES = [
+    ("전공정", r"전\s*공정|포토|photo|노광|리소|litho|식각|에칭|etch|증착|박막|depo|(?<![A-Za-z])(CVD|PVD|ALD|CMP)(?![A-Za-z])|확산|산화|이온\s*주입|세정|에피|웨이퍼|구조\s*형성|단위\s*공정|MOSCAP"),
+    ("후공정", r"후\s*공정|패키지|패키징|packag|pacakage|(?<![A-Za-z])PKG|assembly|어셈블리|본딩|bonding|(?<![A-Za-z])(TSV|HBM|EDS)(?![A-Za-z])|몰딩|반도체\s*테스트|테스트\s*(기술|엔지니어)|메모리\s*테스트"),
+    ("공정 전반", r"8대\s*공정|공정\s*(실습|기술|교육|엔지니어|실무|장비|체험|개론|이론|품질|기초|/)|제조\s*공정|핵심\s*공정|공정기술|클린룸|오픈팹|(?<![A-Za-z])FAB"),
+    ("설계", r"회로|설계|RTL|Verilog|(?<![A-Za-z])(SoC|FPGA|ASIC|IC|ADC|CDR|CMOS|RFIC|GPU|NPU|RISC|EDA|UVM|VLSI|SerDes)(?![A-Za-z])|Cadence|Synopsys|layout|팹리스|집적회로|아날로그|가속기|신호|transceiver"),
+    ("소자·재료", r"소자|전력\s*반도체|파워\s*반도체|GaN|SiC(?![A-Za-z])|HEMT|MOSFET|(?<![A-Za-z])(MOS|BJT|PN|DRAM|NAND)(?![A-Za-z])|메모리|나노|소재|재료|양자"),
+    ("장비·설비", r"장비|설비|(?<![A-Za-z])(PLC|HMI)(?![A-Za-z])|공장\s*자동화|유지\s*보수|진공|플라즈마|CATIA|카티아|기구\s*설계"),
+    ("계측·품질", r"계측|검사|측정|품질|수율|불량|신뢰성|결함|분석\s*장비|(?<![A-Za-z])MI(?![A-Za-z])"),
+    ("AI·데이터", r"(?<![A-Za-z])AI(?![a-z])|인공지능|데이터|(?<![A-Za-z])data(?![A-Za-z])|머신\s*러닝|딥\s*러닝|spotfire|파이썬|python|LLM|알고리즘"),
+    ("임베디드·로봇", r"임베디드|embedded|온디바이스|펌웨어|피지컬|로봇|드론|자율\s*주행|Cortex|RTOS|메이커"),
+]
 
 SITES = [
     # ---------------- 사용자가 지정한 곳 ----------------
@@ -417,7 +439,8 @@ SITES = [
         "title": "strong.title",
         "row_detail": True,
         "wait_for": "ul.card_list[data-role=program] > li.card_item strong.title",
-        "relevant": '반도체|소자|회로|집적|웨이퍼|공정기술|전자공학|임베디드|AI|인공지능|머신\\s*러닝|딥\\s*러닝|데이터|파이썬|Python',
+        "exclude": "사회로",
+        "relevant": '반도체|소자|회로|집적|웨이퍼|공정기술|전자공학|임베디드|AI|인공지능|머신\\s*러닝|딥\\s*러닝|파이썬|Python',
     },
     {
         "name": "K-MOOC 반도체 강좌 검색",
@@ -583,5 +606,105 @@ SITES = [
         "item": "a.clearfix[href*='/competition']",
         "title": "p.name",
         "wait_for": "a.clearfix p.name",
+    },
+    # ---------------- 국민내일배움카드 과정 / 교육 모음 플랫폼 ----------------
+    {
+        "name": "고용24 국민내일배움카드 훈련과정",
+        "category": "auto",
+        "card": True,
+        "ai_ok": True,
+        "url": "https://www.work24.go.kr/hr/a/a/1100/trnnCrsInf.do",
+        "work24": ["반도체", "패키징", "회로설계", "반도체 공정", "반도체 장비", "반도체 소자"],
+        "relevant": "반도체|8대\\s*공정|웨이퍼|패키지|패키징|회로\\s*설계|팹리스|Verilog|NPU|SoC|DRAM|PN\\s*junction|BJT|MOS|식각|증착|온디바이스",
+        "exclude": "용접|기능사|산업기사|기사\\s*(필기|실기|과정)|일반고|무선설비",
+    },
+    {
+        "name": "부트텐트 반도체·디스플레이",
+        "category": "auto",
+        "url": "https://boottent.com/camps/category/003/300",
+        "item": "a[href^='/camps/'][aria-label$='상세 보기']",
+        "title_attr": "aria-label",
+        "title_strip": "\\s*상세 보기$",
+        "relevant": ".{6,}",
+        "refresh": True,
+        "deadline_regex": "모집마감\\s*(20\\d\\d\\.\\d\\d\\.\\d\\d)",
+        "deadline_label": "마감",
+    },
+    {
+        "name": "부트텐트 로봇·스마트팩토리",
+        "category": "auto",
+        "url": "https://boottent.com/camps/category/003/310",
+        "item": "a[href^='/camps/'][aria-label$='상세 보기']",
+        "title_attr": "aria-label",
+        "title_strip": "\\s*상세 보기$",
+        "relevant": "반도체|설비|공정|PLC|수율|디스플레이|임베디드",
+        "refresh": True,
+        "deadline_regex": "모집마감\\s*(20\\d\\d\\.\\d\\d\\.\\d\\d)",
+        "deadline_label": "마감",
+    },
+    {
+        "name": "윈스펙 반도체·디스플레이(내일배움카드)",
+        "category": "온라인",
+        "card": True,
+        "ai_ok": True,
+        "url": "https://winspec.co.kr/lectures/category/digital/semiconductor-display",
+        "item": "a.card-link[href^='/lectures/']",
+        "title_attr": "aria-label",
+        "title_strip": "\\s*상세 보기$",
+        "relevant": ".{6,}",
+        "refresh": True,
+        "deadline_regex": "모집기간\\s*([\\d/]+[^~]{0,6}~\\s*\\d{1,2}/\\d{1,2})",
+    },
+    {
+        "name": "온오프믹스(반도체)",
+        "category": "auto",
+        "url": "https://onoffmix.com/event/main/?s=%EB%B0%98%EB%8F%84%EC%B2%B4",
+        "item": "article.event_area:not(.adv_list)",
+        "title": "h5.title",
+        "title_attr": "title",
+        "row_detail": True,
+        "relevant": "반도체|회로|패키지|패키징",
+        "exclude": "아두이노|수요\\s*기업|산업\\s*전망",
+        "deadline_regex": "(\\d{1,2}\\.\\d{1,2})\\s*\\([월화수목금토일]\\)",
+        "deadline_label": "시작일",
+    },
+    {
+        "name": "잡아바 취업교육(경기도)",
+        "category": "auto",
+        "url": "https://job.gg.go.kr/empmEdu/list.do",
+        "item": "a.jb-poster",
+        "title": ".jb-poster__title",
+        "relevant": "반도체|회로|패키징|공정|PLC|설비",
+    },
+    {
+        "name": "요즘것들 교육",
+        "category": "auto",
+        "url": "https://www.allforyoung.com/posts/education",
+        "item": "a[href^='/posts/']:has(h3)",
+        "title": "h3",
+        "relevant": "반도체|회로|패키징|공정|온디바이스|임베디드",
+    },
+    # ---------------- 공모전 플랫폼 추가 ----------------
+    {
+        "name": "요즘것들 공모전",
+        "category": "공모전",
+        "url": "https://www.allforyoung.com/posts/contest",
+        "item": "a[href^='/posts/']:has(h3)",
+        "title": "h3",
+    },
+    {
+        "name": "데브이벤트 해커톤·공모전",
+        "category": "공모전",
+        "url": "https://devevent.app/topics/hackathon",
+        "item": "a[href*='/event/detail/']",
+    },
+    {
+        "name": "온오프믹스 공모전",
+        "category": "공모전",
+        "contest_only": True,
+        "url": "https://onoffmix.com/event/main/?c=105",
+        "item": "article.event_area:not(.adv_list)",
+        "title": "h5.title",
+        "title_attr": "title",
     },
 ]
