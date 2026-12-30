@@ -1,6 +1,50 @@
 {
  "items": [
   {
+   "site": "차세대반도체 컨소시엄(인하대 주관) 공지",
+   "category": "공정실습",
+   "key": "[인하대]인하혁신스쿨(ai활용python기반데이터분석&머신러닝입문)교육수강생...",
+   "title": "[인하대] 인하혁신스쿨(AI 활용 Python 기반 데이터 분석 & 머신러닝 입문)교육 수강생...",
+   "link": "https://ngscc.kr/sub/sub04_01.php?boardid=notice&mode=view&idx=126&sk=&sw=&offset=&category=%EC%B0%A8%EC%84%B8%EB%8C%80%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%BB%A8%EC%86%8C%EC%8B%9C%EC%97%84%28%EA%B3%B5%ED%86%B5%29",
+   "info": [
+    "📝 모집 | 신청기간 : 2027년 1월 5일(화) ~ 1월 11일(월)",
+    "📅 교육 | 교육기간: 2027년 1월 18일(월) ~ 22일(금), 총 20시간",
+    "👥 대상 | 선발대상: 인하대학교 공과대학에 재학중인 학생",
+    "📍 장소 | 교육장소: 온라인 강의(ZOOM)",
+    "🔢 인원 | 모집인원: 30명 내외 교육기간: 2027년 1월 18일(월) ~ 22일(금), 총 20시간"
+   ],
+   "found": "2026-12-30 21:31",
+   "deadline": "2027-01-11",
+   "last_date": "2027-01-18",
+   "card": false,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "AI·데이터"
+   ]
+  },
+  {
+   "site": "링커리어 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[2027ai캠퍼스]로봇의두뇌를개발하라｜nvidia피지컬ai·자율주행·통합관제3기",
+   "title": "[2027 AI캠퍼스] 로봇의 두뇌를 개발하라｜NVIDIA 피지컬 AI·자율주행·통합관제 3기",
+   "link": "https://linkareer.com/activity/300014",
+   "info": [
+    "📝 모집 | 접수기간 2026.12.21 ~ 2027.01.18",
+    "🔢 인원 | 모집인원 00명"
+   ],
+   "found": "2026-12-30 21:31",
+   "deadline": "2027-01-18",
+   "last_date": "2027-01-18",
+   "card": true,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "AI·데이터",
+    "임베디드·로봇"
+   ]
+  },
+  {
    "site": "부트텐트 반도체·디스플레이",
    "category": "온라인",
    "key": "코멘토반도체저수율개선업무에대한직무경험하기78차",
@@ -2478,7 +2522,9 @@
    "fields": [
     "AI·데이터",
     "임베디드·로봇"
-   ]
+   ],
+   "also": [],
+   "always": false
   },
   {
    "site": "온오프믹스(반도체)",
@@ -3354,7 +3400,7 @@
    ],
    "found": "2026-12-16 14:54",
    "deadline": "2027-01-20",
-   "last_date": "2027-02-26",
+   "last_date": "2027-01-20",
    "card": true,
    "always": false,
    "closed": false,
@@ -3438,6 +3484,10 @@
     {
      "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
      "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001"
+    },
+    {
+     "site": "부트텐트 반도체·디스플레이",
+     "link": "https://boottent.com/camps/korchamhrd-ondeviceaisw_20261219044934810"
     }
    ],
    "fields": [
@@ -3566,6 +3616,33 @@
   {
    "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
    "category": "부트캠프",
+   "key": "[팹리스산업협회/텔레칩스]ai시스템반도체설계(2기)(평균취업률85%,지인추천최다과정)",
+   "title": "[팹리스산업협회/텔레칩스] AI 시스템반도체 설계(2기) (평균취업률 85%, 지인추천 최다과정)",
+   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
+   "info": [
+    "📝 모집 | 시작일 7.7",
+    "📅 7.7 (화) ~ 2.3 (수)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": "2026-07-07",
+   "last_date": "2027-02-03",
+   "closed": true,
+   "card": false,
+   "fields": [
+    "설계",
+    "AI·데이터"
+   ],
+   "also": [
+    {
+     "site": "온오프믹스(반도체)",
+     "link": "https://onoffmix.com/event/343524"
+    }
+   ],
+   "always": false
+  },
+  {
+   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
+   "category": "부트캠프",
    "key": "[임베디드/펌웨어]온디바이스aisw개발(2기)(sw최근수료과정96.6%취업)",
    "title": "[임베디드/펌웨어] 온디바이스 AI SW개발(2기) (SW 최근 수료 과정 96.6% 취업)",
    "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
@@ -3580,25 +3657,6 @@
    "fields": [
     "AI·데이터",
     "임베디드·로봇"
-   ]
-  },
-  {
-   "site": "대한상의 서울기술교육센터 취업연계과정(팹리스·반도체)",
-   "category": "부트캠프",
-   "key": "[팹리스산업협회/텔레칩스]ai시스템반도체설계(2기)(평균취업률85%,지인추천최다과정)",
-   "title": "[팹리스산업협회/텔레칩스] AI 시스템반도체 설계(2기) (평균취업률 85%, 지인추천 최다과정)",
-   "link": "https://www.kccistc.net/education/professionalSkillEduList.do?rootMenuId=3916&menuId=3922&mojip_cd=111001",
-   "info": [
-    "📅 교육 | 교육기간: 2026.09.01~2027.03.31(7개월, 980시간)"
-   ],
-   "found": "2026-12-16 14:54",
-   "deadline": null,
-   "last_date": "2027-03-31",
-   "closed": true,
-   "card": false,
-   "fields": [
-    "설계",
-    "AI·데이터"
    ]
   },
   {
@@ -4828,7 +4886,7 @@
    ]
   }
  ],
- "updated": "2026-12-30 12:20",
+ "updated": "2026-12-30 21:36",
  "sites": [
   {
    "name": "렛유인 공지",
