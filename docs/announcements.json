@@ -1,6 +1,27 @@
 {
  "items": [
   {
+   "site": "부트텐트 반도체·디스플레이",
+   "category": "온라인",
+   "key": "코멘토반도체저수율개선업무에대한직무경험하기78차",
+   "title": "코멘토 반도체 저수율 개선 업무에 대한 직무 경험하기 78차",
+   "link": "https://boottent.com/camps/comento-defect_20261206022926288",
+   "info": [
+    "📝 모집 | 모집마감 2027.01.14",
+    "📅 교육 | 요일시간 일 / 19:00 ~ 21:00",
+    "💰 비용 | 수강료 & 지원금 교육과정의 비용 및 결제 관련 정보를 안내한다. 필요 시 정부지원 과정 안내와 고용24 참고 링크를 함께 제공한다."
+   ],
+   "found": "2026-12-30 12:18",
+   "deadline": "2027-01-14",
+   "last_date": "2027-01-14",
+   "card": true,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "계측·품질"
+   ]
+  },
+  {
    "site": "렛유인 국비교육(내일도)",
    "category": "공정실습",
    "key": "[반도체후공정입문:밸류체인및advancedpkg기술이해]권장커리큘럼",
@@ -478,36 +499,6 @@
    "closed": false,
    "fields": [
     "기타"
-   ]
-  },
-  {
-   "site": "고용24 국민내일배움카드 훈련과정",
-   "category": "부트캠프",
-   "key": "physicalai활용반도체패키지설계및앤시스(ansys)cae해석엔지니어링스쿨@구디아카데미#2",
-   "title": "Physical AI 활용 반도체패키지 설계 및 앤시스(Ansys) CAE 해석 엔지니어링 스쿨",
-   "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20260000581208&tracseTme=2&crseTracseSe=C0061&trainstCstmrId=500020028075",
-   "info": [
-    "📝 모집 | 모집중 · 개강 2026-12-30 전까지 신청",
-    "📅 교육 | 2026-12-30 ~ 2027-07-02 (125일, 총1000시간)",
-    "👥 유형 | K-디지털트레이닝(AI캠퍼스)",
-    "📍 장소 | 서울 금천구 · 구디아카데미",
-    "💰 비용 | 본인부담 원문 확인 (내일배움카드)"
-   ],
-   "found": "2026-12-29 19:06",
-   "deadline": "2026-12-29",
-   "last_date": "2026-12-29",
-   "card": true,
-   "closed": false,
-   "also": [
-    {
-     "site": "부트텐트 반도체·디스플레이",
-     "link": "https://boottent.com/camps/gudi-ansysphysicalaipackage_20261127204410435"
-    }
-   ],
-   "fields": [
-    "후공정",
-    "설계",
-    "AI·데이터"
    ]
   },
   {
@@ -1128,34 +1119,6 @@
   },
   {
    "site": "부트텐트 반도체·디스플레이",
-   "category": "온라인",
-   "key": "윈스펙반도체실무온라인실습과정(소자+핵심공정)",
-   "title": "윈스펙 반도체 실무 온라인 실습 과정(소자+핵심공정)",
-   "link": "https://boottent.com/camps/winspec-semiconductordevice_20240131100016",
-   "info": [
-    "📝 모집 | 모집마감 2026.12.29",
-    "📅 교육 | 요일시간 개별 자유 학습 / 일2시간 학습 권장",
-    "💰 비용 | 수강료 & 지원금 교육과정의 비용 및 결제 관련 정보를 안내한다. 필요 시 정부지원 과정 안내와 고용24 참고 링크를 함께 제공한다."
-   ],
-   "found": "2026-12-29 19:06",
-   "deadline": "2026-12-29",
-   "last_date": "2026-12-29",
-   "card": true,
-   "closed": false,
-   "fields": [
-    "공정 전반",
-    "소자·재료"
-   ],
-   "also": [
-    {
-     "site": "윈스펙 반도체·디스플레이(내일배움카드)",
-     "link": "https://winspec.co.kr/lectures/713"
-    }
-   ],
-   "always": true
-  },
-  {
-   "site": "부트텐트 반도체·디스플레이",
    "category": "부트캠프",
    "key": "한국폴리텍대학하이테크과정2027학년도",
    "title": "한국폴리텍대학 하이테크과정 2027학년도",
@@ -1262,6 +1225,64 @@
     "공정 전반",
     "AI·데이터"
    ]
+  },
+  {
+   "site": "고용24 국민내일배움카드 훈련과정",
+   "category": "부트캠프",
+   "key": "physicalai활용반도체패키지설계및앤시스(ansys)cae해석엔지니어링스쿨@구디아카데미#2",
+   "title": "Physical AI 활용 반도체패키지 설계 및 앤시스(Ansys) CAE 해석 엔지니어링 스쿨",
+   "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20260000581208&tracseTme=2&crseTracseSe=C0061&trainstCstmrId=500020028075",
+   "info": [
+    "📝 모집 | 모집중 · 개강 2026-12-30 전까지 신청",
+    "📅 교육 | 2026-12-30 ~ 2027-07-02 (125일, 총1000시간)",
+    "👥 유형 | K-디지털트레이닝(AI캠퍼스)",
+    "📍 장소 | 서울 금천구 · 구디아카데미",
+    "💰 비용 | 본인부담 원문 확인 (내일배움카드)"
+   ],
+   "found": "2026-12-29 19:06",
+   "deadline": "2026-12-29",
+   "last_date": "2026-12-29",
+   "card": true,
+   "closed": false,
+   "also": [
+    {
+     "site": "부트텐트 반도체·디스플레이",
+     "link": "https://boottent.com/camps/gudi-ansysphysicalaipackage_20261127204410435"
+    }
+   ],
+   "fields": [
+    "후공정",
+    "설계",
+    "AI·데이터"
+   ]
+  },
+  {
+   "site": "부트텐트 반도체·디스플레이",
+   "category": "온라인",
+   "key": "윈스펙반도체실무온라인실습과정(소자+핵심공정)",
+   "title": "윈스펙 반도체 실무 온라인 실습 과정(소자+핵심공정)",
+   "link": "https://boottent.com/camps/winspec-semiconductordevice_20240131100016",
+   "info": [
+    "📝 모집 | 모집마감 2026.12.29",
+    "📅 교육 | 요일시간 개별 자유 학습 / 일2시간 학습 권장",
+    "💰 비용 | 수강료 & 지원금 교육과정의 비용 및 결제 관련 정보를 안내한다. 필요 시 정부지원 과정 안내와 고용24 참고 링크를 함께 제공한다."
+   ],
+   "found": "2026-12-29 19:06",
+   "deadline": "2026-12-29",
+   "last_date": "2026-12-29",
+   "card": true,
+   "closed": false,
+   "fields": [
+    "공정 전반",
+    "소자·재료"
+   ],
+   "also": [
+    {
+     "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+     "link": "https://winspec.co.kr/lectures/713"
+    }
+   ],
+   "always": true
   },
   {
    "site": "대한상의 경기인력개발원 취업연계과정",
@@ -2797,24 +2818,6 @@
    ]
   },
   {
-   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
-   "category": "온라인",
-   "key": "신호처리디지털회로설계",
-   "title": "신호처리 디지털 회로설계",
-   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "info": [
-    "📝 모집 | 강의일자 /신청기간: 2027-01-04 ~ 2027-01-06 2026-12-07 ~ 2026-12-29"
-   ],
-   "found": "2026-12-16 14:57",
-   "deadline": "2026-12-29",
-   "last_date": "2027-01-06",
-   "closed": false,
-   "card": false,
-   "fields": [
-    "설계"
-   ]
-  },
-  {
    "site": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "category": "온라인",
    "key": "집적회로기초실무교육(fullcustomic설계_layout)",
@@ -3000,6 +3003,24 @@
    "fields": [
     "AI·데이터",
     "임베디드·로봇"
+   ]
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "신호처리디지털회로설계",
+   "title": "신호처리 디지털 회로설계",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-04 ~ 2027-01-06 2026-12-07 ~ 2026-12-29"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": "2026-12-29",
+   "last_date": "2027-01-06",
+   "closed": false,
+   "card": false,
+   "fields": [
+    "설계"
    ]
   },
   {
@@ -3291,76 +3312,6 @@
   {
    "site": "고용24 국민내일배움카드 훈련과정",
    "category": "공정실습",
-   "key": "반도체제조공정실무엔지니어양성과정@더인에듀학원#3",
-   "title": "반도체 제조공정 실무 엔지니어 양성과정",
-   "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000535413&tracseTme=3&crseTracseSe=C0061&trainstCstmrId=500034282935",
-   "info": [
-    "📝 모집 | 모집중 · 개강 2026-12-30 전까지 신청",
-    "📅 교육 | 2026-12-30 ~ 2027-01-29 (21일, 총168시간)",
-    "👥 유형 | 국민내일배움카드(구직자), 재직자도 수강 가능!",
-    "📍 장소 | 서울 강남구 · 더인에듀학원",
-    "💰 비용 | 본인부담 472,780 원 ‘일반 훈련생’ 참여 유형 본인부담금액입니다. 상세한 내용은 하단의 \"본인부담액보기\" 를 통해 확인하시기 바랍니다. (내일배움카드)"
-   ],
-   "found": "2026-12-16 14:54",
-   "deadline": "2026-12-29",
-   "last_date": "2026-12-29",
-   "card": true,
-   "closed": false,
-   "also": [
-    {
-     "site": "링커리어 검색(반도체 공정)",
-     "link": "https://linkareer.com/activity/366212"
-    },
-    {
-     "site": "링커리어 교육(AI·반도체)",
-     "link": "https://linkareer.com/activity/366212"
-    },
-    {
-     "site": "온오프믹스(반도체)",
-     "link": "https://onoffmix.com/event/353870"
-    }
-   ],
-   "fields": [
-    "공정 전반"
-   ]
-  },
-  {
-   "site": "고용24 국민내일배움카드 훈련과정",
-   "category": "온라인",
-   "key": "반도체핵심공정온라인실습입문:소자부터증착까지@윈스펙원격평생교육원",
-   "title": "반도체 핵심공정 온라인 실습 입문: 소자부터 증착까지",
-   "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000539881&tracseTme=66&crseTracseSe=C0105&trainstCstmrId=500034225481",
-   "info": [
-    "📝 모집 | 모집중 · 개강 2026-12-30 전까지 신청",
-    "📅 교육 | 2026-12-30 ~ 2027-01-29 (31일, 총35시간)",
-    "👥 유형 | 디지털 기초역량훈련, 원격훈련(인터넷)",
-    "📍 장소 | 온라인 · 윈스펙원격평생교육원",
-    "💰 비용 | 본인부담 42,350 원 본인부담금액입니다. 상세한 내용은 하단의 \"본인부담액보기\" 를 통해 확인하시기 바랍니다. (내일배움카드)"
-   ],
-   "found": "2026-12-16 14:54",
-   "deadline": "2026-12-29",
-   "last_date": "2026-12-29",
-   "card": true,
-   "closed": false,
-   "also": [
-    {
-     "site": "링커리어 검색(반도체 공정)",
-     "link": "https://linkareer.com/activity/371217"
-    },
-    {
-     "site": "윈스펙 반도체·디스플레이(내일배움카드)",
-     "link": "https://winspec.co.kr/lectures/1970"
-    }
-   ],
-   "fields": [
-    "전공정",
-    "소자·재료"
-   ],
-   "always": false
-  },
-  {
-   "site": "고용24 국민내일배움카드 훈련과정",
-   "category": "공정실습",
    "key": "(산대특)반도체공정장비및소자제작전문인력양성과정2차@한밭대학교#1",
    "title": "(산대특) 반도체 공정장비 및 소자제작 전문인력 양성과정 2차",
    "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20263001559648&tracseTme=1&crseTracseSe=C0061&trainstCstmrId=500020047057",
@@ -3386,6 +3337,43 @@
     "공정 전반",
     "소자·재료",
     "장비·설비"
+   ]
+  },
+  {
+   "site": "고용24 국민내일배움카드 훈련과정",
+   "category": "공정실습",
+   "key": "반도체제조공정실무엔지니어양성과정@더인에듀학원#1",
+   "title": "반도체 제조공정 실무 엔지니어 양성과정",
+   "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20260000579914&tracseTme=1&crseTracseSe=C0061&trainstCstmrId=500034282935",
+   "info": [
+    "📝 모집 | 모집중 · 개강 2027-01-21 전까지 신청",
+    "📅 교육 | 2027-01-21 ~ 2027-02-26 (21일, 총168시간)",
+    "👥 유형 | 국민내일배움카드(구직자), 재직자도 수강 가능!",
+    "📍 장소 | 서울 강남구 · 더인에듀학원",
+    "💰 비용 | 본인부담 587,860 원 ‘일반 훈련생’ 참여 유형 본인부담금액입니다. 상세한 내용은 하단의 \"본인부담액보기\" 를 통해 확인하시기 바랍니다. (내일배움카드)"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": "2027-01-20",
+   "last_date": "2027-02-26",
+   "card": true,
+   "always": false,
+   "closed": false,
+   "also": [
+    {
+     "site": "링커리어 검색(반도체 공정)",
+     "link": "https://linkareer.com/activity/366212"
+    },
+    {
+     "site": "링커리어 교육(AI·반도체)",
+     "link": "https://linkareer.com/activity/366212"
+    },
+    {
+     "site": "온오프믹스(반도체)",
+     "link": "https://onoffmix.com/event/353870"
+    }
+   ],
+   "fields": [
+    "공정 전반"
    ]
   },
   {
@@ -3428,7 +3416,8 @@
    "fields": [
     "설계",
     "AI·데이터"
-   ]
+   ],
+   "always": false
   },
   {
    "site": "링커리어 교육(AI·반도체)",
@@ -3454,6 +3443,44 @@
    "fields": [
     "AI·데이터",
     "임베디드·로봇"
+   ],
+   "always": false
+  },
+  {
+   "site": "부트텐트 반도체·디스플레이",
+   "category": "온라인",
+   "key": "윈스펙원격평생교육원반도체핵심공정온라인실습입문:소자부터증착까지",
+   "title": "윈스펙원격평생교육원 반도체 핵심공정 온라인 실습 입문: 소자부터 증착까지",
+   "link": "https://boottent.com/camps/winspec-mosfet_20251001112834",
+   "info": [
+    "📝 모집 | 모집마감 2027.01.05 15:00",
+    "📅 교육 | 요일시간 개별 자유 학습 / 일2시간 학습 권장",
+    "💰 비용 | 수강료 & 지원금 교육과정의 비용 및 결제 관련 정보를 안내한다. 필요 시 정부지원 과정 안내와 고용24 참고 링크를 함께 제공한다.",
+    "🔢 인원 | 모집정원 50명"
+   ],
+   "found": "2026-12-16 14:54",
+   "deadline": "2027-01-05",
+   "last_date": "2027-01-05",
+   "card": true,
+   "always": false,
+   "closed": false,
+   "also": [
+    {
+     "site": "고용24 국민내일배움카드 훈련과정",
+     "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000539881&tracseTme=66&crseTracseSe=C0105&trainstCstmrId=500034225481"
+    },
+    {
+     "site": "링커리어 검색(반도체 공정)",
+     "link": "https://linkareer.com/activity/371217"
+    },
+    {
+     "site": "윈스펙 반도체·디스플레이(내일배움카드)",
+     "link": "https://winspec.co.kr/lectures/1970"
+    }
+   ],
+   "fields": [
+    "전공정",
+    "소자·재료"
    ]
   },
   {
@@ -4801,7 +4828,7 @@
    ]
   }
  ],
- "updated": "2026-12-29 22:25",
+ "updated": "2026-12-30 12:20",
  "sites": [
   {
    "name": "렛유인 공지",
@@ -5070,25 +5097,25 @@
   {
    "name": "소통24 공모전(정부부처 통합)",
    "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "산업통상부 공지",
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "공공데이터포털 공지(행정안전부)",
    "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
