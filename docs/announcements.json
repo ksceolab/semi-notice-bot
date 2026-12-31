@@ -2,6 +2,30 @@
  "items": [
   {
    "site": "부트텐트 로봇·스마트팩토리",
+   "category": "AI교육",
+   "key": "한국직업능력교육원[27년기업공채대비]ai·iotmcu임베디드펌웨어실무(stm32·esp32)",
+   "title": "한국직업능력교육원 [27년 기업공채대비] AI·IoT MCU 임베디드 펌웨어 실무(STM32·ESP32)",
+   "link": "https://boottent.com/camps/ktechedu-mcu_20261115045214568",
+   "info": [
+    "📝 모집 | 모집마감 2027.01.04",
+    "📅 교육 | 요일시간 월, 화, 수, 목, 금 / 9:00 ~ 17:40",
+    "👥 대상 | 지원 자격 및 수강 신청에 대한 문의는 고용센터(대표번호 1350)로 문의해 주세요 :)",
+    "💰 비용 | 수강료 & 지원금 교육과정의 비용 및 결제 관련 정보를 안내한다. 필요 시 정부지원 과정 안내와 고용24 참고 링크를 함께 제공한다.",
+    "🔢 인원 | 모집정원 24명"
+   ],
+   "found": "2026-12-31 12:33",
+   "deadline": "2027-01-04",
+   "last_date": "2027-01-04",
+   "card": true,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "AI·데이터",
+    "임베디드·로봇"
+   ]
+  },
+  {
+   "site": "부트텐트 로봇·스마트팩토리",
    "category": "부트캠프",
    "key": "한국직업능력교육원스마트팩토리(plc,hmi)기반iot구축및서보제어실무자양성",
    "title": "한국직업능력교육원 스마트팩토리(PLC,HMI) 기반 IoT 구축 및 서보제어 실무자 양성",
@@ -4909,12 +4933,12 @@
    ]
   }
  ],
- "updated": "2026-12-31 05:08",
+ "updated": "2026-12-31 12:35",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -4926,7 +4950,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -5034,7 +5058,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "부트캠프"
   },
   {
@@ -5112,7 +5136,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": true,
+   "ok": false,
    "category": "auto"
   },
   {
@@ -5130,37 +5154,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
@@ -5178,25 +5202,25 @@
   {
    "name": "소통24 공모전(정부부처 통합)",
    "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "산업통상부 공지",
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "공공데이터포털 공지(행정안전부)",
    "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
@@ -5232,7 +5256,7 @@
   {
    "name": "콘테스트코리아(학문·과학·IT)",
    "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
@@ -5244,7 +5268,7 @@
   {
    "name": "씽유 공모전",
    "url": "https://thinkyou.co.kr/contest/?page=1&pagesize=45",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
