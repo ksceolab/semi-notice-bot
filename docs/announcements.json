@@ -1,6 +1,44 @@
 {
  "items": [
   {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "반도체칩및패키징공정이론",
+   "title": "반도체 칩 및 패키징 공정이론",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-02-10 ~ 2027-02-11 2027-01-06 ~ 2027-02-03"
+   ],
+   "found": "2026-12-31 21:53",
+   "deadline": "2027-02-03",
+   "last_date": "2027-02-11",
+   "card": false,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "후공정"
+   ]
+  },
+  {
+   "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
+   "category": "온라인",
+   "key": "rf송수신기회로및시스템기본",
+   "title": "RF 송수신기 회로 및 시스템 기본",
+   "link": "https://www.idec.or.kr/edu/apply/list/?&type=list",
+   "info": [
+    "📝 모집 | 강의일자 /신청기간: 2027-01-27 ~ 2027-01-29 2027-01-04 ~ 2027-01-24"
+   ],
+   "found": "2026-12-31 21:53",
+   "deadline": "2027-01-24",
+   "last_date": "2027-01-29",
+   "card": false,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "설계"
+   ]
+  },
+  {
    "site": "부트텐트 로봇·스마트팩토리",
    "category": "AI교육",
    "key": "한국직업능력교육원[27년기업공채대비]ai·iotmcu임베디드펌웨어실무(stm32·esp32)",
@@ -1908,7 +1946,18 @@
    "card": false,
    "fields": [
     "AI·데이터"
-   ]
+   ],
+   "also": [
+    {
+     "site": "위비티 공모전(SW·IT)",
+     "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113148"
+    },
+    {
+     "site": "콘테스트코리아(학문·과학·IT)",
+     "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612220041"
+    }
+   ],
+   "always": false
   },
   {
    "site": "링커리어 공모전",
@@ -4933,12 +4982,12 @@
    ]
   }
  ],
- "updated": "2026-12-31 12:35",
+ "updated": "2026-12-31 21:57",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -4950,7 +4999,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "공정실습"
   },
   {
@@ -5058,7 +5107,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": false,
+   "ok": true,
    "category": "부트캠프"
   },
   {
@@ -5136,7 +5185,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": false,
+   "ok": true,
    "category": "auto"
   },
   {
@@ -5154,37 +5203,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": false,
+   "ok": true,
    "category": "온라인"
   },
   {
@@ -5202,25 +5251,25 @@
   {
    "name": "소통24 공모전(정부부처 통합)",
    "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "산업통상부 공지",
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
    "name": "공공데이터포털 공지(행정안전부)",
    "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
@@ -5256,7 +5305,7 @@
   {
    "name": "콘테스트코리아(학문·과학·IT)",
    "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
@@ -5268,7 +5317,7 @@
   {
    "name": "씽유 공모전",
    "url": "https://thinkyou.co.kr/contest/?page=1&pagesize=45",
-   "ok": false,
+   "ok": true,
    "category": "공모전"
   },
   {
