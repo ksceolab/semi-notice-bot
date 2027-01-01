@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "site": "온오프믹스 공모전",
+   "category": "공모전",
+   "key": "zenprepglobalaimarketingchallenge",
+   "title": "ZENprep Global AI Marketing Challenge",
+   "link": "https://onoffmix.com/event/354655",
+   "info": [
+    "👥 대상 | 원문에서 확인 필요"
+   ],
+   "found": "2027-01-01 12:44",
+   "deadline": null,
+   "last_date": null,
+   "card": false,
+   "always": false,
+   "closed": false,
+   "fields": [
+    "AI·데이터"
+   ]
+  },
+  {
    "site": "온오프믹스(반도체)",
    "category": "부트캠프",
    "key": "[국비교육][telechips,넥스트칩]ai시스템반도체설계2기채용연계과정모집",
@@ -3305,28 +3324,6 @@
    ]
   },
   {
-   "site": "캠퍼스픽 교육(AI·반도체)",
-   "category": "부트캠프",
-   "key": "[전액무료]피지컬i·온디바이스ai부트캠프12월개강(서울/대전/울산)",
-   "title": "[전액무료]피지컬I·온디바이스 AI 부트캠프 12월개강(서울/대전/울산)",
-   "link": "https://www.campuspick.com/education/view?id=37385",
-   "info": [
-    "📅 교육 | ✔ 개강일 : 2026.12.21(월) 예정",
-    "👥 대상 | ✔ 지원 대상 : IT / AI 분야 취업 및 이직을 희망하는 누구나 (전공 무관)",
-    "📍 장소 | ✔ 교육 장소 : 대전캠퍼스 (대전광역시 중구 중앙로 137번길 36, NC백화점 인근)",
-    "💰 비용 | ✔ 수강료 전액 무료 (정부 지원 100%, 개인 부담금 0원)"
-   ],
-   "found": "2026-12-16 14:57",
-   "deadline": null,
-   "last_date": "2026-12-21",
-   "closed": true,
-   "card": false,
-   "fields": [
-    "AI·데이터",
-    "임베디드·로봇"
-   ]
-  },
-  {
    "site": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "category": "온라인",
    "key": "차세대무선통신및레이더를위한위상배열시스템및rfic의이해",
@@ -3614,6 +3611,28 @@
    "card": false,
    "fields": [
     "설계"
+   ]
+  },
+  {
+   "site": "캠퍼스픽 교육(AI·반도체)",
+   "category": "부트캠프",
+   "key": "[전액무료]피지컬i·온디바이스ai부트캠프12월개강(서울/대전/울산)",
+   "title": "[전액무료]피지컬I·온디바이스 AI 부트캠프 12월개강(서울/대전/울산)",
+   "link": "https://www.campuspick.com/education/view?id=37385",
+   "info": [
+    "📅 교육 | ✔ 개강일 : 2026.12.21(월) 예정",
+    "👥 대상 | ✔ 지원 대상 : IT / AI 분야 취업 및 이직을 희망하는 누구나 (전공 무관)",
+    "📍 장소 | ✔ 교육 장소 : 대전캠퍼스 (대전광역시 중구 중앙로 137번길 36, NC백화점 인근)",
+    "💰 비용 | ✔ 수강료 전액 무료 (정부 지원 100%, 개인 부담금 0원)"
+   ],
+   "found": "2026-12-16 14:57",
+   "deadline": null,
+   "last_date": "2026-12-21",
+   "closed": true,
+   "card": false,
+   "fields": [
+    "AI·데이터",
+    "임베디드·로봇"
    ]
   },
   {
@@ -4539,27 +4558,6 @@
   },
   {
    "site": "SPTA 반도체공정기술교육원",
-   "key": "[추가모집]12월구조형성공정실습",
-   "title": "[추가모집] 12월 구조형성공정실습",
-   "link": "https://www.sptakorea.com/post/추가모집-12월-구조형성공정실습",
-   "info": [
-    "💰 비용 | ■ 교육비 : 재학생, 구직자 70만 / 재직자 130만",
-    "🔢 인원 | ■ 모집인원 : 6명 (선착선 마감)",
-    "📅 12월 7일",
-    "📅 구조형성 공정 실습 2026.12.14(월)~12.16(수)"
-   ],
-   "found": "2026-12-16 14:10",
-   "deadline": null,
-   "closed": true,
-   "last_date": "2026-12-16",
-   "category": "공정실습",
-   "card": false,
-   "fields": [
-    "전공정"
-   ]
-  },
-  {
-   "site": "SPTA 반도체공정기술교육원",
    "key": "[온라인예약-교육신청일정안내]",
    "title": "[온라인 예약 - 교육 신청 일정 안내]",
    "link": "https://www.sptakorea.com/post/온라인-예약-교육-신청-일정-안내",
@@ -4598,27 +4596,6 @@
    ]
   },
   {
-   "site": "SPTA 반도체공정기술교육원",
-   "key": "[추가모집]12월포토공정실습",
-   "title": "[추가모집] 12월 포토공정실습",
-   "link": "https://www.sptakorea.com/post/추가모집-12월-포토공정실습",
-   "info": [
-    "💰 비용 | ■ 교육비 : 재학생, 구직자 25만 / 재직자 40만",
-    "📅 11월 17일",
-    "📅 포토 공정 실습 2026.12.20(일)",
-    "📅 11.18 (수) 오전 9시 00분~ 온라인 예약 선착순 마감"
-   ],
-   "found": "2026-12-16 14:10",
-   "deadline": null,
-   "closed": true,
-   "last_date": "2026-12-20",
-   "category": "공정실습",
-   "card": false,
-   "fields": [
-    "전공정"
-   ]
-  },
-  {
    "site": "KSIA 반도체아카데미 공지",
    "key": "[홍보]한국폴리텍대학성남캠퍼스반도체하이테크과정2027학년도신입생모집안내(국비지원무료교육)",
    "title": "[홍보] 한국폴리텍대학 성남캠퍼스 반도체 하이테크과정 2027학년도 신입생 모집 안내(국비지원 무료교육)📣",
@@ -4635,22 +4612,6 @@
    "card": true,
    "fields": [
     "공정 전반"
-   ]
-  },
-  {
-   "site": "KSIA 반도체아카데미 공지",
-   "key": "[교육모집]2026년12월반도체설계tool재직자역량강화과정교육생모집",
-   "title": "[교육모집]2026년 12월 반도체 설계 Tool 재직자 역량강화과정 교육생 모집",
-   "link": "https://academy.ksia.or.kr/insights/notice/1969",
-   "info": [],
-   "found": "2026-12-16 14:10",
-   "deadline": null,
-   "closed": true,
-   "last_date": null,
-   "category": "공정실습",
-   "card": false,
-   "fields": [
-    "설계"
    ]
   },
   {
@@ -4913,6 +4874,64 @@
    ]
   },
   {
+   "site": "SPTA 반도체공정기술교육원",
+   "key": "[추가모집]12월구조형성공정실습",
+   "title": "[추가모집] 12월 구조형성공정실습",
+   "link": "https://www.sptakorea.com/post/추가모집-12월-구조형성공정실습",
+   "info": [
+    "💰 비용 | ■ 교육비 : 재학생, 구직자 70만 / 재직자 130만",
+    "🔢 인원 | ■ 모집인원 : 6명 (선착선 마감)",
+    "📅 12월 7일",
+    "📅 구조형성 공정 실습 2026.12.14(월)~12.16(수)"
+   ],
+   "found": "2026-12-16 14:10",
+   "deadline": null,
+   "closed": true,
+   "last_date": "2026-12-16",
+   "category": "공정실습",
+   "card": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "SPTA 반도체공정기술교육원",
+   "key": "[추가모집]12월포토공정실습",
+   "title": "[추가모집] 12월 포토공정실습",
+   "link": "https://www.sptakorea.com/post/추가모집-12월-포토공정실습",
+   "info": [
+    "💰 비용 | ■ 교육비 : 재학생, 구직자 25만 / 재직자 40만",
+    "📅 11월 17일",
+    "📅 포토 공정 실습 2026.12.20(일)",
+    "📅 11.18 (수) 오전 9시 00분~ 온라인 예약 선착순 마감"
+   ],
+   "found": "2026-12-16 14:10",
+   "deadline": null,
+   "closed": true,
+   "last_date": "2026-12-20",
+   "category": "공정실습",
+   "card": false,
+   "fields": [
+    "전공정"
+   ]
+  },
+  {
+   "site": "KSIA 반도체아카데미 공지",
+   "key": "[교육모집]2026년12월반도체설계tool재직자역량강화과정교육생모집",
+   "title": "[교육모집]2026년 12월 반도체 설계 Tool 재직자 역량강화과정 교육생 모집",
+   "link": "https://academy.ksia.or.kr/insights/notice/1969",
+   "info": [],
+   "found": "2026-12-16 14:10",
+   "deadline": null,
+   "closed": true,
+   "last_date": null,
+   "category": "공정실습",
+   "card": false,
+   "fields": [
+    "설계"
+   ]
+  },
+  {
    "site": "KSTI 한국반도체교육원",
    "key": "[etri]embeddedsw맞춤형교육안내",
    "title": "[공지] [ETRI] Embedded SW 맞춤형 교육 안내",
@@ -4949,50 +4968,6 @@
    "card": false,
    "fields": [
     "AI·데이터"
-   ]
-  },
-  {
-   "site": "SEMI 트레이닝(공정실습)",
-   "key": "semi반도체공정기술교육2026(하반기)",
-   "title": "SEMI 반도체공정기술교육 2026 (하반기)",
-   "link": "https://www.semi.org/ko/connect/events/spt-tutorial-2026-2nd",
-   "info": [
-    "👥 대상 | 대상: 반도체 분야 관련 실무자 중 반도체 비전공자, 경영지원팀, 기술영업 등",
-    "📍 장소 | 장소: 수원컨벤션센터 301+302호",
-    "📅 2026년 10월 12일(월) – 10월 14일(수) | 수원컨벤션센터",
-    "📅 10월 12, 2026 - 10월 14, 2026",
-    "📅 기초과정: 2026년 10월 12일(월)"
-   ],
-   "found": "2026-12-16 14:09",
-   "deadline": null,
-   "closed": true,
-   "last_date": "2026-10-14",
-   "category": "공정실습",
-   "card": false,
-   "fields": [
-    "공정 전반"
-   ]
-  },
-  {
-   "site": "SEMI 트레이닝(공정실습)",
-   "key": "semi반도체공정기술교육2026(상반기)",
-   "title": "SEMI 반도체공정기술교육 2026 (상반기)",
-   "link": "https://www.semi.org/ko/connect/events/spt-tutorial-2026-1st",
-   "info": [
-    "👥 대상 | 대상: 반도체 분야 관련 실무자 중 반도체 비전공자, 경영지원팀, 기술영업 등",
-    "📍 장소 | 장소: 수원컨벤션센터 203호",
-    "📅 2026년 4월 20일(월) – 4월 23일(목) | 수원컨벤션센터",
-    "📅 4월 20, 2026 - 4월 23, 2026",
-    "📅 기초과정: 2026년 4월 20일(월)"
-   ],
-   "found": "2026-12-16 14:09",
-   "deadline": null,
-   "closed": true,
-   "last_date": "2026-04-23",
-   "category": "공정실습",
-   "card": false,
-   "fields": [
-    "공정 전반"
    ]
   },
   {
@@ -5089,6 +5064,50 @@
    ],
    "fields": [
     "후공정"
+   ]
+  },
+  {
+   "site": "SEMI 트레이닝(공정실습)",
+   "key": "semi반도체공정기술교육2026(하반기)",
+   "title": "SEMI 반도체공정기술교육 2026 (하반기)",
+   "link": "https://www.semi.org/ko/connect/events/spt-tutorial-2026-2nd",
+   "info": [
+    "👥 대상 | 대상: 반도체 분야 관련 실무자 중 반도체 비전공자, 경영지원팀, 기술영업 등",
+    "📍 장소 | 장소: 수원컨벤션센터 301+302호",
+    "📅 2026년 10월 12일(월) – 10월 14일(수) | 수원컨벤션센터",
+    "📅 10월 12, 2026 - 10월 14, 2026",
+    "📅 기초과정: 2026년 10월 12일(월)"
+   ],
+   "found": "2026-12-16 14:09",
+   "deadline": null,
+   "closed": true,
+   "last_date": "2026-10-14",
+   "category": "공정실습",
+   "card": false,
+   "fields": [
+    "공정 전반"
+   ]
+  },
+  {
+   "site": "SEMI 트레이닝(공정실습)",
+   "key": "semi반도체공정기술교육2026(상반기)",
+   "title": "SEMI 반도체공정기술교육 2026 (상반기)",
+   "link": "https://www.semi.org/ko/connect/events/spt-tutorial-2026-1st",
+   "info": [
+    "👥 대상 | 대상: 반도체 분야 관련 실무자 중 반도체 비전공자, 경영지원팀, 기술영업 등",
+    "📍 장소 | 장소: 수원컨벤션센터 203호",
+    "📅 2026년 4월 20일(월) – 4월 23일(목) | 수원컨벤션센터",
+    "📅 4월 20, 2026 - 4월 23, 2026",
+    "📅 기초과정: 2026년 4월 20일(월)"
+   ],
+   "found": "2026-12-16 14:09",
+   "deadline": null,
+   "closed": true,
+   "last_date": "2026-04-23",
+   "category": "공정실습",
+   "card": false,
+   "fields": [
+    "공정 전반"
    ]
   },
   {
@@ -5234,12 +5253,12 @@
    ]
   }
  ],
- "updated": "2027-01-01 05:29",
+ "updated": "2027-01-01 12:44",
  "sites": [
   {
    "name": "렛유인 공지",
    "url": "https://www.letuin.com/support/Notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -5251,7 +5270,7 @@
   {
    "name": "서울대 반도체공동연구소 공지",
    "url": "https://isrc.snu.ac.kr/hm/board/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "공정실습"
   },
   {
@@ -5359,7 +5378,7 @@
   {
    "name": "IDEC 반도체설계교육센터 공지",
    "url": "https://www.idec.or.kr/edu/notice/list",
-   "ok": true,
+   "ok": false,
    "category": "부트캠프"
   },
   {
@@ -5437,7 +5456,7 @@
   {
    "name": "씽유 대외활동(AI·반도체 교육)",
    "url": "https://thinkyou.co.kr/extAct/",
-   "ok": true,
+   "ok": false,
    "category": "auto"
   },
   {
@@ -5455,37 +5474,37 @@
   {
    "name": "IDEC 반도체설계 강좌 수강신청(석박사우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/list/?&type=list",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 반도체설계 강좌 수강신청(재직자우선·온라인/대면)",
    "url": "https://www.idec.or.kr/edu/apply/lst2/?&type=lst2",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "IDEC 동영상강좌(VOD)",
    "url": "https://www.idec.or.kr/vod/apply/list/",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 신규강좌(반도체·AI)",
    "url": "https://www.kmooc.kr/view/course",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "K-MOOC 반도체 강좌 검색",
    "url": "https://www.kmooc.kr/view/search/%EB%B0%98%EB%8F%84%EC%B2%B4",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
    "name": "부스트코스 무료강의(AI·데이터)",
    "url": "https://www.boostcourse.org/opencourse",
-   "ok": true,
+   "ok": false,
    "category": "온라인"
   },
   {
@@ -5503,25 +5522,25 @@
   {
    "name": "소통24 공모전(정부부처 통합)",
    "url": "https://sotong.go.kr/front/epilogue/epilogueNewListPage.do?pagetype=bbs&menu_id=527",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "과학기술정보통신부 사업공고",
    "url": "https://www.msit.go.kr/bbs/list.do?sCode=user&mPid=121&mId=311",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "산업통상부 공지",
    "url": "https://www.motir.go.kr/kor/article/ATCL6e90bb9de",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
    "name": "공공데이터포털 공지(행정안전부)",
    "url": "https://www.data.go.kr/bbs/ntc/selectNoticeListView.do",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
@@ -5557,7 +5576,7 @@
   {
    "name": "콘테스트코리아(학문·과학·IT)",
    "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030310001",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
@@ -5569,7 +5588,7 @@
   {
    "name": "씽유 공모전",
    "url": "https://thinkyou.co.kr/contest/?page=1&pagesize=45",
-   "ok": true,
+   "ok": false,
    "category": "공모전"
   },
   {
